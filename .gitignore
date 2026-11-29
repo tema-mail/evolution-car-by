@@ -10,3 +10,6 @@ __pycache__/
 analytics/out/
 analytics/secrets/
 .claude/settings.local.json
+
+# промежуточные файлы генерации картинок карточек (большие PNG и логи Codex)
+scripts/karty/*/_gen/
