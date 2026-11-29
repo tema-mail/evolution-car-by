@@ -501,7 +501,7 @@ OBZOR = {
     'xiaomi-su7-ultra': [('Диски 21″, задние шины 305 мм', 'diski.webp', 'Xiaomi SU7 Ultra: шесть вариантов дисков 21″, у Track Package – кованые')],
     'avatr-07': [
         ('Лидар Huawei на крыше', 'lidar.webp', 'Avatr 07: лидар Huawei над лобовым стеклом'),
-        ('Экран 35,4″ под лобовым стеклом', 'ekran.webp', 'Avatr 07: экран во всю ширину торпедо под лобовым стеклом и центральный экран 15,6″'),
+        # «Экран 35,4″ под лобовым стеклом» – без фото, текстовой плашкой (владелец, 29.11.2026), см. FOTO
     ],
     'zeekr-7x': [
         ('Восемь цветов кузова', 'cveta.webp', 'Zeekr 7X в восьми цветах кузова: белый, чёрный, золотой «Рассвет», янтарно-красный, фиолетовый, серебристый, зелёный, синий'),
@@ -657,7 +657,8 @@ FOTO = {
     'avatr-06': [('shot', 'Узкие фонари во всю корму', '--hero.webp', '--rear34.webp'), ('shot', 'Покатая крыша от стойки до кормы', '--rear34.webp', '--hero.webp'),
                  ('shot', '5 мест, два ряда', '--int.webp', '--int2.webp'), ('text', 'Камеры вместо зеркал'),
                  ('shot', 'Экран 15,6″ и HarmonyOS 5', '--int2.webp', '--int.webp')],
-    'avatr-07': [('shot', 'Два кресла «нулевая гравитация»', '--int.webp', '--int3.webp'), ('shot', 'HarmonyOS 5', '--int3.webp', '--int.webp')],
+    'avatr-07': [('shot', 'Два кресла «нулевая гравитация»', '--int.webp', '--int3.webp'), ('shot', 'HarmonyOS 5', '--int3.webp', '--int.webp'),
+                 ('text', 'Экран 35,4″ под лобовым стеклом')],
     'lixiang-l8': [('shot', 'Пять мест вместо шести', '--int.webp', '--int2.webp'), ('text', 'Ориентир – Maybach и BMW'), ('shot', 'Экран 29″ 6K во всю панель', '--int2.webp', '--int.webp')],
     'lixiang-l9': [('shot', 'Шесть мест в три ряда', '--int.webp', '--int2.webp'), ('text', 'Второй ряд со шторками и затемнением'), ('shot', 'Экран 29″ 6K во всю панель', '--int2.webp', '--int.webp')],
     'lixiang-mega': [('shot', 'Семь мест, 2+2+3', '--int.webp', '--int2.webp'), ('text', 'Поворотные кресла и стол'), ('shot', 'Экраны OLED 29″ и 21″', '--int2.webp', '--int.webp')],
@@ -966,7 +967,7 @@ def main():
             js += '\nwindow.ZEEKR_CFG.fix = ' + json.dumps(fix, ensure_ascii=False) + ';\n'
         if rs in HERO_AS:
             js += ('\n(function (D) { D.heroAs = "%s"; D.shots = D.shots.filter(function (s) { return s.id !== D.heroAs; });'
-                   ' D.shots[0].label = "Спереди ¾"; })(window.ZEEKR_CFG);\n' % HERO_AS[rs])
+                   ' D.shots[0].label = "Спереди ¾"; D.shots[0].fit = "cover"; })(window.ZEEKR_CFG);\n' % HERO_AS[rs])  # кадр со студийным фоном – на всю площадь, без рамки
         open(f'{pub}/kartochki/{site_slug}/cfg-data.js', 'w', encoding='utf-8').write(js)
         astro_route(site, url, site_slug)
         index.append(site_slug)
