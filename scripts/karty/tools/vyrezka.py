@@ -15,7 +15,11 @@ _s = None
 
 def maska(im):
     global _s
-    if _s is None: _s = ort.InferenceSession(MODEL, providers=['CPUExecutionProvider'])
+    if _s is None:
+        # сервер 1 ГБ: без пула памяти и в один поток – иначе процесс убивает OOM (29.11.2026)
+        o = ort.SessionOptions(); o.enable_cpu_mem_arena = False; o.enable_mem_pattern = False
+        o.intra_op_num_threads = 1; o.inter_op_num_threads = 1
+        _s = ort.InferenceSession(MODEL, o, providers=['CPUExecutionProvider'])
     x = np.asarray(im.convert('RGB').resize((1024, 1024), Image.LANCZOS), dtype=np.float32) / 255.0
     x = (x - 0.5) / 1.0
     x = x.transpose(2, 0, 1)[None]

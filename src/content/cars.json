@@ -6918,5 +6918,581 @@
         "value": "Кроссовер"
       }
     ]
+  },
+  {
+    "slug": "lixiang-i6",
+    "brand": "Lixiang",
+    "title": "Lixiang i6",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lixiang-i6.jpg",
+    "description": "Электрический кроссовер · 250 кВт · до 780 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "250 кВт"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 780 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "96 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "lixiang-i8",
+    "brand": "Lixiang",
+    "title": "Lixiang i8",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lixiang-i8.jpg",
+    "description": "Электрический кроссовер, 6 мест · 400 кВт · 0–100 за 4,5 с · до 780 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "6"
+      },
+      {
+        "label": "Мощность",
+        "value": "400 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "4,5 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 780 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "97,8 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "lixiang-i9",
+    "brand": "Lixiang",
+    "title": "Lixiang i9",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lixiang-i9.jpg",
+    "description": "Электрический внедорожник, 6 мест · 400 кВт · 0–100 за 4,9 с · до 705 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Внедорожник"
+      },
+      {
+        "label": "Мест",
+        "value": "6"
+      },
+      {
+        "label": "Мощность",
+        "value": "400 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "4,9 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 705 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "101 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "zeekr-001-fr",
+    "brand": "Zeekr",
+    "title": "Zeekr 001 FR",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2025",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/zeekr-001-fr.jpg",
+    "description": "Электрический лифтбек · 930 кВт · 0–100 за 2,07 с · до 550 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2025"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Лифтбек"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "930 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "2,07 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 550 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "100 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "zeekr-007-gt",
+    "brand": "Zeekr",
+    "title": "Zeekr 007 GT",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/zeekr-007-gt.jpg",
+    "description": "Электрический универсал · 585 кВт · 0–100 за 2,85 с · до 880 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Универсал"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "585 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "2,85 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 880 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "103 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "zeekr-009-grand",
+    "brand": "Zeekr",
+    "title": "Zeekr 009 Grand",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2024",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/zeekr-009-grand.jpg",
+    "description": "Электрический минивэн, 4 места · 580 кВт · 0–100 за 3,9 с · до 702 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2024"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Минивэн"
+      },
+      {
+        "label": "Мест",
+        "value": "4"
+      },
+      {
+        "label": "Мощность",
+        "value": "580 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "3,9 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 702 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "108 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "zeekr-mix",
+    "brand": "Zeekr",
+    "title": "Zeekr MIX",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2025",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/zeekr-mix.jpg",
+    "description": "Электрический минивэн · 310 кВт · 0–100 за 6,8 с · до 702 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2025"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Минивэн"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "310 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "6,8 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 702 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "102 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "avatr-06",
+    "brand": "Avatr",
+    "title": "Avatr 06",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/avatr-06.jpg",
+    "description": "Гибридный седан · 252 кВт · 0–100 за 6,1 с · до 1190 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Гибрид (EREV)"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "252 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "6,1 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 1190 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "32,3 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "avatr-07",
+    "brand": "Avatr",
+    "title": "Avatr 07",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/avatr-07.jpg",
+    "description": "Электрический кроссовер · 252 кВт · 0–100 за 6,3 с · до 650 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "252 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "6,3 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 650 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "82,2 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-su7-ultra",
+    "brand": "Xiaomi",
+    "title": "Xiaomi SU7 Ultra",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2025",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/xiaomi-su7-ultra.jpg",
+    "description": "Электрический седан · 1138 кВт · 0–100 за 1,98 с",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2025"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "1138 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "1,98 с"
+      },
+      {
+        "label": "Максимальная скорость",
+        "value": "350 км/ч"
+      },
+      {
+        "label": "Батарея",
+        "value": "93,7 кВт·ч"
+      }
+    ]
   }
 ]

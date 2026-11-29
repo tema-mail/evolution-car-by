@@ -27,10 +27,14 @@ MAP = {
     'lixiang-l9': 'lixiang-l9', 'lixiang-l8': 'lixiang-l8', 'lixiang-mega': 'lixiang-mega',
     'xiaomi-su7': 'xiaomi-su7', 'xiaomi-yu7': 'xiaomi-yu7', 'avatr-12': 'avatr-12',
     'lynkco-08': 'lynk-co-08', 'lynkco-900': 'lynk-co-900-lynk-co-09',
+    # вторая партия (29.11.2026): модели набора, которых не было в каталоге – позиции добавил scripts/karty/katalog.py
+    'lixiang-i6': 'lixiang-i6', 'lixiang-i8': 'lixiang-i8', 'lixiang-i9': 'lixiang-i9',
+    'zeekr-001-fr': 'zeekr-001-fr', 'zeekr-007-gt': 'zeekr-007-gt', 'zeekr-009-grand': 'zeekr-009-grand', 'zeekr-mix': 'zeekr-mix',
+    'xiaomi-su7-ultra': 'xiaomi-su7-ultra', 'avatr-06': 'avatr-06', 'avatr-07': 'avatr-07',
 }
 # соседи в «Похожих» и «Сравнении»: карточка набора -> адрес на сайте (если такой страницы нет – ссылку снимаем)
 EXTRA_LINKS = {'lixiang-l6': 'lixiang-l6', 'zeekr-001': 'zeekr-001', 'lynkco-09': 'lynk-co-900-lynk-co-09'}
-STATIC_LINKS = {'xiaomi-su7-ultra': '/su7-ultra/'}
+STATIC_LINKS = {}  # /su7-ultra/ – демо-страница (noindex); с 29.11.2026 у SU7 Ultra своя карточка
 TG = 'https://t.me/manager_evolutioncar_bot'
 CFG_BASE = 'https://tema-mail.github.io/{proj}/'
 BTN = '#ff5102'
@@ -304,7 +308,8 @@ def kicker_txt(rs, C, src):
     body = ''
     m = re.search(r'"bodyType":\s*"([^"]+)"', src)
     if m: body = m.group(1).lower()
-    brand = C['name'].rsplit(' ', 1)[0]
+    # марка – без модели: у «Zeekr 001 FR», «Xiaomi SU7 Ultra» модель из двух слов (29.11.2026)
+    brand = next((b for b in ('Li Auto', 'Lynk & Co') if C['name'].startswith(b + ' ')), C['name'].split(' ', 1)[0])
     year = re.search(r'"modelDate":\s*"(\d{4})"', src)
     adj = TYPE_ADJ.get(C['type'], '')
     return html.escape(f'{adj} {body} {brand} · {year.group(1) if year else ""}'.replace('  ', ' ').strip(' ·'))
