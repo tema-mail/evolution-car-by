@@ -15,7 +15,9 @@ FONT = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 
 SLUG = {'zeekr-x': 'zeekr-x', 'zeekr-007': 'zeekr-007', 'zeekr-009': 'zeekr-009', 'avatr-12': 'avatr-12',
         'xiaomi-su7': 'xiaomi-su7', 'xiaomi-yu7': 'xiaomi-yu7', 'lixiang-l9': 'lixiang-l9', 'lixiang-mega': 'lixiang-mega',
-        'lynkco-08': 'lynk-co-08', 'lynkco-900': 'lynk-co-900-lynk-co-09'}
+        'lynkco-08': 'lynk-co-08', 'lynkco-900': 'lynk-co-900-lynk-co-09',
+        'lixiang-i6': 'lixiang-i6', 'lixiang-i8': 'lixiang-i8', 'zeekr-001-fr': 'zeekr-001-fr', 'zeekr-007-gt': 'zeekr-007-gt',
+        'zeekr-009-grand': 'zeekr-009-grand', 'zeekr-mix': 'zeekr-mix', 'xiaomi-su7-ultra': 'xiaomi-su7-ultra', 'avatr-07': 'avatr-07'}
 
 # диски: ряды плиток (код опции, подпись); kolesо – центр и радиус переднего колеса на виде сбоку (или ракурс wheel у Li)
 SPEC = {
@@ -74,6 +76,51 @@ SPEC = {
     'lixiang-mega': {
         'lidar': {'shot': 'front34', 'with': [], 'box': (150, 120, 1000, 600)},
     },
+    # вторая партия (29.11.2026): фото под подпись – диски, цвета, крыши, версии, крупные планы
+    'lixiang-i6': {
+        'lidar': {'shot': 'front34', 'with': ['223057', '1480', '1090'], 'box': (290, 150, 1000, 580)},
+    },
+    'lixiang-i8': {
+        'diski': {'shot': 'wheel', 'with': ['069082', '481'], 'kol': (664, 560, 140), 'rows': [
+            [('1090', '20″ аэродинамические'), ('1094', '21″ спортивные, 7 спиц')]]},
+        'versii': {'tip': 'cveta', 'shot': 'front34', 'with': ['481', '1090'], 'cols': 1, 'box': (260, 140, 1030, 610), 'items': [
+            ('069082', 'Performance – полный привод'), ('014591', 'Long Range – задний привод')]},
+    },
+    'zeekr-001-fr': {
+        'diski': {'shot': 'side', 'with': ['Z004PC004', 'Z004PC019'], 'kol': (255, 450, 93), 'rows': [
+            [('Z004PC009', '22″ кованые: 265/40 спереди, 295/35 сзади')]]},
+        'kryshi': {'tip': 'cveta', 'shot': 'rear34', 'with': ['Z004PC004', 'Z004PC009'], 'cols': 1, 'box': (70, 130, 1150, 570), 'items': [
+            ('Z004PC019', 'Карбоновая крыша'), ('Z004PC020', 'Панорамная с затемнением')]},
+    },
+    'zeekr-007-gt': {
+        'diski': {'shot': 'side', 'with': ['Z010PC090', 'Z010PC076'], 'kol': (232, 462, 87), 'rows': [
+            [('Z010PC061', '19″ спортивные'), ('Z010PC041', '19″ многоспицевые'), ('Z010PC042', '19″ тёмные')],
+            [('Z010PC043', '19″ «Динамика»'), ('Z010PC087', 'FR-LINE: 20″ кованые'), ('Z010PC049', '20″ кованые «Люкс»')]]},
+        'svet': {'tip': 'lidar', 'shot': 'front34', 'with': ['Z010PC090', 'Z010PC076', 'Z010PC061'], 'box': (40, 230, 600, 560)},
+    },
+    'zeekr-009-grand': {
+        'diski': {'shot': 'side', 'with': [], 'kol': (232, 498, 87), 'rows': [
+            [('Z006PC022', 'Коллекционная: 20″ с золотом'), ('Z006PC005', 'Стандартная: 20″ кованые')]]},
+        'cveta': {'shot': 'side', 'with': [], 'cols': 2, 'box': (40, 170, 1170, 600), 'items': [
+            ('Z006PC025', 'Стандартная: белый «Нефрит»'), ('Z006PC003', 'Стандартная: чёрный «Полярная ночь»'), ('Z006PC016', 'Коллекционная: чёрный с золотом')]},
+    },
+    'zeekr-mix': {
+        'cveta': {'shot': 'side', 'with': ['Z007PC012'], 'cols': 2, 'box': (50, 170, 1150, 600), 'items': [
+            ('Z007PC005+Z007PC010', 'Бирюзовый «Изумруд»'), ('Z007PC006+Z007PC010', 'Белый «Полярный день»'),
+            ('Z007PC007+Z007PC010', 'Бежевый «Утренний туман»'), ('Z007PC008+Z007PC010', 'Серый «Дымка»'),
+            ('Z007PC024+Z007PC010', 'Фиолетовый «Космос»'), ('Z007PC005+Z007PC011', 'Чёрная крыша – за доплату')]},
+    },
+    'xiaomi-su7-ultra': {
+        'diski': {'shot': 'side', 'with': ['p1'], 'kol': (400, 580, 100), 'rows': [
+            [('v0+w1', '21″ U-образные, чёрные'), ('v0+w2', '21″ с жёлтым кантом'), ('v0+w3', '21″ кованые, графит')],
+            [('v0+w4', '21″ кованые, неодим'), ('v1+w5', 'Track: 21″ кованые, графит'), ('v1+w6', 'Track: 21″ кованые, неодим')]]},
+    },
+    'avatr-07': {
+        'lidar': {'shot': 'hero', 'with': ['WH2'], 'box': (500, 10, 920, 330)},
+        'ekran': {'tip': 'lidar', 'url': 'https://tema-mail.github.io/avatr-07-konfigurator/img/avatr-07/int/v0-10425--int.webp',
+                  'box': (440, 160, 1280, 500)},
+    },
+
 }
 
 
@@ -84,13 +131,19 @@ def cfg(slug):
 
 def render(j, codes, shot):
     best = None
-    for k, sh in j['have'].items():
+    # ракурсы бывают в 'have' и в 'ang'; у Zeekr ключи ракурсов короче (без салона) – ищем по обоим
+    keys = {}
+    for src in (j['have'], j.get('ang', {})):
+        for k, sh in src.items(): keys.setdefault(k, set()).update(sh)
+    for k, sh in keys.items():
         parts = set(k.replace('-', '_').split('_'))
-        shots = list(sh) + list(j.get('ang', {}).get(k, []))
-        if shot in shots and all(c in parts for c in codes):
+        if shot in sh and all(c in parts for c in codes):
             if best is None or len(k) < len(best): best = k
     if not best: raise SystemExit(f'нет рендера {codes} {shot}')
-    url = j['paths']['ext'].format(code=best, shot=shot)
+    return fetch(j['paths']['ext'].format(code=best, shot=shot))
+
+
+def fetch(url):
     f = os.path.join(CACHE, url.split('/img/', 1)[1].replace('/', '__'))
     os.makedirs(CACHE, exist_ok=True)
     if not os.path.exists(f): urllib.request.urlretrieve(url, f)
@@ -148,21 +201,22 @@ def car_bbox(im):
 def build(rs):
     j = cfg(SLUG[rs]); out = os.path.join(HERE, rs); os.makedirs(out, exist_ok=True)
     for name, s in SPEC[rs].items():
-        if name == 'diski':
+        tip = s.get('tip', name)  # несколько коллажей одного вида: имя файла – ключ, вид – 'tip'
+        if tip == 'diski':
             cx, cy, r = s['kol']
             def wheel(code, text):
-                im = render(j, s['with'] + [code], s['shot'])
+                im = render(j, s['with'] + code.split('+'), s['shot'])
                 return lambda w, h: label(cover(im, (cx - r * 1.25, cy - r * 1.25, cx + r * 1.25, cy + r * 1.25), w, h), text)
             img = grid([[wheel(c, t) for c, t in row] for row in s['rows']])
-        elif name == 'cveta':
+        elif tip == 'cveta':
             items = s['items']; n = s['cols']
             def car(code, text):
-                im = render(j, s['with'] + [code], s['shot'])
+                im = render(j, s['with'] + code.split('+'), s['shot'])
                 b = s.get('box') or car_bbox(im)
                 return lambda w, h: label(cover(im, b, w, h), text)
             img = grid([[car(c, t) for c, t in items[i:i + n]] for i in range(0, len(items), n)])
-        elif name == 'lidar':
-            im = render(j, s['with'], s['shot'])
+        elif tip == 'lidar':  # крупный план: кадр конфигуратора или прямой адрес ('url' – например, салон)
+            im = fetch(s['url']) if 'url' in s else render(j, s['with'], s['shot'])
             img = cover(im, s['box'], W, H)
         img.save(os.path.join(out, name + '.webp'), quality=86)
         print(rs, name)

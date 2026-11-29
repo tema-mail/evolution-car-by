@@ -152,6 +152,7 @@
   function fixShot() { if (!shotsNow().some(function (s) { return s.id === state.shot; })) state.shot = "hero"; }
   function srcFor(shot) {
     if (isInt(shot)) return D.paths.int.replace("{code}", intCode()).replace("{shot}", shot);
+    if (shot === "hero" && D.heroAs) shot = D.heroAs;  // главный кадр – другим ракурсом (Li i6/i8/i9: «Студия» у tema-mail сбоку)
     var u = D.paths.ext.replace("{code}", shot === "hero" ? extCode() : (angCode() || extCode())).replace("{shot}", shot);
     return (D.fix && D.fix[u]) || u;
   }

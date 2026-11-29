@@ -28,7 +28,7 @@ def slugify(t):
 
 def plitka(src_url, dst):
     """рендер с прозрачным фоном -> 900×900 jpg: светлая студия, мягкая тень, машина 86 % ширины"""
-    im = Image.open(io.BytesIO(get(src_url)))
+    im = Image.open(io.BytesIO(get(src_url))) if src_url.startswith('http') else Image.open(src_url)
     if im.mode != 'RGBA':  # рендер со студией (Xiaomi) – вырезаем
         import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
         from vyrezka import cut

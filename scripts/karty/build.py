@@ -162,6 +162,7 @@ def copy_shared(ob, pub):
     # битые кадры исходного конфигуратора подменяем своими (D.fix: адрес tema-mail -> /kartochki/<slug>/cfg-fix/…)
     s = patch(s,
         '    return D.paths.ext.replace("{code}", shot === "hero" ? extCode() : (angCode() || extCode())).replace("{shot}", shot);\n  }',
+        '    if (shot === "hero" && D.heroAs) shot = D.heroAs;  // главный кадр – другим ракурсом (Li i6/i8/i9: «Студия» у tema-mail сбоку)\n'
         '    var u = D.paths.ext.replace("{code}", shot === "hero" ? extCode() : (angCode() || extCode())).replace("{shot}", shot);\n'
         '    return (D.fix && D.fix[u]) || u;\n  }',
         'конфигуратор: свои кадры вместо битых')
@@ -459,6 +460,11 @@ def komplektacii(p, rs):
     return p
 
 
+# главный кадр конфигуратора и первого экрана – в полуоборот, не боком (владелец 29.11.2026): у Li i6/i8/i9
+# «Студия» tema-mail – вид сбоку, вместо него ¾ спереди (первый экран – вырезки этого ракурса в vyrezki/)
+HERO_AS = {'lixiang-i6': 'front34', 'lixiang-i8': 'front34', 'lixiang-i9': 'front34'}
+
+
 def cfg_names(js, rs):
     """в данных конфигуратора – те же английские названия"""
     k = KOMPL.get(rs, {})
@@ -472,6 +478,31 @@ def cfg_names(js, rs):
 
 # обзор «Экстерьер»: подпись про цвета или диски – коллаж из рендеров конфигуратора (scripts/karty/obzor/<образец>/)
 OBZOR = {
+    # вторая партия (29.11.2026, «не все фото с характеристиками соответствуют»): коллажи и крупные планы – kollazhi.py
+    'lixiang-i6': [('Лидар и фары ADB', 'lidar.webp', 'Li Auto i6 спереди: лидар над лобовым стеклом и светодиодная полоса фар')],
+    'lixiang-i8': [
+        ('Две версии с августа 2026 года', 'versii.webp', 'Li Auto i8 в двух версиях: Performance с полным приводом и Long Range с задним'),
+        ('Диски 20″ или 21″', 'diski.webp', 'Li Auto i8: диски 20″ аэродинамические и 21″ спортивные с семью спицами'),
+    ],
+    'zeekr-001-fr': [
+        ('Кованые диски 22″ и разные шины по осям', 'diski.webp', 'Zeekr 001 FR: кованые диски 22″ и карбон-керамические тормоза'),
+        ('Две крыши на выбор', 'kryshi.webp', 'Zeekr 001 FR с карбоновой и с панорамной крышей'),
+    ],
+    'zeekr-007-gt': [
+        ('Световая система Stargate спереди', 'svet.webp', 'Zeekr 007 GT спереди: световая панель Stargate'),
+        ('Шины R19 серийно, кованые 20″ в FR-LINE', 'diski.webp', 'Zeekr 007 GT: шесть вариантов дисков – 19″ и кованые 20″'),
+    ],
+    'zeekr-009-grand': [
+        ('Диски 20″ и лидар на крыше', 'diski.webp', 'Zeekr 009 Grand: кованые диски 20″ – с золотом у Коллекционной и у Стандартной версии',
+         ('Кованые диски 20″, у Коллекционной – с золотом', 'У Коллекционной версии на колпаках дисков и эмблемах спереди и сзади 3 г золота 24K. Лидар на крыше – у обеих версий.')),
+        ('Один или два цвета', 'cveta.webp', 'Zeekr 009 Grand: Стандартная в белом и чёрном, Коллекционная – чёрная с золотом'),
+    ],
+    'zeekr-mix': [('Пять цветов и двухцветная крыша', 'cveta.webp', 'Zeekr MIX в пяти цветах кузова и с чёрной крышей')],
+    'xiaomi-su7-ultra': [('Диски 21″, задние шины 305 мм', 'diski.webp', 'Xiaomi SU7 Ultra: шесть вариантов дисков 21″, у Track Package – кованые')],
+    'avatr-07': [
+        ('Лидар Huawei на крыше', 'lidar.webp', 'Avatr 07: лидар Huawei над лобовым стеклом'),
+        ('Экран 35,4″ под лобовым стеклом', 'ekran.webp', 'Avatr 07: экран во всю ширину торпедо под лобовым стеклом и центральный экран 15,6″'),
+    ],
     'zeekr-7x': [
         ('Восемь цветов кузова', 'cveta.webp', 'Zeekr 7X в восьми цветах кузова: белый, чёрный, золотой «Рассвет», янтарно-красный, фиолетовый, серебристый, зелёный, синий'),
         ('Диски от 19 до 21″', 'diski.webp', 'Zeekr 7X: девять вариантов дисков – 19″ аэродинамические и многоспицевые, 20″ многоспицевые, 21″ спортивные и кованые'),
@@ -615,6 +646,18 @@ def utochnit(p, rs):
 # ('shot', подпись, было, стало) – другой ракурс того же рендера; ('img', откуда, куда) – перенести снимок к другой подписи,
 # откуда становится текстовой плашкой; ('text', подпись) – подходящего снимка нет, остаётся плашка
 FOTO = {
+    # вторая партия (29.11.2026): у Li и Xiaomi int – панель с экраном, int2 – кресла; у Avatr int – панель, int2/int3 – кресла
+    'lixiang-i6': [('shot', 'Пять мест', '--int.webp', '--int2.webp'), ('text', 'Холодильник'), ('shot', 'Экран 29″ 6K вместо двух', '--int2.webp', '--int.webp')],
+    'lixiang-i8': [('text', 'Шесть мест, 2+2+2'), ('shot', 'Два экрана по 15,7″ и проекция', '--int2.webp', '--int.webp')],
+    'lixiang-i9': [('text', 'Разворот 10,6 м'), ('shot', 'Шесть мест, четыре кресла «нулевая гравитация»', '--int.webp', '--int2.webp'),
+                   ('text', 'Второй ряд разворачивается'), ('shot', 'Экран 29″ 6K и задний 21″ 4K', '--int2.webp', '--int.webp')],
+    'zeekr-007-gt': [('img', 'Багажник 645–1737 л и передний 20 л', 'Экран 15,4″ и проекция 35,5″')],
+    'xiaomi-su7-ultra': [('shot', 'Пять мест, спортивные кресла', '--int.webp', '--int2.webp'), ('text', 'Багажник 559 л и передний 105 л'),
+                         ('shot', 'Экран 16,1″ и приборы 7,1″', '--int2.webp', '--int.webp')],
+    'avatr-06': [('shot', 'Узкие фонари во всю корму', '--hero.webp', '--rear34.webp'), ('shot', 'Покатая крыша от стойки до кормы', '--rear34.webp', '--hero.webp'),
+                 ('shot', '5 мест, два ряда', '--int.webp', '--int2.webp'), ('text', 'Камеры вместо зеркал'),
+                 ('shot', 'Экран 15,6″ и HarmonyOS 5', '--int2.webp', '--int.webp')],
+    'avatr-07': [('shot', 'Два кресла «нулевая гравитация»', '--int.webp', '--int3.webp'), ('shot', 'HarmonyOS 5', '--int3.webp', '--int.webp')],
     'lixiang-l8': [('shot', 'Пять мест вместо шести', '--int.webp', '--int2.webp'), ('text', 'Ориентир – Maybach и BMW'), ('shot', 'Экран 29″ 6K во всю панель', '--int2.webp', '--int.webp')],
     'lixiang-l9': [('shot', 'Шесть мест в три ряда', '--int.webp', '--int2.webp'), ('text', 'Второй ряд со шторками и затемнением'), ('shot', 'Экран 29″ 6K во всю панель', '--int2.webp', '--int.webp')],
     'lixiang-mega': [('shot', 'Семь мест, 2+2+3', '--int.webp', '--int2.webp'), ('text', 'Поворотные кресла и стол'), ('shot', 'Экраны OLED 29″ и 21″', '--int2.webp', '--int.webp')],
@@ -627,6 +670,20 @@ FOTO = {
     'lynkco-08': [('img', 'Кресло пассажира с подставкой для ног', 'Экран 15,4″ и проекция 95″')],
     'lynkco-900': [('img', '6 мест: два кресла во втором ряду', 'Экран 30″ 6K спереди и 30″ сзади')],
 }
+
+
+# служебные хвосты исследователей в видимых подписях («уточнить») – убираем (29.11.2026)
+PRAVKI = {
+    'avatr-06': [('Мультимедиа Huawei HarmonySpace 5. Отдельный экран 35,4″ под лобовым стеклом – по части источников, уточнить.',
+                  'Центральный экран 15,6″, мультимедиа Huawei HarmonySpace 5.')],
+    'avatr-07': [('Британская аудиосистема Meridian. Число динамиков в версии Elite нужно уточнить.', 'Британская аудиосистема Meridian.')],
+}
+
+
+def pravki(p, rs):
+    for a, b in PRAVKI.get(rs, []):
+        p = patch(p, a, b, f'{rs}: правка «{a[:30]}»')
+    return p
 
 
 def fig_re(cap):
@@ -858,6 +915,7 @@ def main():
         page = komplektacii(page, rs)
         page = obzor(page, rs, site_slug, pub)
         page = foto(page, rs)
+        page = pravki(page, rs)
         page = plashki(page, rs, site_slug, pub)
         page = raskladka(page, rs)
         # рендеры с фоном (Xiaomi) -> вырезанные копии из scripts/karty/vyrezki/
@@ -906,6 +964,9 @@ def main():
                     orig = one(r'"paths":\{[^\]]*?"' + kind + r'":"([^"]+)"', js, f'{rs}: путь {kind}').group(1)
                     fix[orig.replace('{code}--{shot}.webp', f)] = f'/kartochki/{site_slug}/cfg-fix/{f}?v={v}'
             js += '\nwindow.ZEEKR_CFG.fix = ' + json.dumps(fix, ensure_ascii=False) + ';\n'
+        if rs in HERO_AS:
+            js += ('\n(function (D) { D.heroAs = "%s"; D.shots = D.shots.filter(function (s) { return s.id !== D.heroAs; });'
+                   ' D.shots[0].label = "Спереди ¾"; })(window.ZEEKR_CFG);\n' % HERO_AS[rs])
         open(f'{pub}/kartochki/{site_slug}/cfg-data.js', 'w', encoding='utf-8').write(js)
         astro_route(site, url, site_slug)
         index.append(site_slug)
