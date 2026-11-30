@@ -31,9 +31,15 @@ MAP = {
     'lixiang-i6': 'lixiang-i6', 'lixiang-i8': 'lixiang-i8', 'lixiang-i9': 'lixiang-i9',
     'zeekr-001-fr': 'zeekr-001-fr', 'zeekr-007-gt': 'zeekr-007-gt', 'zeekr-009-grand': 'zeekr-009-grand', 'zeekr-mix': 'zeekr-mix',
     'xiaomi-su7-ultra': 'xiaomi-su7-ultra', 'avatr-06': 'avatr-06', 'avatr-07': 'avatr-07',
+    # партия 3 (30.11.2026)
+    'avatr-06t': 'avatr-06t', 'avatr-07l': 'avatr-07l',
+    'lynkco-07': 'lynk-co-07', 'lynkco-09': 'lynk-co-09', 'lynkco-z20': 'lynk-co-z20',
+    'geely-e5': 'geely-galaxy-e5', 'geely-starshine-6': 'geely-galaxy-starshine-6',
+    'geely-starship-7': 'geely-galaxy-starship-7', 'geely-xingyuan': 'geely-xingyuan',
+    'xpeng-g6': 'xpeng-g6',
 }
 # соседи в «Похожих» и «Сравнении»: карточка набора -> адрес на сайте (если такой страницы нет – ссылку снимаем)
-EXTRA_LINKS = {'lixiang-l6': 'lixiang-l6', 'zeekr-001': 'zeekr-001', 'lynkco-09': 'lynk-co-900-lynk-co-09'}
+EXTRA_LINKS = {'lixiang-l6': 'lixiang-l6', 'zeekr-001': 'zeekr-001'}  # 09 с 30.11.2026 – своя карточка
 STATIC_LINKS = {}  # /su7-ultra/ – демо-страница (noindex); с 29.11.2026 у SU7 Ultra своя карточка
 TG = 'https://t.me/manager_evolutioncar_bot'
 CFG_BASE = 'https://tema-mail.github.io/{proj}/'
@@ -478,6 +484,13 @@ def cfg_names(js, rs):
 
 # обзор «Экстерьер»: подпись про цвета или диски – коллаж из рендеров конфигуратора (scripts/karty/obzor/<образец>/)
 OBZOR = {
+    # третья партия (30.11.2026): «Диски …» показывали машину целиком – ставим крупный план колеса (kollazhi.py)
+    'lynkco-09': [('Диски 20″', 'diski.webp', 'Lynk & Co 09: диски 20″ крупным планом')],
+    'geely-e5': [('Диски 18–19″', 'diski.webp', 'Geely Galaxy E5: диски 18–19″ крупным планом')],
+    'geely-starshine-6': [('Диски 16–17″', 'diski.webp', 'Geely Galaxy Starshine 6: диски 16–17″ крупным планом')],
+    'geely-starship-7': [('Диски 18″ или 19″ Goodyear', 'diski.webp', 'Geely Galaxy Starship 7: диски 18″ крупным планом')],
+    'geely-xingyuan': [('Диски 16″', 'diski.webp', 'Geely Xingyuan: диски 16″ крупным планом')],
+    'xpeng-g6': [('Диски 18″, за доплату 20″', 'diski.webp', 'Xpeng G6: диски 18″ и 20″ крупным планом')],
     # вторая партия (29.11.2026, «не все фото с характеристиками соответствуют»): коллажи и крупные планы – kollazhi.py
     'lixiang-i6': [('Лидар и фары ADB', 'lidar.webp', 'Li Auto i6 спереди: лидар над лобовым стеклом и светодиодная полоса фар')],
     'lixiang-i8': [
@@ -575,6 +588,20 @@ def obzor(p, rs, site_slug, pub):
 # ключ: (строка таблицы, номер колонки версии с 0 – в порядке образца, до KOMPL)
 ND = 'нет данных'
 UTOCHNIT = {
+    # третья партия (30.11.2026). 06T Knight: carnewschina (741 км, 502 кВт) + ifanr/ifeng (89,33 кВт·ч 5C, диски 20″ серийно);
+    # про звук, пневмоподвеску и CDC у Knight источники расходятся – «нет данных»
+    'avatr-06t': {('Батарея', 2): '89,3 кВт·ч', ('На электричестве, CLTC', 2): '741 км', ('Зарядка 30–80 %', 2): 'около 10 мин',
+                  ('Диски', 2): '20″', ('Пневмоподвеска', 2): ND, ('Амортизаторы CDC', 2): ND, ('Динамики', 2): ND,
+                  ('Привод', 5): ND},
+    # 07L Elite: ifanr и autohome – CDC серийно, кресла «нулевая гравитация» только с Max+; про звук Elite данных нет
+    'avatr-07l': {('Амортизаторы CDC', 0): '✓', ('Кресло пассажира «нулевая гравитация»', 0): '–',
+                  ('Динамики', 0): ND, ('Парковка от места до места', 1): ND},
+    # 07 EM-P 126: auto-data, automoli, borderlesscar – 6,5 с у всех версий с запасом хода 126 км
+    'lynkco-07': {('Разгон 0–100 км/ч', 0): '6,5 с', ('Разгон 0–100 км/ч', 1): '6,5 с', ('Разгон 0–100 км/ч', 2): '6,5 с'},
+    # Z20 (в Китае «Лynk 20»): ifeng, autohome, ithome – CCD и Lynk Sound 23 динамика серийно; про передний холодильник 37,5 л расходятся
+    'lynkco-z20': {**{('Амортизаторы CCD', c): '✓' for c in range(5)},
+                   **{('Lynk Sound, 23 динамика', c): '✓' for c in range(5)},
+                   **{('Холодильники 37,5 и 6,8 л', c): '6,8 л серийно' for c in range(5)}},
     # 52 кВт·ч EREV: carnewschina 2026 params, chinaevpro – 10 мин 30–80 %
     'avatr-12': {('Зарядка 30–80 %', 0): 'около 10 мин', ('Зарядка 30–80 %', 1): 'около 10 мин'},
     # 230 Max/Ultra: разгон и CCD не объявлены; Harman Kardon – только Ultra (carnewschina, autohome)
@@ -646,6 +673,13 @@ def utochnit(p, rs):
 # ('shot', подпись, было, стало) – другой ракурс того же рендера; ('img', откуда, куда) – перенести снимок к другой подписи,
 # откуда становится текстовой плашкой; ('text', подпись) – подходящего снимка нет, остаётся плашка
 FOTO = {
+    # третья партия (30.11.2026): один кадр не повторяется под разными подписями; экран под стеклом – плашкой, как у Avatr 07
+    'avatr-06t': [('text', 'Экран 35,4″ 4K под стеклом')],
+    'avatr-07l': [('text', 'Экран 35,4″ под лобовым стеклом')],
+    'lynkco-07': [('text', 'Лидар во всех версиях')],
+    'lynkco-z20': [('text', 'Коэффициент сопротивления 0,25'), ('text', 'Feichi: карбоновый спойлер и обвес')],
+    'geely-xingyuan': [('text', 'Задний привод и короткие свесы')],
+    'xpeng-g6': [('text', 'Экран 15,6″ и приборы 10,25″')],
     # вторая партия (29.11.2026): у Li и Xiaomi int – панель с экраном, int2 – кресла; у Avatr int – панель, int2/int3 – кресла
     'lixiang-i6': [('shot', 'Пять мест', '--int.webp', '--int2.webp'), ('text', 'Холодильник'), ('shot', 'Экран 29″ 6K вместо двух', '--int2.webp', '--int.webp')],
     'lixiang-i8': [('text', 'Шесть мест, 2+2+2'), ('shot', 'Два экрана по 15,7″ и проекция', '--int2.webp', '--int.webp')],

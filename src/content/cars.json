@@ -4261,7 +4261,7 @@
   {
     "slug": "lynk-co-900-lynk-co-09",
     "brand": "Lynk&CO",
-    "title": "Lynk&CO 900 (Lynk & Co 09)",
+    "title": "Lynk & Co 900",
     "country": "china",
     "categories": [
       "Автомобили из Китая"
@@ -7492,6 +7492,578 @@
       {
         "label": "Батарея",
         "value": "93,7 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "avatr-06t",
+    "brand": "Avatr",
+    "title": "Avatr 06T",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/avatr-06t.jpg",
+    "description": "Электрический универсал · 450–712 кВт · 0–100 за 2,78 с · до 741 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Универсал"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "450–712 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "2,78 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 741 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "75,5 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "avatr-07l",
+    "brand": "Avatr",
+    "title": "Avatr 07L",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/avatr-07l.jpg",
+    "description": "Электрический кроссовер · 305–712 кВт · 0–100 за 3,7 с · до 725 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "305–712 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "3,7 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 725 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "89,3 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "lynk-co-07",
+    "brand": "Lynk & Co",
+    "title": "Lynk & Co 07",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lynk-co-07.jpg",
+    "description": "Гибридный седан · 300 кВт · до 126 км CLTC · до 1450 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Гибрид (PHEV)"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "300 кВт"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 126 км, CLTC"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 1450 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "18,4 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "lynk-co-09",
+    "brand": "Lynk & Co",
+    "title": "Lynk & Co 09",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "2025",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lynk-co-09.jpg",
+    "description": "Гибридный кроссовер · 408 кВт · 0–100 за 4,9 с · до 190 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2025"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Гибрид (PHEV)"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "408 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "4,9 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 190 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "40,1 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "lynk-co-z20",
+    "brand": "Lynk & Co",
+    "title": "Lynk & Co Z20",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/lynk-co-z20.jpg",
+    "description": "Электрический кроссовер · 245 кВт · 0–100 за 6,4 с · до 630 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "245 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "6,4 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 630 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "61,52 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "geely-galaxy-e5",
+    "brand": "Geely",
+    "title": "Geely Galaxy E5",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2027",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-galaxy-e5.jpg",
+    "description": "Электрический кроссовер · 245 кВт · 0–100 за 5,8 с · до 635 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2027"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "245 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "5,8 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 635 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "70 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "geely-galaxy-starshine-6",
+    "brand": "Geely",
+    "title": "Geely Galaxy Starshine 6",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "2027",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-galaxy-starshine-6.jpg",
+    "description": "Гибридный седан · 140 кВт · до 230 км CLTC · до 1880 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2027"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Гибрид (PHEV)"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "140 кВт"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 230 км, CLTC"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 1880 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "17 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "geely-galaxy-starship-7",
+    "brand": "Geely",
+    "title": "Geely Galaxy Starship 7",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-galaxy-starship-7.jpg",
+    "description": "Электрический кроссовер · 160 кВт · до 605 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "160 кВт"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 605 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "68,4 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "geely-xingyuan",
+    "brand": "Geely",
+    "title": "Geely Xingyuan",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-xingyuan.jpg",
+    "description": "Электрический хэтчбек · 85 кВт · до 480 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Хэтчбек"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "85 кВт"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 480 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "47,1 кВт·ч"
+      }
+    ]
+  },
+  {
+    "slug": "xpeng-g6",
+    "brand": "Xpeng",
+    "title": "Xpeng G6",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2026",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/xpeng-g6.jpg",
+    "description": "Электрический кроссовер · 218 кВт · 0–100 за 6,4 с · до 625 км CLTC",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2026"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "218 кВт"
+      },
+      {
+        "label": "Разгон 0–100 км/ч",
+        "value": "6,4 с"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 625 км, CLTC"
+      },
+      {
+        "label": "Батарея",
+        "value": "EREV, 430 км на батарее"
       }
     ]
   }

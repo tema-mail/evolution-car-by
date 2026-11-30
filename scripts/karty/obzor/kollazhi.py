@@ -17,10 +17,20 @@ SLUG = {'zeekr-x': 'zeekr-x', 'zeekr-007': 'zeekr-007', 'zeekr-009': 'zeekr-009'
         'xiaomi-su7': 'xiaomi-su7', 'xiaomi-yu7': 'xiaomi-yu7', 'lixiang-l9': 'lixiang-l9', 'lixiang-mega': 'lixiang-mega',
         'lynkco-08': 'lynk-co-08', 'lynkco-900': 'lynk-co-900-lynk-co-09',
         'lixiang-i6': 'lixiang-i6', 'lixiang-i8': 'lixiang-i8', 'zeekr-001-fr': 'zeekr-001-fr', 'zeekr-007-gt': 'zeekr-007-gt',
-        'zeekr-009-grand': 'zeekr-009-grand', 'zeekr-mix': 'zeekr-mix', 'xiaomi-su7-ultra': 'xiaomi-su7-ultra', 'avatr-07': 'avatr-07'}
+        'zeekr-009-grand': 'zeekr-009-grand', 'zeekr-mix': 'zeekr-mix', 'xiaomi-su7-ultra': 'xiaomi-su7-ultra', 'avatr-07': 'avatr-07',
+        # партия 3 (30.11.2026)
+        'lynkco-09': 'lynk-co-09', 'geely-e5': 'geely-galaxy-e5', 'geely-starshine-6': 'geely-galaxy-starshine-6',
+        'geely-starship-7': 'geely-galaxy-starship-7', 'geely-xingyuan': 'geely-xingyuan', 'xpeng-g6': 'xpeng-g6'}
 
 # диски: ряды плиток (код опции, подпись); kolesо – центр и радиус переднего колеса на виде сбоку (или ракурс wheel у Li)
 SPEC = {
+    # партия 3 (30.11.2026): у этих моделей варианты дисков не меняют рендер – показываем крупный план переднего колеса
+    'lynkco-09': {'diski': {'shot': 'hero', 'with': ['p1'], 'kol': (600, 385, 88), 'rows': [[('p1', 'Диски 20″')]]}},
+    'geely-e5': {'diski': {'shot': 'side', 'with': ['p2'], 'kol': (285, 352, 97), 'rows': [[('p2', 'Диски 18–19″')]]}},
+    'geely-starshine-6': {'diski': {'shot': 'side', 'with': ['p1'], 'kol': (268, 355, 92), 'rows': [[('p1', 'Диски 16–17″')]]}},
+    'geely-starship-7': {'diski': {'shot': 'side', 'with': ['p1'], 'kol': (355, 455, 108), 'rows': [[('p1', 'Диски 18″ или 19″')]]}},
+    'geely-xingyuan': {'diski': {'shot': 'hero', 'with': ['p1'], 'kol': (248, 435, 112), 'rows': [[('p1', 'Диски 16″')]]}},
+    'xpeng-g6': {'diski': {'shot': 'side', 'with': ['p1v0'], 'kol': (322, 395, 85), 'rows': [[('w1v0', 'Диски 18″'), ('w2v0', 'Диски 20″')]]}},
     'zeekr-x': {
         'diski': {'shot': 'side', 'with': ['Z003PC007'], 'kol': (245, 497, 92), 'rows': [
             [('Z003PC010', '18″ «Звезда»'), ('Z003PC011', '19″ «Гуанъяо»'), ('Z003PC012', '19″ «Вихрь»'), ('Z003PC013', '19″ «Пропеллер»')],
