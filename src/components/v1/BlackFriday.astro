@@ -244,11 +244,15 @@ const run = [...blackFriday.items, ...blackFriday.items];
   }
 
   /* ––– шар с подарком ––– */
+  /* Шар сидит ВЫШЕ круглой кнопки виджета Битрикс24: она фиксирована в 50 px
+     от нижнего и правого края, размером 66×66 и с z-index 10150, то есть
+     всегда поверх шара. Пока шар стоял у самого низа, он накрывал кнопку и
+     мешал по ней нажать (замечено владельцем 01.12.2026). 50 + 66 + 12 = 128. */
   .gift {
     position: fixed;
     z-index: 65;
     right: 14px;
-    bottom: calc(18px + env(safe-area-inset-bottom));
+    bottom: calc(128px + env(safe-area-inset-bottom));
     width: 124px;
   }
   .gift[hidden] { display: none; }
@@ -273,7 +277,7 @@ const run = [...blackFriday.items, ...blackFriday.items];
   }
   @keyframes gift-float { 50% { transform: translateY(-7px) rotate(-3deg); } }
   @media (max-width: 767px) {
-    .gift { right: 8px; width: 96px; }
+    .gift { right: 8px; width: 96px; bottom: calc(126px + env(safe-area-inset-bottom)); }
     /* На телефоне баннер cookie занимает весь низ экрана, и шар ложится
        прямо на кнопку «Понятно». Пока баннер висит, шара нет – он появится,
        как только человек ответит. На ширине от 768 px баннер уже уже шара
