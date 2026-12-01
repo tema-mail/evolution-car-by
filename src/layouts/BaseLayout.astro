@@ -1,6 +1,7 @@
 ---
 import '../styles/base.css';
 import CookieConsent from '../components/v1/CookieConsent.astro';
+import BlackFriday from '../components/v1/BlackFriday.astro';
 import { analytics, site } from '../content/site';
 import Intro from '../components/v1/Intro.astro';
 import { productByPath, pageProductJson } from '../lib/product';
@@ -423,6 +424,9 @@ const b24Url = /^https:\/\/[a-z0-9.-]+\.bitrix24\.[a-z]{2,3}\/[A-Za-z0-9_/.-]+\.
     }
     <CookieConsent />
     {theme === 'v1' && <Intro />}
+    {/* Акция «Чёрная пятница»: полоса перед шапкой и шар с подарком.
+        Сроки проверяет сам компонент – после 31.12.2026 исчезнет без правок. */}
+    <BlackFriday />
     <slot />
     {
       ymId && (

@@ -1,0 +1,312 @@
+---
+/**
+ * Акция «Чёрная пятница»: бегущая строка сверху и шар с подарком справа внизу.
+ * Сделано по образцу сайта сервиса (evolutioncarservice.com), но в своей
+ * оранжевой гамме – акцент темы `--c-accent`.
+ *
+ * Тексты и сроки – в `content/popups.ts` (`blackFriday`), здесь только показ.
+ * Сайт статический, поэтому срок проверяет скрипт в браузере, а не сборка:
+ * после 31.12.2026 полоса и шар убираются сами, без новой выкладки.
+ *
+ * Полоса идёт в обычном потоке перед шапкой: она уезжает при прокрутке, а
+ * липкая шапка встаёт на своё место сама – сдвигать её не нужно.
+ *
+ * Нажатие на полосу и на шар открывает окно акции (`ModalHost`, вид `bf`).
+ * Там, где острова окна нет, ссылки ведут к форме на главной – поэтому это
+ * ссылки, а не кнопки.
+ */
+import { blackFriday } from '../../content/popups';
+
+// Строка повторяется дважды: лента едет на -50 %, и второй проход
+// подхватывает первый без разрыва.
+const run = [...blackFriday.items, ...blackFriday.items];
+---
+
+<div class="bf" role="region" aria-label="Акция Чёрная пятница" data-bf hidden>
+  <div class="bf__in">
+    <a class="bf__l" href="/#final" data-open="bf"><i></i>BLACK FRIDAY</a>
+
+    <a class="bf__run" href="/#final" data-open="bf" aria-label={`${blackFriday.title}. ${blackFriday.stripCta}`}>
+      <span class="bf__trk">
+        {run.map((item) => <span set:html={item} />)}
+      </span>
+    </a>
+
+    <a class="bf__b" href="/#final" data-open="bf">{blackFriday.stripCta}</a>
+
+    <button class="bf__x" type="button" data-bf-close aria-label="Скрыть полосу акции">×</button>
+  </div>
+</div>
+
+<aside class="gift" aria-label="Акция Чёрная пятница" data-gift hidden>
+  <a class="gift__open" href="/#final" data-gift-open aria-label={`${blackFriday.title} – получить подбор`}>
+    <img src="/img/gift-bf.webp" width="360" height="360" alt="" decoding="async" loading="lazy" />
+  </a>
+  <button class="gift__x" type="button" data-gift-close aria-label="Скрыть подарок">×</button>
+</aside>
+
+<script>
+  import { blackFridayOn } from '../../content/popups';
+
+  const strip = document.querySelector<HTMLElement>('[data-bf]');
+  const gift = document.querySelector<HTMLElement>('[data-gift]');
+
+  // Акция кончилась – ни полосы, ни шара. Разметка остаётся в HTML (сайт
+  // статический), поэтому убираем её здесь.
+  if (!blackFridayOn()) {
+    strip?.remove();
+    gift?.remove();
+  } else {
+    const hidden = (key: string): boolean => {
+      try { return !!sessionStorage.getItem(key); } catch { return false; }
+    };
+    const hide = (key: string): void => {
+      try { sessionStorage.setItem(key, '1'); } catch { /* приватный режим – скроем до перезагрузки */ }
+    };
+
+    // Закрыли полосу или шар – до конца визита не возвращаем.
+    if (strip) {
+      if (hidden('ec-bf-strip')) strip.remove();
+      else {
+        strip.hidden = false;
+        document.body.classList.add('bf-on');
+        strip.querySelector('[data-bf-close]')?.addEventListener('click', () => {
+          hide('ec-bf-strip');
+          strip.remove();
+        });
+      }
+    }
+
+    if (gift) {
+      if (hidden('ec-bf-gift')) gift.remove();
+      else {
+        gift.hidden = false;
+        gift.querySelector('[data-gift-close]')?.addEventListener('click', () => {
+          hide('ec-bf-gift');
+          gift.remove();
+        });
+
+        // Нажали на шар: конфети разлетается из центра экрана, окно акции
+        // открывается следом – поверх родного диалога конфети не видно.
+        // Если острова окна на странице нет (он есть не везде), ссылка
+        // работает как обычная: уводит к форме на главной.
+        gift.querySelector('[data-gift-open]')?.addEventListener('click', (e) => {
+          if (!document.documentElement.dataset.ecModal) return;
+          e.preventDefault();
+          const pause = konfeti();
+          setTimeout(() => document.dispatchEvent(new CustomEvent('ec:bf-open')), pause);
+        });
+      }
+    }
+  }
+
+  /** Салют из конфети. Возвращает, сколько ждать до окна. */
+  function konfeti(): number {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return 0;
+    const cvet = ['#ff5102', '#ffa059', '#ffd7a8', '#ffffff', '#11151d'];
+    const box = document.createElement('div');
+    const R = Math.min(innerWidth, innerHeight);
+    box.className = 'konf';
+    box.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 70; i++) {
+      const p = document.createElement('i');
+      const ug = Math.random() * Math.PI * 2;
+      const dl = R * (0.18 + Math.random() * 0.34);
+      p.style.setProperty('--dx', `${Math.round(Math.cos(ug) * dl)}px`);
+      p.style.setProperty('--dy', `${Math.round(Math.sin(ug) * dl * 0.75)}px`);
+      p.style.setProperty('--fall', `${Math.round(R * (0.2 + Math.random() * 0.3))}px`);
+      p.style.setProperty('--rot', `${Math.round(Math.random() * 900 - 450)}deg`);
+      p.style.animationDelay = `${Math.round(Math.random() * 120)}ms`;
+      p.style.background = cvet[i % cvet.length];
+      if (i % 3 === 0) { p.style.width = '7px'; p.style.height = '13px'; }
+      if (i % 4 === 0) p.style.borderRadius = '50%';
+      box.appendChild(p);
+    }
+    document.body.appendChild(box);
+    setTimeout(() => box.remove(), 1600);
+    return 620;
+  }
+</script>
+
+<style is:global>
+  /* ––– бегущая строка акции ––– */
+  .bf {
+    position: relative;
+    z-index: 61;
+    background: linear-gradient(110deg, #00040c 0%, #00040c 26%, #7a2600 40%, #ff5102 50%, #7a2600 60%, #00040c 74%, #00040c 100%);
+    background-size: 250% 100%;
+    animation: bf-flow 9s linear infinite;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    color: #fff;
+    overflow: hidden;
+  }
+  @keyframes bf-flow {
+    from { background-position: 100% 50%; }
+    to { background-position: -150% 50%; }
+  }
+  .bf__in {
+    display: flex;
+    align-items: center;
+    height: 46px;
+    font-size: .9375rem;
+    white-space: nowrap;
+  }
+  .bf__l {
+    flex: 0 0 auto;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding-inline: clamp(.75rem, .3rem + 1.6vw, 1.25rem);
+    background: #000206;
+    font-family: var(--font-display);
+    font-size: .875rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    color: #fff;
+  }
+  .bf__l i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--c-accent);
+    animation: bf-blink 1.4s ease-in-out infinite;
+  }
+  @keyframes bf-blink { 50% { opacity: .25; } }
+  .bf__run {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: #fff;
+    mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  }
+  .bf__trk {
+    display: flex;
+    width: max-content;
+    animation: bf-run 40s linear infinite;
+  }
+  .bf:hover .bf__trk { animation-play-state: paused; }
+  @keyframes bf-run {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .bf__trk span {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.125rem;
+    padding-right: 1.125rem;
+  }
+  .bf__trk span::after {
+    content: '◆';
+    font-size: 8px;
+    color: rgba(255, 255, 255, .4);
+  }
+  .bf__trk b { font-weight: 600; }
+  .bf__b {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: .375rem;
+    margin-inline: .875rem .5rem;
+    padding: .5rem 1.125rem;
+    border-radius: var(--r-pill);
+    background: var(--c-accent);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18);
+    color: var(--c-btn-text);
+    font-size: .8125rem;
+    font-weight: var(--btn-weight);
+    letter-spacing: var(--btn-ls);
+    text-transform: var(--btn-transform);
+    transition: background .2s, transform .2s;
+  }
+  .bf__b::after { content: '›'; font-size: 1.0625rem; line-height: 1; }
+  .bf__b:hover { background: var(--c-accent-hover); transform: translateY(-1px); }
+  .bf__x {
+    flex: 0 0 auto;
+    width: 30px;
+    height: 30px;
+    margin-right: .625rem;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: rgba(255, 255, 255, .6);
+    font-size: 1.125rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .bf__x:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+
+  @media (max-width: 767px) {
+    /* На телефоне остаётся только строка: кнопка и подпись не влезают. */
+    .bf__l, .bf__b { display: none; }
+    .bf__in { height: 40px; font-size: .875rem; }
+  }
+
+  /* ––– шар с подарком ––– */
+  .gift {
+    position: fixed;
+    z-index: 65;
+    right: 14px;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    width: 124px;
+  }
+  .gift[hidden] { display: none; }
+  .gift__open {
+    display: block;
+    animation: gift-float 3.6s ease-in-out infinite;
+  }
+  .gift__open img { display: block; width: 100%; height: auto; }
+  .gift__x {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 26px;
+    height: 26px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 4, 12, .78);
+    color: #fff;
+    font-size: .9375rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  @keyframes gift-float { 50% { transform: translateY(-7px) rotate(-3deg); } }
+  @media (max-width: 767px) {
+    .gift { right: 8px; width: 96px; }
+    /* На телефоне баннер cookie занимает весь низ экрана, и шар ложится
+       прямо на кнопку «Понятно». Пока баннер висит, шара нет – он появится,
+       как только человек ответит. На ширине от 768 px баннер уже уже шара
+       и не пересекается с ним. */
+    body:has(#cookie-bar:not([hidden])) .gift { display: none; }
+  }
+
+  /* ––– конфети при нажатии на шар ––– */
+  .konf {
+    position: fixed;
+    inset: 0;
+    z-index: 115;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .konf i {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    margin: -5px 0 0 -5px;
+    border-radius: 2px;
+    animation: konf 1.3s cubic-bezier(.15, .62, .36, 1) forwards;
+  }
+  @keyframes konf {
+    0% { transform: translate(0, 0) scale(.4) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    45% { transform: translate(calc(var(--dx) * .72), var(--dy)) scale(1) rotate(calc(var(--rot) * .5)); opacity: 1; }
+    100% { transform: translate(var(--dx), calc(var(--dy) + var(--fall))) scale(1) rotate(var(--rot)); opacity: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bf, .bf__trk, .bf__l i, .gift__open { animation: none; }
+  }
+</style>

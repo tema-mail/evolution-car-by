@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import Quiz from './Quiz';
 import LeadForm from './LeadForm';
-import { popups } from '../../content/popups';
+import { popups, blackFriday, blackFridayOn } from '../../content/popups';
 
-type Kind = 'quiz' | 'video' | 'lead' | 'hello' | 'stay' | null;
+type Kind = 'quiz' | 'video' | 'lead' | 'hello' | 'stay' | 'bf' | null;
 
 /** Показанные окна помним на визит: второй раз человека не дёргаем. */
 const SEEN = 'ec-popup-seen';
@@ -42,7 +42,7 @@ export default function ModalHost({
       const trigger = (e.target as HTMLElement).closest<HTMLElement>('[data-open]');
       if (!trigger) return;
       const value = trigger.dataset.open;
-      if (value === 'quiz' || value === 'video' || value === 'lead') {
+      if (value === 'quiz' || value === 'video' || value === 'lead' || value === 'bf') {
         e.preventDefault();
         setAction(trigger.textContent?.trim().slice(0, 60) || 'Оставить заявку');
         setKind(value);
@@ -52,16 +52,35 @@ export default function ModalHost({
     return () => document.removeEventListener('click', onClick);
   }, []);
 
+  // Полоса акции и шар с подарком (BlackFriday.astro) живут вне острова:
+  // по этому признаку они понимают, что окно на странице есть и ссылку можно
+  // перехватить. Без острова (есть не на всех страницах) их ссылки ведут
+  // к форме на главной, как обычные.
+  useEffect(() => {
+    document.documentElement.dataset.ecModal = '1';
+    const onGift = () => setKind('bf');
+    document.addEventListener('ec:bf-open', onGift);
+    return () => {
+      delete document.documentElement.dataset.ecModal;
+      document.removeEventListener('ec:bf-open', onGift);
+    };
+  }, []);
+
   // Окно по таймеру и окно при уходе. Открываем только если человек сейчас
   // ничего не смотрит сам: перебивать открытый квиз или форму нельзя.
   useEffect(() => {
     // Заявка уже отправлена – больше не предлагаем ничего.
     const done = () => { try { return !!sessionStorage.getItem('ec-lead-sent'); } catch { return false; } };
 
+    // Пока идёт «Чёрная пятница», через 10 секунд показываем окно акции,
+    // а не обычное «Не можете определиться с выбором?»: два окна подряд
+    // человека только раздражают. Акция кончилась – вернулось прежнее.
+    const bf = blackFridayOn();
+    const first: Exclude<Kind, null> = bf ? 'bf' : 'hello';
     let timer = 0;
-    if (!seen('hello') && !done()) {
+    if (!seen(first) && !done()) {
       timer = window.setTimeout(() => {
-        setKind((cur) => (cur ? cur : (markSeen('hello'), setAction(popups.hello.title), 'hello')));
+        setKind((cur) => (cur ? cur : (markSeen(first), setAction(bf ? blackFriday.title : popups.hello.title), first)));
       }, popups.delaySec * 1000);
     }
 
@@ -151,6 +170,30 @@ export default function ModalHost({
             source={popups.hello.source}
           />
           <p class="lead-modal__note">{popups.hello.note}</p>
+        </div>
+      )}
+
+      {/* Окно акции «Чёрная пятница»: по нажатию на полосу сверху, на шар
+          с подарком и само через 10 секунд, пока акция идёт. Тексты и сроки –
+          в content/popups.ts. */}
+      {kind === 'bf' && (
+        <div class="lead-modal lead-modal--bf">
+          <span class="lead-modal__tag"><i />{blackFriday.tag}</span>
+          <p class="lead-modal__title">{blackFriday.title}</p>
+          <p class="lead-modal__text">{blackFriday.text}</p>
+          <ul class="lead-modal__terms">
+            {blackFriday.terms.map((t) => (
+              <li key={t} dangerouslySetInnerHTML={{ __html: t }} />
+            ))}
+          </ul>
+          <LeadForm
+            namePlaceholder="Ваше имя"
+            phonePlaceholder="Ваш номер телефона"
+            cta={blackFriday.cta}
+            success={success}
+            source={blackFriday.source}
+          />
+          <p class="lead-modal__note">{blackFriday.note}</p>
         </div>
       )}
 
