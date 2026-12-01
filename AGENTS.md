@@ -380,7 +380,16 @@ PHP читает файл на каждом запросе. Перед прав�
   `server/lead.php`. Правилась карта миграции – сначала пересобрать конфиг:
   `node scripts/gen-redirects.mjs htaccess > deploy/htaccess`, он уйдёт при
   следующей заливке.
-- **Соединение идёт через `claude-vps`** (`ssh -J`): Imunify на хостинге
+- **С сервера Claude выкладка идёт напрямую:** `DEPLOY_DIRECT=1 zsh deploy/release.sh`.
+  Хостинг пускает этот адрес (с него же выкладывается сайт сервиса,
+  `ev-minsk-hosting/deploy.sh`), а `claude-vps` и `firstvds-msk` здесь в ssh-конфиге
+  не заведены. Доступы собраны 01.12.2026 в `~/.config/hoster-by/dostup.env`
+  (`SSH_LOGIN=h221108`, `SSH_HOST=vh171.hoster.by`, `DEPLOY_KEY=~/.ssh/hosterby_evo` –
+  ключ здесь зовётся иначе, чем на маке). Последний шаг release.sh проверяет живой
+  сайт через `claude-vps` и на этом сервере падает уже ПОСЛЕ заливки: сайт выложен,
+  проверить надо самому – `curl` на `https://evolutioncar.by/` (ждём 200) и
+  `https://admin.evolutioncar.by/` (ждём 401).
+- **С мака соединение идёт через `claude-vps`** (`ssh -J`): Imunify на хостинге
   банит адрес за частые запросы, и прямой ssh с мака отваливается. По той же
   причине проверять живой сайт надо с claude-vps, а не с мака: с мака он может
   отдавать 000 при полностью рабочем сайте. `DEPLOY_DIRECT=1` – пойти напрямую,
