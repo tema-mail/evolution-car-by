@@ -137,6 +137,38 @@ function LeadsView({ leads, example, cats: catNames, onStage }: {
   );
 }
 
+/** Заявки из виджета Битрикс24. Они уходят прямо в CRM Битрикса, мимо
+    нашего приёмника, поэтому на доске их нет. Свой счётчик сайта ловит
+    сам факт отправки (время и страницу) – показываем его отдельной лентой,
+    чтобы было видно, что заявка была (владелец 03.12.2026: «чтобы в админке
+    отражались, подписать, что это виджет Битрикс»). */
+function B24Widget() {
+  const [d, setD] = useState<{ n: number; list: { at: string; page: string }[] } | null>(null);
+  useEffect(() => {
+    fetch('/api/events.php?days=30', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => j && setD({ n: j.total?.b24 ?? 0, list: Array.isArray(j.b24) ? j.b24 : [] }))
+      .catch(() => { /* лента вспомогательная – без неё доска работает */ });
+  }, []);
+  if (!d) return null;
+  return (
+    <details class="demo-note" style="display:block;border-color:#b9d7f0;background:#f2f8fd;color:#23415c">
+      <summary style="cursor:pointer">
+        <b>Виджет Битрикс24: {d.n}</b> за 30 дней · имя и телефон смотрите в CRM Битрикс24, сюда приходят время и страница
+      </summary>
+      {d.list.length ? (
+        <ul style="margin:8px 0 0;padding-left:18px">
+          {d.list.slice(0, 20).map((x) => (
+            <li>{dt(x.at)} · <a href={`https://evolutioncar.by${x.page}`} target="_blank" rel="noopener">{x.page}</a> · виджет Битрикс24</li>
+          ))}
+        </ul>
+      ) : (
+        <p style="margin:8px 0 0">За 30 дней заявок через виджет не было. Счёт ведётся с 03.12.2026 – раньше сайт их не ловил.</p>
+      )}
+    </details>
+  );
+}
+
 export default function Leads({ sample, cats }: { sample: Lead[]; cats: Record<string, string> }) {
   const [state, setState] = useState<{ kind: 'loading' | 'ok' | 'error'; leads: Lead[]; text?: string }>({ kind: 'loading', leads: [] });
   const [example, setExample] = useState(false);
@@ -170,6 +202,7 @@ export default function Leads({ sample, cats }: { sample: Lead[]; cats: Record<s
   const empty = !state.leads.length;
   return (
     <div>
+      <B24Widget />
       {(empty || state.kind === 'error') && (
         <p class="demo-note">
           {state.kind === 'error'
