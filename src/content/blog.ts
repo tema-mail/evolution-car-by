@@ -114,9 +114,13 @@ import { changanQiyuanQ05Review } from './blog/changan-qiyuan-q05-review';
 import { zeekr7xIzKitaya } from './blog/zeekr-7x-iz-kitaya';
 import { posledovatelnyyGibrid } from './blog/posledovatelnyy-gibrid';
 import { jetourDashing15Ili16 } from './blog/jetour-dashing-1-5-ili-1-6';
+import { geelyBoyueLKomplektacii } from './blog/geely-boyue-l-komplektacii';
+import { kiaSorentoDizel } from './blog/kia-sorento-dizel';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  kiaSorentoDizel,
+  geelyBoyueLKomplektacii,
   jetourDashing15Ili16,
   posledovatelnyyGibrid,
   zeekr7xIzKitaya,
