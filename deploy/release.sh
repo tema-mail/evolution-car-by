@@ -25,8 +25,32 @@ export PATH="$HOME/.local/node/bin:$PATH"
 # Без этого адреса sitemap и canonical уедут на зеркало tema-mail.github.io.
 export PUBLIC_SITE_URL="${PUBLIC_SITE_URL:-https://evolutioncar.by}"
 
+# Сверка с боевым. 03.12.2026 выкладка из копии, отставшей на 40+ коммитов,
+# откатила сайт: пропали карточки, акция «Чёрная пятница» и правки других чатов
+# (ветки prod, karty-kitay, chernaya-pyatnica живут параллельно). Каждая
+# выкладка кладёт на сайт build-commit.txt; если коммита с боевого нет в
+# собираемой версии – значит, мы затрём чужую работу, и заливки не будет.
+echo "0/4 сверка с боевым"
+if [[ "${DEPLOY_DIRECT:-}" == "1" ]]; then
+  zhivoy=$(curl -s --max-time 20 "$PUBLIC_SITE_URL/build-commit.txt" 2>/dev/null || true)
+else
+  zhivoy=$(ssh -o ConnectTimeout=25 claude-vps "curl -s --max-time 20 '$PUBLIC_SITE_URL/build-commit.txt'" 2>/dev/null || true)
+fi
+zhivoy=$(print -r -- "$zhivoy" | head -1 | tr -dc '0-9a-f' | cut -c1-40)
+if [[ ${#zhivoy} -eq 40 ]]; then
+  git fetch -q --all 2>/dev/null || true
+  git cat-file -e "$zhivoy^{commit}" 2>/dev/null \
+    || { echo "   НЕ ВЫКЛАДЫВАЮ: на боевом коммит ${zhivoy:0:7}, его нет в этой копии – git fetch и встать на ветку с ним" >&2; exit 1; }
+  git merge-base --is-ancestor "$zhivoy" HEAD \
+    || { echo "   НЕ ВЫКЛАДЫВАЮ: на боевом ${zhivoy:0:7}, а в сборке его нет – затрём чужую работу. Ветки с ним: $(git branch -a --contains "$zhivoy" | tr -d ' *' | tr '\n' ' ')" >&2; exit 1; }
+  echo "   на боевом ${zhivoy:0:7}, он входит в сборку"
+else
+  echo "   метки build-commit.txt на боевом нет – сверку пропускаю (после этой выкладки появится)"
+fi
+
 echo "1/4 сборка ($PUBLIC_SITE_URL)"
 npm run build
+git rev-parse HEAD > dist/build-commit.txt
 
 echo "2/4 проверки перед заливкой"
 fail() { echo "   НЕ ВЫКЛАДЫВАЮ: $1" >&2; exit 1; }
