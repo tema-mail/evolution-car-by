@@ -9,7 +9,7 @@
  *
  * Лежит внутри закрытого каталога кабинета – доступ проверяет Apache.
  *
- * GET /api/admin/events?days=30 → {days, total, actions, intents, cr, done, pages:[…]}
+ * GET /api/admin/events?days=30 → {days, total, actions, intents, cr, done, pages:[…], b24:[{at, page}]}
  */
 declare(strict_types=1);
 
@@ -47,6 +47,10 @@ if (!is_readable($file)) {
 
 $total = array_fill_keys(KINDS, 0);
 $pages = [];
+// Заявки из виджета Битрикс24 поштучно – для ленты в разделе «Заявки».
+// Имени и телефона тут нет: они уходят прямо в CRM Битрикса, а наш счётчик
+// знает только время и страницу.
+$b24 = [];
 $handle = fopen($file, 'rb');
 if ($handle === false) {
     http_response_code(500);
@@ -70,6 +74,10 @@ while (($line = fgets($handle)) !== false) {
     }
     $pages[$page][$kind]++;
     $total[$kind]++;
+    if ($kind === 'b24') {
+        $b24[] = ['at' => (string) $row['at'], 'page' => $page];
+        if (count($b24) > 50) { array_shift($b24); }
+    }
     if (in_array($kind, ACTIONS, true)) {
         $pages[$page]['actions']++;
     }
@@ -92,4 +100,5 @@ echo json_encode([
     'cr' => $total['pv'] > 0 ? round($actions / $total['pv'] * 100, 2) : 0.0,
     'done' => $done,
     'pages' => $list,
+    'b24' => array_reverse($b24),                  // свежие сверху, не больше 50
 ], JSON_UNESCAPED_UNICODE);

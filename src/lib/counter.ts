@@ -102,8 +102,11 @@ export function initCounter(): void {
   );
 
   // Форма в виджете Битрикс24: виджет шлёт своё событие при успешной отправке.
-  // Названия событий у разных версий виджета отличаются – слушаем оба.
-  for (const name of ['b24:form:submit:success', 'onCrmFormSubmit']) {
+  // Нынешний виджет шлёт «b24:form:send:success» (пространство «b24:form» +
+  // событие «send:success» в коде app.bundle Битрикса), старый – «onCrmFormSubmit».
+  // До 03.12.2026 здесь ждали «b24:form:submit:success» – такого события нет,
+  // и ни одна заявка из виджета не считалась ни у нас, ни в Метрике.
+  for (const name of ['b24:form:send:success', 'onCrmFormSubmit']) {
     window.addEventListener(name, () => track('b24'));
   }
 }
