@@ -116,9 +116,19 @@ import { posledovatelnyyGibrid } from './blog/posledovatelnyy-gibrid';
 import { jetourDashing15Ili16 } from './blog/jetour-dashing-1-5-ili-1-6';
 import { geelyBoyueLKomplektacii } from './blog/geely-boyue-l-komplektacii';
 import { kiaSorentoDizel } from './blog/kia-sorento-dizel';
+import { datchikDavleniyaVShinah } from './blog/datchik-davleniya-v-shinah';
+import { teplovoyNasosVElektromobile } from './blog/teplovoy-nasos-v-elektromobile';
+import { zapasHodaElektromobilya } from './blog/zapas-hoda-elektromobilya';
+import { deepalS07VersiiICena } from './blog/deepal-s07-versii-i-cena';
+import { hyundaiPalisadePokoleniya } from './blog/hyundai-palisade-pokoleniya';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  hyundaiPalisadePokoleniya,
+  deepalS07VersiiICena,
+  zapasHodaElektromobilya,
+  teplovoyNasosVElektromobile,
+  datchikDavleniyaVShinah,
   kiaSorentoDizel,
   geelyBoyueLKomplektacii,
   jetourDashing15Ili16,
