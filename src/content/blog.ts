@@ -121,9 +121,17 @@ import { teplovoyNasosVElektromobile } from './blog/teplovoy-nasos-v-elektromobi
 import { zapasHodaElektromobilya } from './blog/zapas-hoda-elektromobilya';
 import { deepalS07VersiiICena } from './blog/deepal-s07-versii-i-cena';
 import { hyundaiPalisadePokoleniya } from './blog/hyundai-palisade-pokoleniya';
+import { rekuperaciyaVElektromobile } from './blog/rekuperaciya-v-elektromobile';
+import { teslaModelYVersiiIZapasHoda } from './blog/tesla-model-y-versii-i-zapas-hoda';
+import { zeekr001RestaylingIKomplektacii } from './blog/zeekr-001-restayling-i-komplektacii';
+import { datchikiDavleniyaShinChevroletEquinox } from './blog/datchiki-davleniya-shin-chevrolet-equinox';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  datchikiDavleniyaShinChevroletEquinox,
+  zeekr001RestaylingIKomplektacii,
+  teslaModelYVersiiIZapasHoda,
+  rekuperaciyaVElektromobile,
   hyundaiPalisadePokoleniya,
   deepalS07VersiiICena,
   zapasHodaElektromobilya,
