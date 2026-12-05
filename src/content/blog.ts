@@ -130,9 +130,11 @@ import { geelyGalaxyE5IEx5ZapasHoda } from './blog/geely-galaxy-e5-i-ex5-zapas-h
 import { bydTangPokoleniyaIVersii } from './blog/byd-tang-pokoleniya-i-versii';
 import { bydSeal050607 } from './blog/byd-seal-05-06-07';
 import { kiaMohaveIzKorei } from './blog/kia-mohave-iz-korei';
+import { datchikDavleniyaVShinahBelgee } from './blog/datchik-davleniya-v-shinah-belgee';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  datchikDavleniyaVShinahBelgee,
   kiaMohaveIzKorei,
   bydSeal050607,
   bydTangPokoleniyaIVersii,
