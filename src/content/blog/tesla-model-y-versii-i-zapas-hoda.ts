@@ -275,7 +275,15 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             'Как работает сам насос – в разборе ' +
             '<a href="/blog/teplovoy-nasos-v-elektromobile/">теплового насоса</a>.',
         },
-              ],
+        {
+          t: 'img',
+          src: '/img/blog/tesla-model-y-versii-i-zapas-hoda-1.webp',
+          alt: 'Кроссовер без логотипов в снегу на трассе среди соснового леса в Беларуси зимним утром',
+          w: 1536,
+          h: 864,
+          caption: 'Зимой по трассе на 110 км/ч Model Y Long Range проходит около 330–340 км.',
+        },
+      ],
     },
     {
       h2: 'Tesla Model Y багажник и салон',
@@ -315,7 +323,15 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             '<b>Задний ряд</b> – экран для пассажиров есть у обновлённой версии, кроме американской Standard.',
           ],
         },
-              ],
+        {
+          t: 'img',
+          src: '/img/blog/tesla-model-y-versii-i-zapas-hoda-2.webp',
+          alt: 'Семья загружает лыжи и сумки в открытый багажник кроссовера во дворе жилого дома зимой',
+          w: 1536,
+          h: 864,
+          caption: 'Со сложенными задними спинками в Model Y помещаются лыжи и вещи на неделю.',
+        },
+      ],
     },
     {
       h2: 'Tesla Model Y 2026: что нового и стоит ли ждать',
