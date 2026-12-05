@@ -125,9 +125,19 @@ import { rekuperaciyaVElektromobile } from './blog/rekuperaciya-v-elektromobile'
 import { teslaModelYVersiiIZapasHoda } from './blog/tesla-model-y-versii-i-zapas-hoda';
 import { zeekr001RestaylingIKomplektacii } from './blog/zeekr-001-restayling-i-komplektacii';
 import { datchikiDavleniyaShinChevroletEquinox } from './blog/datchiki-davleniya-shin-chevrolet-equinox';
+import { bydSeaLion050607 } from './blog/byd-sea-lion-05-06-07';
+import { geelyGalaxyE5IEx5ZapasHoda } from './blog/geely-galaxy-e5-i-ex5-zapas-hoda';
+import { bydTangPokoleniyaIVersii } from './blog/byd-tang-pokoleniya-i-versii';
+import { bydSeal050607 } from './blog/byd-seal-05-06-07';
+import { kiaMohaveIzKorei } from './blog/kia-mohave-iz-korei';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  kiaMohaveIzKorei,
+  bydSeal050607,
+  bydTangPokoleniyaIVersii,
+  geelyGalaxyE5IEx5ZapasHoda,
+  bydSeaLion050607,
   datchikiDavleniyaShinChevroletEquinox,
   zeekr001RestaylingIKomplektacii,
   teslaModelYVersiiIZapasHoda,
