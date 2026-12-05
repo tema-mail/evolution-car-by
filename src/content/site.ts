@@ -66,6 +66,8 @@ export const analytics = {
   gtm: 'GTM-PRHR43Z7',
   /** Google Analytics 4 */
   ga4: 'G-TGNJ6VM7TQ',
+  /** Пиксель Meta (Facebook, Instagram) – Артём 05.12.2026 «поставь на сайт пиксель» */
+  metaPixel: '1774422113644036',
   /** Виджет Битрикс24 (CRM site button): загрузчик портала b28916048.bitrix24.by */
   bitrix24Widget: 'https://cdn-ru.bitrix24.by/b28916048/crm/site_button/loader_3_mf8tfr.js',
   /** Подтверждение прав в Яндекс.Вебмастере для аккаунта artemiy.galimov.

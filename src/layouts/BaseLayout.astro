@@ -117,6 +117,9 @@ const ymId = /^[0-9]{5,10}$/.test(ymRaw) ? ymRaw : null;
 const gaRaw = pick(import.meta.env.PUBLIC_GA_ID, analytics.ga4).toUpperCase();
 const gaId = /^G-[A-Z0-9]+$/.test(gaRaw) ? gaRaw : null;
 
+const metaRaw = pick(import.meta.env.PUBLIC_META_PIXEL, analytics.metaPixel);
+const metaPixelId = /^[0-9]{10,20}$/.test(metaRaw) ? metaRaw : null;
+
 // Виджет Битрикс24 с формой заявки и обратным звонком – тот же, что стоял
 // на Тильде. Принимаем только адрес на домене bitrix24, чтобы опечатка
 // в настройке не превратилась в загрузку чужого скрипта.
@@ -406,6 +409,31 @@ const b24Url = /^https:\/\/[a-z0-9.-]+\.bitrix24\.[a-z]{2,3}\/[A-Za-z0-9_/.-]+\.
     padding-bottom: 7px;
   }
 </style>
+    {
+      metaPixelId && (
+        <script is:inline define:vars={{ metaPixelId }}>
+          // Пиксель Meta (Facebook, Instagram) – Артём 05.12.2026: «поставь на
+          // сайт пиксель». Код Meta без изменений. Запуск – как у остальных
+          // рекламных скриптов, через ecDelay (решение 07.11.2026 про скорость:
+          // по первому действию, при уходе со страницы или через 7 с), и только
+          // на боевом домене: стенды и зеркала статистику рекламы не засоряют.
+          if (/(^|\.)evolutioncar\.by$/.test(location.hostname)) {
+            window.ecDelay(function () {
+              !function(f,b,e,v,n,t,s)
+              {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+              n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+              if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+              n.queue=[];t=b.createElement(e);t.async=!0;
+              t.src=v;s=b.getElementsByTagName(e)[0];
+              s.parentNode.insertBefore(t,s)}(window, document,'script',
+              'https://connect.facebook.net/en_US/fbevents.js');
+              fbq('init', metaPixelId);
+              fbq('track', 'PageView');
+            });
+          }
+        </script>
+      )
+    }
     {/* подключения отдельных страниц (карточки моделей: стили и тема карточки) */}
     <slot name="head" />
   </head>
@@ -418,6 +446,19 @@ const b24Url = /^https:\/\/[a-z0-9.-]+\.bitrix24\.[a-z]{2,3}\/[A-Za-z0-9_/.-]+\.
             height="0"
             width="0"
             style="display:none;visibility:hidden"
+          />
+        </noscript>
+      )
+    }
+    {
+      metaPixelId && (
+        <noscript>
+          <img
+            height="1"
+            width="1"
+            style="display:none"
+            src={`https://www.facebook.com/tr?id=${metaPixelId}&ev=PageView&noscript=1`}
+            alt=""
           />
         </noscript>
       )
