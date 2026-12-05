@@ -131,9 +131,13 @@ import { bydTangPokoleniyaIVersii } from './blog/byd-tang-pokoleniya-i-versii';
 import { bydSeal050607 } from './blog/byd-seal-05-06-07';
 import { kiaMohaveIzKorei } from './blog/kia-mohave-iz-korei';
 import { datchikDavleniyaVShinahBelgee } from './blog/datchik-davleniya-v-shinah-belgee';
+import { xiaomiSu7IYu7 } from './blog/xiaomi-su7-i-yu7';
+import { bydSongLDmIIliEv } from './blog/byd-song-l-dm-i-ili-ev';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  bydSongLDmIIliEv,
+  xiaomiSu7IYu7,
   datchikDavleniyaVShinahBelgee,
   kiaMohaveIzKorei,
   bydSeal050607,
