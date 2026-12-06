@@ -133,9 +133,19 @@ import { kiaMohaveIzKorei } from './blog/kia-mohave-iz-korei';
 import { datchikDavleniyaVShinahBelgee } from './blog/datchik-davleniya-v-shinah-belgee';
 import { xiaomiSu7IYu7 } from './blog/xiaomi-su7-i-yu7';
 import { bydSongLDmIIliEv } from './blog/byd-song-l-dm-i-ili-ev';
+import { zeekr9xVersiiICena } from './blog/zeekr-9x-versii-i-cena';
+import { avatr07IliAvatr11 } from './blog/avatr-07-ili-avatr-11';
+import { zeekrXVersiiIZapasHoda } from './blog/zeekr-x-versii-i-zapas-hoda';
+import { kakPropisatDatchikiDavleniyaVShinah } from './blog/kak-propisat-datchiki-davleniya-v-shinah';
+import { leapmotorC11Review } from './blog/leapmotor-c11-review';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  leapmotorC11Review,
+  kakPropisatDatchikiDavleniyaVShinah,
+  zeekrXVersiiIZapasHoda,
+  avatr07IliAvatr11,
+  zeekr9xVersiiICena,
   bydSongLDmIIliEv,
   xiaomiSu7IYu7,
   datchikDavleniyaVShinahBelgee,
