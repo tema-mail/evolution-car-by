@@ -230,7 +230,15 @@ export const zeekrXVersiiIZapasHoda: BlogArticle = {
           ],
           caption: 'По данным CarNewsChina для китайского рынка.',
         },
-                { t: 'h3', text: 'Чего ждать зимой' },
+        {
+          t: 'img',
+          src: '/img/blog/zeekr-x-versii-i-zapas-hoda-1.webp',
+          alt: 'Компактный электрокроссовер паркуется в узкий карман на заснеженной улице',
+          w: 1536,
+          h: 864,
+          caption: 'Короткий кузов – главный плюс в городе: место у тротуара находится чаще.',
+        },
+        { t: 'h3', text: 'Чего ждать зимой' },
         {
           t: 'list',
           items: [
@@ -399,7 +407,15 @@ export const zeekrXVersiiIZapasHoda: BlogArticle = {
               'не во всех версиях – проверяем по конкретной машине.',
           ],
         },
-                {
+        {
+          t: 'img',
+          src: '/img/blog/zeekr-x-versii-i-zapas-hoda-2.webp',
+          alt: 'Девушка укладывает пакеты с покупками в багажник компактного кроссовера у магазина',
+          w: 1536,
+          h: 864,
+          caption: '362 л багажника хватает на покупки и коляску, но не на отпуск вчетвером.',
+        },
+        {
           t: 'cta',
           title: 'Проверим Zeekr X до покупки',
           text:
