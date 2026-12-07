@@ -659,7 +659,7 @@ export const pervoeToPrignannoyMashiny: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'myfin.by: дилеры «БЕЛДЖИ» перестали обслуживать Geely параллельного импорта (24.03.2026)',
+      label: 'myfin.by: официальные дилеры перестали обслуживать Geely параллельного импорта (24.03.2026)',
       href: 'https://myfin.by/article/avto/beldzi-perestala-obsluzivat-avtomobili-geely-kitajskoj-sborki-pocemu-44494',
       checked: '2026-11-11',
     },

@@ -46,7 +46,7 @@ export const geelyGalaxyE5IEx5ZapasHoda: BlogArticle = {
           text:
             'Geely вывела Galaxy E5 на рынок Китая в августе 2024 года. За границей ту же машину ' +
             'продают как Geely EX5: в Европе, других странах и у нас – с 2025 года её собирает ' +
-            'белорусский завод «БЕЛДЖИ». Поэтому в объявлениях и на форумах это два названия ' +
+            'белорусский завод. Поэтому в объявлениях и на форумах это два названия ' +
             'одного кроссовера, но не всегда одной и той же начинки.',
         },
         {
@@ -55,7 +55,7 @@ export const geelyGalaxyE5IEx5ZapasHoda: BlogArticle = {
           rows: [
             ['Galaxy E5', 'Китай', 'с сентября 2026 – версии 800 В и прежняя Global Classic на 400 В'],
             ['EX5', 'Европа и другие экспортные рынки', 'передний мотор 160 кВт, 400 В, батарея 60,2 или 68,4 кВт·ч'],
-            ['EX5 белорусской сборки', 'Беларусь, «БЕЛДЖИ»', '218 л.с., с августа 2026 – EX5 Plus с батареей 68,39 кВт·ч'],
+            ['EX5 белорусской сборки', 'Беларусь', '218 л.с., с августа 2026 – EX5 Plus с батареей 68,39 кВт·ч'],
           ],
           caption:
             'По данным CnEVPost, EV Database и myfin.by, проверено 05.12.2026.',
@@ -510,7 +510,7 @@ export const geelyGalaxyE5IEx5ZapasHoda: BlogArticle = {
     { label: 'CarNewsChina, 24.09.2026: Geely EX5 (Galaxy E5) в Китае – версии, 6C, размеры', href: 'https://carnewschina.com/2026/09/24/geely-ex5-launches-in-china-now-featuring-6c-fast-charging-and-a-114-hp-power-boost', checked: '2026-12-05' },
     { label: 'EV Database: Geely EX5 SE – 60,2 кВт·ч, WLTP, реальный запас хода летом и при −10 °C, тепловой насос', href: 'https://ev-database.org/uk/car/3308/Geely-EX5-SE', checked: '2026-12-05' },
     { label: 'EV Database: Geely EX5 Ultra – 68,4 кВт·ч, WLTP, реальный запас хода, зарядка 120 кВт', href: 'https://ev-database.org/uk/car/3583/Geely-EX5-Ultra', checked: '2026-12-05' },
-    { label: 'myfin.by, 21.05.2025: на «БЕЛДЖИ» стартовало производство Geely EX5 – 430 км, 218 л.с.', href: 'https://myfin.by/article/avto/na-beldzi-startovalo-proizvodstvo-elektrokarov-kakuu-model-vypuskaut-37626', checked: '2026-12-05' },
+    { label: 'myfin.by, 21.05.2025: в Беларуси стартовало производство Geely EX5 – 430 км, 218 л.с.', href: 'https://myfin.by/article/avto/na-beldzi-startovalo-proizvodstvo-elektrokarov-kakuu-model-vypuskaut-37626', checked: '2026-12-05' },
     { label: 'myfin.by, 20.08.2026: в Беларуси стартовали продажи Geely EX5 Plus – 68,39 кВт·ч, 550 км NEDC, цена', href: 'https://myfin.by/article/avto/v-belarusi-startovali-prodazi-geely-ex5-plus-s-zapasom-hoda-do-550-km-cto-po-cene-47825', checked: '2026-12-05' },
     { label: 'Wikipedia: North American Charging System – GB/T в Китае, CCS2 в Европе', href: 'https://en.wikipedia.org/wiki/North_American_Charging_System', checked: '2026-12-05' },
   ],
