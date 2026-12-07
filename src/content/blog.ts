@@ -138,9 +138,17 @@ import { avatr07IliAvatr11 } from './blog/avatr-07-ili-avatr-11';
 import { zeekrXVersiiIZapasHoda } from './blog/zeekr-x-versii-i-zapas-hoda';
 import { kakPropisatDatchikiDavleniyaVShinah } from './blog/kak-propisat-datchiki-davleniya-v-shinah';
 import { leapmotorC11Review } from './blog/leapmotor-c11-review';
+import { geelyAtlasIliMonjaro } from './blog/geely-atlas-ili-monjaro';
+import { belgeeX70IGeelyBoyue } from './blog/belgee-x70-i-geely-boyue';
+import { deepalS05IliS07 } from './blog/deepal-s05-ili-s07';
+import { bydYuanUpVersiiIZapasHoda } from './blog/byd-yuan-up-versii-i-zapas-hoda';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  bydYuanUpVersiiIZapasHoda,
+  deepalS05IliS07,
+  belgeeX70IGeelyBoyue,
+  geelyAtlasIliMonjaro,
   leapmotorC11Review,
   kakPropisatDatchikiDavleniyaVShinah,
   zeekrXVersiiIZapasHoda,
