@@ -15,7 +15,7 @@ import type { BlogArticle } from '../blog';
 // Откуда цифры. Число точек и трасса М1 – публичная карта сети Malanka
 // (apigateway.malankabn.by/central-system/api/v1/locations/map, тот же список,
 // что на customer.malankabn.by/map), снято 11.11.2026: 733 точки, из них 27 на М1.
-// Тарифы – БЕЛТА 09.03.2026 (Malanka), Onliner 03.04.2026 (Evika!, forEVo, Zaryadka),
+// Тарифы – БЕЛТА 09.03.2026 (Malanka), СМИ 03.04.2026 (Evika!, forEVo, Zaryadka),
 // Myfin 21.05.2026 (сравнение сетей). Размер сети – Myfin 05.06.2026 и 07.10.2026
 // со ссылкой на БЕЛТА. Сайт malanka.by на 11.11.2026 отдаёт заглушку хостинга,
 // официальный адрес сети – malankabn.by. Сайты .gov.by и pravo.by с зарубежных
@@ -757,11 +757,6 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Onliner, 03.04.2026: тарифы Evika!, forEVo, Zaryadka и Malanka',
-      href: 'https://auto.onliner.by/2026/04/03/malanka-povyshaet-tarify',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Myfin, 21.05.2026: зарядные станции в Минске – сети, тарифы, разъёмы, приложения',
       href: 'https://myfin.by/article/avto/zaradnye-stancii-v-minske-skolko-stoit-zaradka-elektromobila-v-2026-godu-45674',
       checked: '2026-11-11',
@@ -809,11 +804,6 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
     {
       label: 'Green Car Reports: Южная Корея выбрала CCS1 стандартом быстрой зарядки',
       href: 'https://www.greencarreports.com/news/1114590_south-korea-to-standardize-on-ccs-fast-charging-standard-used-by-us-german-makers',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Akyga: переходники Type 2 – GB/T и CCS2 – GB/T для китайских электромобилей',
-      href: 'https://www.akyga.com/news-list/93-how-to-charge-chinese-electric-cars-in-europe-gb-t-adapters-for-type-2-and-ccs2.html',
       checked: '2026-11-11',
     },
   ],

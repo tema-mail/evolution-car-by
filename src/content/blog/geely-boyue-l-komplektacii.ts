@@ -13,10 +13,10 @@ import type { BlogArticle } from '../blog';
 // с 1.5TD Pro 148 кВт, лидар, цены 99 900–129 900), Kolesa.ru 09.09.2026 (Atlas
 // в России – полный привод и 8АКПП). Объёмы моторов 1 499 и 1 969 см³ – Automoli
 // (экспортный Starray с теми же моторами). Объём нового 1.5TD Pro не нашли.
-// Белорусский Atlas от БелДжи – myfin.by 27.11.2026, цен там нет.
+// Белорусский Atlas белорусской сборки – myfin.by 27.11.2026, цен там нет.
 // Ставки растаможки – customs.gov.by, утильсбор – pravo.by, сверено 03.12.2026.
 // Наша цена – только Boyue L 2026 flagship из cars.json (25 000 $, ориентир).
-// Числовых оценок из отзывов не приводим: на drom.ru они смешаны по поколениям.
+// Числовых оценок из отзывов не приводим: они смешаны по поколениям.
 
 export const geelyBoyueLKomplektacii: BlogArticle = {
   slug: 'geely-boyue-l-komplektacii',
@@ -323,7 +323,7 @@ export const geelyBoyueLKomplektacii: BlogArticle = {
         {
           t: 'p',
           text:
-            'В конце ноября 2026 года на заводе БелДжи начали выпуск нового Geely Atlas, продажи – с ' +
+            'В конце ноября 2026 года на белорусском заводе начали выпуск нового Geely Atlas, продажи – с ' +
             '4 декабря. По данным myfin.by, у него мотор 2.0 на 218 л.с. с роботом или 245 л.с. с ' +
             '8-ступенчатым автоматом, длина 4 706 мм, база 2 777 мм. Цен в момент публикации не ' +
             'было. Сравнивать стоит по итоговой сумме и оснащению: китайский Boyue L даёт мотор 1.5 и ' +
@@ -499,8 +499,7 @@ export const geelyBoyueLKomplektacii: BlogArticle = {
     { label: 'IT Home, 24.09.2026: обновлённый Boyue L – 1.5TD Pro 148 кВт, цены, размеры, лидар', href: 'https://www.ithome.com/1/007/012.htm', checked: '2026-12-03' },
     { label: 'Kolesa.ru, 09.09.2026: бензиновый Boyue L/Atlas – новый мотор; Atlas в России с полным приводом и 8АКПП', href: 'https://www.kolesa.ru/news/benzinovyi-geely-atlas-korrektirovka-vnesnosti-novyi-motor-i-rassirennoe-osnashhenie', checked: '2026-12-03' },
     { label: 'PCauto, 20.05.2024: Boyue L 1.5T и 2.0T – расход WLTC, комплектации', href: 'https://www.pcauto.com/th/news/starting-from-rmb-115700-the-new-geely-boyue-l-is-on-the-market-with-a-price-reduction-and-additional-configuration-13320', checked: '2026-12-03' },
-    { label: 'Automoli: Geely Starray – рабочий объём моторов 1.5T и 2.0T', href: 'https://www.automoli.com/en/vehicles/geely/starray/starray-10213/', checked: '2026-12-03' },
-    { label: 'myfin.by, 27.11.2026: БелДжи начал производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-03' },
+    { label: 'myfin.by, 27.11.2026: в Беларуси начали производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-03' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей (ставки для легковых авто)', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-03' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-03' },
     { label: 'Указ № 443 «О таможенных сборах»: 120 рублей за транспортное средство физлица', href: 'https://etalonline.by/document/?regnum=P30600443', checked: '2026-12-03' },

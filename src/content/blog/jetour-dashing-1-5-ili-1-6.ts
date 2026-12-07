@@ -452,7 +452,6 @@ export const jetourDashing15Ili16: BlogArticle = {
     { label: 'Wikipedia: Jetour Dashing – моторы, мощность, размеры, масса, гибрид', href: 'https://en.wikipedia.org/wiki/Jetour_Dashing', checked: '2026-11-13' },
     { label: 'Sohu Auto: модельные годы 2022–2026, моторы и официальные цены по версиям', href: 'https://db.auto.sohu.com/model_6805', checked: '2026-11-13' },
     { label: 'IT Home, 18.10.2023: старт Dashing 2024 модельного года – 1.6T 7DCT и 1.5T 6DCT', href: 'https://www.ithome.com/0/725/779.htm', checked: '2026-11-13' },
-    { label: 'Yallamotor, 13.11.2024: обновлённый Dashing – 1.5TD 135 кВт, 7DCT, длина 4 600 мм', href: 'https://www.yallamotor.com/news/2025-jetour-dashing-specifications-dimensions-and-design-19887', checked: '2026-11-13' },
     { label: 'CarNewsChina: характеристики Dashing i-DM 2022 – батарея, запас хода, цены', href: 'https://data.carnewschina.com/database/jetour/jetour-dashing-i-dm/2022/params', checked: '2026-11-13' },
     { label: 'auto-data.net: Dashing 1.5 TCI – 1 498 см³, расход, бак', href: 'https://www.auto-data.net/en/jetour-dashing-1.5-tci-156hp-dct-54205', checked: '2026-11-13' },
     { label: 'auto-data.net: Dashing 1.6 TGDI – 1 598 см³, расход, клиренс, багажник', href: 'https://www.auto-data.net/en/jetour-dashing-1.6-tgdi-197hp-dct-54215', checked: '2026-11-13' },

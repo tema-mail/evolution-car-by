@@ -18,9 +18,8 @@ import type { BlogArticle } from '../blog';
 //   кодам двигателей и коробок;
 // – руководства по эксплуатации Coolray (10.2023), Monjaro (01.2023),
 //   Tugella (10.2022), Atlas Pro (08.2021) – страницы «Заправочные объёмы»;
-// – регламенты ТО официального дилера Geely «АвтоГЕРМЕС» (Москва);
-// – geely.by (официальный дилер в Минске): Lopal в масляном сервисе,
-//   двигатели белорусских версий из прайс-листов ноября 2026.
+// – регламенты ТО Geely Россия;
+// – двигатели белорусских версий из прайс-листов ноября 2026.
 // Чего нет в официальных данных (старый Atlas, EX2, интервал коробки
 // Coolray, китайские версии) – в таблице «уточняйте по VIN», чисел не пишем.
 // Наши машины и цены – только cars.json: Xingyue L 2026 – 272 л.с.,
@@ -134,13 +133,13 @@ export const masloGeely: BlogArticle = {
           ],
           caption:
             'Источники: geely-motors.com (масла и жидкости), руководства Coolray, Monjaro, Tugella, ' +
-            'Atlas Pro, регламенты ТО дилера «АвтоГЕРМЕС». Проверено 11.11.2026.',
+            'Atlas Pro, регламенты ТО Geely Россия. Проверено 11.11.2026.',
         },
         {
           t: 'note',
           text:
             'Таблица Geely составлена для машин, которые продаёт дистрибьютор в России. ' +
-            'В Беларуси те же модели продаёт geely.by, но мощность части версий другая: Atlas ' +
+            'В Беларуси те же модели продаёт сайт импортёра, но мощность части версий другая: Atlas ' +
             'в Минске идёт с 2,0T на 218 и 238 л.с., Cityray – 1,5T на 174 л.с. Поэтому перед ' +
             'покупкой масла сверяйте код двигателя по VIN или по табличке в моторном отсеке.',
         },
@@ -149,7 +148,7 @@ export const masloGeely: BlogArticle = {
           t: 'p',
           text:
             'Под названием Atlas в Беларуси ездят две разные машины. Atlas нового поколения – ' +
-            'это 2,0-литровый турбомотор: geely.by указывает рабочий объём 1 969 см³ и версии ' +
+            'это 2,0-литровый турбомотор: сайт импортёра указывает рабочий объём 1 969 см³ и версии ' +
             'на 218 л.с. с роботом 7DCT и на 238 л.с. с автоматом 8AT. Для него Geely даёт ' +
             '0W-20 с допуском VCC RBS0-2AE и 5,6 л. Atlas первого поколения ' +
             'стоит на других моторах, и в действующей таблице Geely его нет. Для такой машины ' +
@@ -200,7 +199,7 @@ export const masloGeely: BlogArticle = {
             ['Galaxy L7', 'гибрид PHEV, 390 л.с.', 'нет', 'гибридный мотор, данных Geely для СНГ нет – по VIN'],
           ],
           caption:
-            'Мощность – из карточек нашего каталога, версии в Беларуси – geely.by, ноябрь 2026.',
+            'Мощность – из карточек нашего каталога, версии в Беларуси – сайт импортёра, ноябрь 2026.',
         },
         {
           t: 'p',
@@ -244,7 +243,7 @@ export const masloGeely: BlogArticle = {
             ['ТО-3 и дальше', 'каждые 10 000 км', 'каждые 12 месяцев', 'замена'],
           ],
           caption:
-            'По регламентам Monjaro, Tugella, Okavango дилера «АвтоГЕРМЕС» и ответу Geely ' +
+            'По регламентам Monjaro, Tugella, Okavango Geely Россия и ответу Geely ' +
             'Россия про Monjaro. Что наступит раньше – пробег или срок.',
         },
         {
@@ -325,7 +324,7 @@ export const masloGeely: BlogArticle = {
           ],
           caption:
             'Жидкости и объёмы – geely-motors.com и руководства Monjaro и Tugella, сроки – ' +
-            'регламенты дилера «АвтоГЕРМЕС». «Не обслуживается» – жидкость рассчитана на весь ' +
+            'регламенты Geely Россия. «Не обслуживается» – жидкость рассчитана на весь ' +
             'срок службы узла.',
         },
         { t: 'h3', text: 'Масло в коробку Geely Coolray: робот' },
@@ -442,9 +441,7 @@ export const masloGeely: BlogArticle = {
           text:
             'Отдельного «масла с логотипом Geely» для мотора нет. Geely Россия называет три ' +
             'рекомендованных масла, и первое в списке – китайский Lopal. Его выпускает компания ' +
-            'Jiangsu Lopal Tech из Нанкина, основанная в 2003 году. Официальный дилер Geely ' +
-            'в Минске тоже работает на Lopal: в акции «Масляный сервис Geely» на geely.by ' +
-            'заявлено моторное масло LOPAL.',
+            'Jiangsu Lopal Tech из Нанкина, основанная в 2003 году.',
         },
         {
           t: 'table',
@@ -501,9 +498,9 @@ export const masloGeely: BlogArticle = {
         {
           t: 'p',
           text:
-            'Geely в Беларуси не только продают, но и собирают: СЗАО «БЕЛДЖИ» выпускает ' +
-            'по лицензии машины марок BELGEE и Geely. Поэтому для машин из белорусского салона ' +
-            'на гарантии логичный выбор – официальный дилер. Чем Belgee X50 отличается от ' +
+            'Geely в Беларуси не только продают, но и собирают: белорусский завод выпускает ' +
+            'по лицензии машины марок BELGEE и Geely. Для машины на гарантии сначала смотрите условия ' +
+            'гарантии: какое масло в них прописано. Чем Belgee X50 отличается от ' +
             'Coolray, мы разобрали в отдельной статье.',
         },
         {
@@ -635,19 +632,5 @@ export const masloGeely: BlogArticle = {
     { label: 'Geely Россия: масла и технические жидкости по моделям (двигатель, спецификация, объём)', href: 'https://www.geely-motors.com/for-owners/liquid-oil/', checked: '2026-11-11' },
     { label: 'Geely Россия: какое масло заливать в Geely Monjaro (интервалы, уровень масла)', href: 'https://www.geely-motors.com/blog/kakoe-maslo-zalivat-v-geely-monjaro/', checked: '2026-11-11' },
     { label: 'Geely Россия: ТО-0 – 3 000 км или 3 месяца, замена масла после обкатки', href: 'https://www.geely-motors.com/for-owners/maintain-and-repair/to-0/', checked: '2026-11-11' },
-    { label: 'Руководство по эксплуатации Geely Coolray (10.2023): заправочные объёмы, с. 231; уровень масла, с. 210', href: 'https://www.avtogermes.ru/files/files/geely_coolray-expl.pdf', checked: '2026-11-11' },
-    { label: 'Руководство по эксплуатации Geely Monjaro (01.2023): рабочие жидкости, с. 284', href: 'https://www.avtogermes.ru/files/files/geely_monjaro-expl.pdf', checked: '2026-11-11' },
-    { label: 'Руководство по эксплуатации Geely Tugella (10.2022): рабочие жидкости, с. 266', href: 'https://www.avtogermes.ru/files/files/geely_tugella-expl.pdf', checked: '2026-11-11' },
-    { label: 'Руководство по эксплуатации Geely Atlas Pro (08.2021): жидкости и заправочный объём, с. 243', href: 'https://www.avtogermes.ru/files/files/geely_atlas_pro-expl.pdf', checked: '2026-11-11' },
-    { label: 'Официальный дилер Geely «АвтоГЕРМЕС»: регламент ТО Monjaro', href: 'https://www.avtogermes.ru/servis/geely/monjaro/obsluzhivanie/reglament-to/', checked: '2026-11-11' },
-    { label: '«АвтоГЕРМЕС»: регламент ТО Okavango (7DCT – 90 000 км или 4 года)', href: 'https://www.avtogermes.ru/servis/geely/okavango/obsluzhivanie/reglament-to/', checked: '2026-11-11' },
-    { label: '«АвтоГЕРМЕС»: регламент ТО Emgrand', href: 'https://www.avtogermes.ru/servis/geely/emgrand/obsluzhivanie/reglament-to/', checked: '2026-11-11' },
-    { label: '«АвтоГЕРМЕС»: регламент ТО Coolray, Atlas, Atlas Pro, Tugella – 10 000 км или 12 месяцев', href: 'https://www.avtogermes.ru/servis/geely/coolray/obsluzhivanie/reglament-to/', checked: '2026-11-11' },
-    { label: 'geely.by: «Масляный сервис Geely» на масле LOPAL', href: 'https://geely.by/akczii/akczii-servisa/maslyanyij-servis-geely/', checked: '2026-11-11' },
-    { label: 'geely.by: всё о замене масла (масло не по рекомендации и гарантия)', href: 'https://geely.by/o-kompanii/blog/vse-o-zamene-masla/', checked: '2026-11-11' },
-    { label: 'geely.by: прайс-лист Geely Atlas, ноябрь 2026 (2,0T, 218 и 238 л.с.)', href: 'https://geely.by/assets/template/img/pdf/geely-atlas-prajs-list-noyabr.pdf', checked: '2026-11-11' },
-    { label: 'geely.by: прайс-лист Geely Cityray, ноябрь 2026 (1,5T, 174 л.с.)', href: 'https://geely.by/assets/template/img/pdf/geely-cityray-prajs-list-noyabr.pdf', checked: '2026-11-11' },
-    { label: 'belgee.by: СЗАО «БЕЛДЖИ» – лицензионное производство BELGEE и Geely', href: 'https://belgee.by/about/', checked: '2026-11-11' },
-    { label: 'Официальный представитель Lopal в России: производитель Jiangsu Lopal Tech, подбор по VIN', href: 'https://lopal-oil.ru/', checked: '2026-11-11' },
   ],
 };

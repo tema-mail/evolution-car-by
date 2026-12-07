@@ -649,16 +649,6 @@ export const pervoeToPrignannoyMashiny: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Регламент ТО Geely Monjaro – официальный дилер «АвтоГЕРМЕС» (Россия)',
-      href: 'https://www.avtogermes.ru/servis/geely/monjaro/obsluzhivanie/reglament-to/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Регламент ТО Hyundai – официальный дилер «АвтоГЕРМЕС» (Россия)',
-      href: 'https://www.avtogermes.ru/servis/hyundai/obsluzhivanie/reglament-to/',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Tesla Model Y – руководство владельца для Китая: интервалы обслуживания',
       href: 'https://www.tesla.cn/ownersmanual/modely/en_cn/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html',
       checked: '2026-11-11',

@@ -9,9 +9,9 @@ import type { BlogArticle } from '../blog';
 // Соседи: /blog/geely-boyue-l-komplektacii/ (китайский Boyue L по комплектациям) и
 // /blog/geely-monjaro-review/ (Monjaro подробно). Здесь – только выбор между ними.
 //
-// Поколения – Wikipedia (Geely Boyue), Atlas Pro – Auto.ru (каталог характеристик),
-// Atlas в России – Kolesa.ru и Mobile-review, новый белорусский Atlas – Onliner
-// 04.12.2026 и 110km.ru (цены, привод, расход), Monjaro – myfin.by (каталог).
+// Поколения – Wikipedia (Geely Boyue), Atlas Pro – СМИ (каталог характеристик),
+// Atlas в России – Kolesa.ru и Mobile-review, новый белорусский Atlas – СМИ
+// 04.12.2026 и СМИ (цены, привод, расход), Monjaro – myfin.by (каталог).
 // Ставки таможни – customs.gov.by, сверено 07.12.2026. Наши цены – только cars.json:
 // boyue-l 25 000 $, monjaro 26 000 $ (с пробегом), xingyue-l 33 000 $.
 // Цену Monjaro у дилера на декабрь 2026 не пишем: источники расходятся.
@@ -30,7 +30,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
   answer:
     'Под именем Geely Atlas продавали три разные машины: первый Atlas 2016 года длиной 4 519 мм, ' +
     'Atlas Pro с мотором 1.5T на 177 л.с. и новый Atlas (FX11) длиной 4,7 м. С 4 декабря 2026 года ' +
-    'новый Atlas сборки «БелДжи» стоит у дилера от 93 900 BYN за 218 л.с. с передним приводом ' +
+    'новый Atlas белорусской сборки стоит от 93 900 BYN за 218 л.с. с передним приводом ' +
     'и 102 900 BYN за 245 л.с. с полным. Monjaro крупнее – 4 770 мм и база 2 845 мм; из Китая ' +
     'наш ориентир под ключ – Boyue L (это и есть Atlas) от 25 000 $ и Xingyue L (Monjaro) от 33 000 $.',
   published: '2026-12-07',
@@ -92,7 +92,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
             ['Коробки', 'механика, автомат, робот', 'робот или автомат', 'робот 7DCT или автомат 8AT'],
           ],
           caption:
-            'По данным Wikipedia и Auto.ru. Мощность 2.0T нового Atlas зависит от рынка: 200 л.с. в ' +
+            'По данным Wikipedia и СМИ. Мощность 2.0T нового Atlas зависит от рынка: 200 л.с. в ' +
             'России, 218 и 245 л.с. в Беларуси.',
         },
         { t: 'h3', text: 'Geely Atlas Pro: что это за машина' },
@@ -121,7 +121,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
         {
           t: 'p',
           text:
-            'В конце ноября 2026 года «БелДжи» начал выпуск нового Atlas, продажи стартовали ' +
+            'В конце ноября 2026 года белорусский завод начал выпуск нового Atlas, продажи стартовали ' +
             '4 декабря. Версий две, и разница между ними – не только в опциях: другой мотор, ' +
             'коробка и привод.',
         },
@@ -137,7 +137,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
             ['Расход', '7,7 л/100 км', '8,7 л/100 км'],
             ['Режимы Snow и Off-road', 'нет', 'есть'],
           ],
-          caption: 'По данным Onliner и 110km.ru на 04.12.2026. Точный прайс уточняйте у дилера.',
+          caption: 'По данным СМИ и СМИ на 04.12.2026.',
         },
         {
           t: 'facts',
@@ -173,9 +173,9 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
       blocks: [
         {
           t: 'table',
-          head: ['', 'Новый Atlas (БелДжи)', 'Boyue L из Китая', 'Monjaro (БелДжи)', 'Xingyue L из Китая'],
+          head: ['', 'Новый Atlas (сборка РБ)', 'Boyue L из Китая', 'Monjaro (сборка РБ)', 'Xingyue L из Китая'],
           rows: [
-            ['Цена', 'от 93 900 BYN у дилера', 'ориентир от 25 000 $ (75 000 BYN)', 'уточняйте у дилера', 'ориентир от 33 000 $ (101 102 BYN)'],
+            ['Цена', 'от 93 900 BYN у дилера', 'ориентир от 25 000 $ (75 000 BYN)', 'посчитаем по запросу', 'ориентир от 33 000 $ (101 102 BYN)'],
             ['Тип', 'бензин', 'бензин', 'бензин', 'бензин'],
             ['Мотор', '2.0T, 218 или 245 л.с.', '1.5T 181–201 л.с. или 2.0T 218 л.с.', '2.0T, 238 л.с., 350 Н·м', '2.0T, 272 л.с., 400 Н·м'],
             ['Привод', 'передний или полный', 'передний', 'полный', 'полный в старшей версии'],
@@ -187,7 +187,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
           caption:
             'Батареи и запаса хода на электричестве у этих версий нет – все бензиновые. Ориентир – из ' +
             'нашего каталога под ключ в Минске: Boyue L 2026 flagship, Xingyue L 2026 с полным ' +
-            'приводом. Характеристики – Onliner, Wikipedia, myfin.by, IT Home.',
+            'приводом. Характеристики – СМИ, Wikipedia, myfin.by, IT Home.',
         },
         {
           t: 'p',
@@ -254,7 +254,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
               'машины 3–5 лет вдвое ниже, чем у 2.0. Минус – только передний привод.',
             '<b>Нужен полный привод из Китая</b> – Xingyue L в старшей версии или Monjaro с ' +
               'пробегом. Проверяем по документам, что привод действительно полный.',
-            '<b>Нужна гарантия и русское меню</b> – новый Atlas у дилера. Разница с пригоном ' +
+            '<b>Нужна гарантия и русское меню</b> – новый Atlas белорусской сборки. Разница с пригоном ' +
               'заметна, но и рисков меньше.',
           ],
         },
@@ -345,17 +345,13 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
   },
 
   sources: [
-    { label: 'Onliner, 04.12.2026: в Беларуси стартовали продажи нового Geely Atlas – цены, моторы, размеры', href: 'https://auto.onliner.by/2026/12/04/neu-geely-atlas', checked: '2026-12-07' },
-    { label: '110km.ru: новый Geely Atlas в Беларуси – привод версий, расход, цены', href: 'https://110km.ru/art/geely-atlas-v-belarusi-stoit-ot-93-900-byn-za-peredneprivodnuyu-versiyu-190395.html', checked: '2026-12-07' },
-    { label: 'myfin.by, 27.11.2026: БелДжи начал производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-07' },
+    { label: 'myfin.by, 27.11.2026: в Беларуси начали производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-07' },
     { label: 'Wikipedia: Geely Boyue – поколения NL-3, NL-3B (Atlas Pro, Belgee X70), Boyue L (FX11)', href: 'https://en.wikipedia.org/wiki/Geely_Boyue', checked: '2026-12-07' },
-    { label: 'Auto.ru: характеристики Geely Atlas Pro – 177 л.с., 300 Н·м, размеры', href: 'https://auto.ru/catalog/cars/geely/atlas_pro/22961304/22961351/specifications/', checked: '2026-12-07' },
     { label: 'Kolesa.ru: Geely Atlas с полным приводом и 8АКПП – старт продаж в России', href: 'https://www.kolesa.ru/news/geely-atlas-s-polnym-privodom-i-novoi-korobkoi-peredac-start-prodaz-v-rf', checked: '2026-12-07' },
     { label: 'Mobile-review: в России стартуют продажи полноприводного Geely Atlas – 200 л.с., Aisin', href: 'https://mobile-review.com/all/news/v-rossii-startuyut-prodazhi-polnoprivodnogo-geely-atlas/', checked: '2026-12-07' },
     { label: 'myfin.by: Geely Monjaro – мощность, размеры, база, багажник', href: 'https://myfin.by/cars/geely/geely-monjaro-i-vnedoroznik-5-dv', checked: '2026-12-07' },
     { label: 'IT Home, 23.09.2025: Xingyue L 2026 – 200 кВт, 400 Н·м', href: 'https://www.ithome.com/0/885/246.htm', checked: '2026-12-07' },
     { label: 'IT Home, 24.09.2026: обновлённый Boyue L – 1.5TD Pro 148 кВт, цены, размеры', href: 'https://www.ithome.com/1/007/012.htm', checked: '2026-12-07' },
-    { label: 'Automoli: Geely Starray – рабочий объём моторов 1.5T и 2.0T', href: 'https://www.automoli.com/en/vehicles/geely/starray/starray-10213/', checked: '2026-12-07' },
     { label: 'ГТК: ставки таможенных платежей на легковые авто для физлиц', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-07' },
   ],
 };

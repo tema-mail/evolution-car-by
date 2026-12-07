@@ -418,7 +418,7 @@ export const geelyGalaxyE5IEx5ZapasHoda: BlogArticle = {
           title: 'Посчитаем Galaxy E5 под ключ',
           text:
             'Покажем по строкам: цена в Китае, доставка, таможня, оформление. Сравните итог с EX5 ' +
-            'у дилера и решите спокойно.',
+            'и решите спокойно.',
           button: 'Как считается цена',
           href: '/dostavka-i-rastamozhka/',
         },

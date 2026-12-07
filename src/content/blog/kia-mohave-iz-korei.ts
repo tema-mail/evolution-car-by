@@ -460,7 +460,6 @@ export const kiaMohaveIzKorei: BlogArticle = {
     { label: 'Carisyou: S2 – 260 л.с. и 56 кгс·м против 250 л.с. и 55 кгс·м у мотора S', href: 'https://m.carisyou.com/magazine/NEWCARINTRO/54259', checked: '2026-12-05' },
     { label: 'Money Today: The New Mohave (16.02.2016) – 260 л.с., 57,1 кгс·м, SCR, 10,7 км/л', href: 'https://www.mt.co.kr/industry/2016/02/16/2016021609192064369', checked: '2026-12-05' },
     { label: 'NewDaily: запуск Mohave The Master (05.09.2019) – 2 959 см³, 9,4 км/л', href: 'https://biz.newdaily.co.kr/site/data/html/2019/09/05/2019090500070.html', checked: '2026-12-05' },
-    { label: 'Heydealer: The New Mohave и The Master – расход 4WD, отличия', href: 'https://www.heydealer.com/blog/the-new-mohave-vs-mohave-the-master-comparison-fuel-economy-cost', checked: '2026-12-05' },
     { label: 'News-wa: конец выпуска Mohave в июле 2024 года и цены на вторичке', href: 'https://news-wa.com/article/automobiles/new-car/2026/08/10/20260810500081', checked: '2026-12-05' },
     { label: '«Колёса»: Kia Mohave с пробегом – моторы, АКП, раздатка, АБС', href: 'https://www.kolesa.ru/article/kia-mohave-s-probegom-kaprizy-abs-udachnaya-8-stupka-i-pochti-idealnyy-dizel', checked: '2026-12-05' },
     { label: '«Колёса»: Kia Mohave с пробегом – рама, кузов, электрика', href: 'https://www.kolesa.ru/article/kia-mohave-s-probegom-neozhidanno-nezhnaya-rama-i-elektrika-kotoraya-ne-lomaetsya', checked: '2026-12-05' },

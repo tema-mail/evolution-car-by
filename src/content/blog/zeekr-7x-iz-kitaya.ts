@@ -13,7 +13,7 @@ import type { BlogArticle } from '../blog';
 //
 // Про TCAM: что модуль связи у 7X есть и стоит в антенне на крыше – документы
 // Zeekr для Европы; про блокировки китайских машин за границей – Хабр
-// (28.07.2024) и iXBT со ссылкой на av.by (03.06.2025). Цены сторонних сервисов
+// (28.07.2024) и iXBT (03.06.2025). Цены сторонних сервисов
 // на доработку TCAM не приводим: это реклама, а не проверенные данные.
 
 export const zeekr7xIzKitaya: BlogArticle = {
@@ -243,7 +243,7 @@ export const zeekr7xIzKitaya: BlogArticle = {
               'используются в других странах, – речь шла об автомобилях, выпущенных после 15 июля. ' +
               'Сначала приходит уведомление, что машина вне зоны обслуживания, затем отключаются ' +
               'функции центрального экрана.',
-            '<b>Июнь 2025 года.</b> Минский сервис рассказывал av.by, что Zeekr, ввезённые в Беларусь ' +
+            '<b>Июнь 2025 года.</b> Минский сервис рассказывал СМИ, что Zeekr, ввезённые в Беларусь ' +
               'после февраля 2024 года, отключены от китайского облака: пропадают удалённое управление ' +
               'климатом, обновления, настройка ключей, а часть экрана может перестать реагировать на ' +
               'касания.',
@@ -322,7 +322,7 @@ export const zeekr7xIzKitaya: BlogArticle = {
           t: 'p',
           text:
             'Цены сторонних сервисов на доработку TCAM мы не приводим: они разные и меняются вместе ' +
-            'с прошивками. По данным av.by на июнь 2025 года, обход блокировки обходился в 300–500 $. ' +
+            'с прошивками. По данным СМИ на июнь 2025 года, обход блокировки обходился в 300–500 $. ' +
             'Для своей машины эту строку лучше считать заранее, вместе с остальной сметой.',
         },
         {
@@ -519,6 +519,6 @@ export const zeekr7xIzKitaya: BlogArticle = {
     { label: 'Wikipedia: Zeekr 7X – поколения, батареи, размеры', href: 'https://en.wikipedia.org/wiki/Zeekr_7X', checked: '2026-11-13' },
     { label: 'Zeekr Europe: документы соответствия – модуль TCAM в антенне на крыше 7X', href: 'https://www.zeekr.eu/en-se/compliance', checked: '2026-11-13' },
     { label: 'Хабр, 28.07.2024: Zeekr ограничивает машины для рынка Китая за границей', href: 'https://habr.com/ru/news/831996/', checked: '2026-11-13' },
-    { label: 'iXBT со ссылкой на av.by, 03.06.2025: блокировка Zeekr в Беларуси, что отключается', href: 'https://www.ixbt.com/news/2025/06/03/oni-avtomaticheski-fiksirujut-mestopolozhenie-i-priezzhajut-s-blokirovkoj-v-belorussii-podtverdili-blokirovku-seryh.html', checked: '2026-11-13' },
+    { label: 'iXBT, 03.06.2025: блокировка Zeekr в Беларуси, что отключается', href: 'https://www.ixbt.com/news/2025/06/03/oni-avtomaticheski-fiksirujut-mestopolozhenie-i-priezzhajut-s-blokirovkoj-v-belorussii-podtverdili-blokirovku-seryh.html', checked: '2026-11-13' },
   ],
 };

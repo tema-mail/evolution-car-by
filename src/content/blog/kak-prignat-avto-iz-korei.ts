@@ -207,10 +207,8 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
         {
           t: 'p',
           text:
-            'Официальный сайт – encar.com, карточки машин открываются на fem.encar.com и ' +
-            'car.encar.com. Интерфейс на корейском. У площадки есть англоязычный раздел ' +
-            'для экспорта – global.encar.com, а сайты «Encar на русском» делают посредники: ' +
-            'они переводят объявления, но не отвечают за их содержание. Перевод браузером ' +
+            'Интерфейс Encar на корейском, у площадки есть англоязычный раздел для экспорта. ' +
+            'Переводы объявлений на сторонних сайтах не отвечают за их содержание. Перевод браузером ' +
             'помогает понять цену и год, а отчёт осмотра лучше разбирать со специалистом.',
         },
       ],
@@ -726,11 +724,6 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Encar: описание площадки и «Диагностики Encar» (90 дней / 5 000 км)',
-      href: 'https://www.encar.com/llms.txt',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Asia Business Daily: Encar – с 2000 года, 1,2 млн машин в год, 30–40 % сделок',
       href: 'https://www.asiae.co.kr/en/article/2023120809040923970',
       checked: '2026-11-11',
@@ -748,11 +741,6 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
     {
       label: 'Carhistory (Korean Insurance Development Institute): страховая история по номеру',
       href: 'https://apps.apple.com/kr/app/id934751741',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Encar Global: экспортный раздел площадки',
-      href: 'https://global.encar.com/export-service/intro',
       checked: '2026-11-11',
     },
     {

@@ -146,14 +146,11 @@ const gallery = extra ? [{ src: car.photo, thumb: car.photo, alt }, ...extra] : 
 
             {car.note && (
               <dl class="intro__note">
-                {noteRows(car.note).map((row) => (
+                {/* 07.12.2026 Артём: ни ссылки, ни названия конкурента на сайте – строку-источник объявления не выводим */}
+                {noteRows(car.note).filter((row) => !row.value.startsWith('http') && row.label !== 'Источник').map((row) => (
                   <div>
                     {row.label && <dt>{row.label}</dt>}
-                    <dd>
-                      {row.value.startsWith('http')
-                        ? <a href={row.value} target="_blank" rel="nofollow noopener">av.by</a>
-                        : row.value}
-                    </dd>
+                    <dd>{row.value}</dd>
                   </div>
                 ))}
               </dl>
@@ -173,16 +170,10 @@ const gallery = extra ? [{ src: car.photo, thumb: car.photo, alt }, ...extra] : 
                 <div class="card specs__group">
                   <h3 class="specs__title">{group.group}</h3>
                   <dl>
-                    {group.rows.map((row) => (
+                    {group.rows.filter((row) => !row.value.startsWith('http')).map((row) => (
                       <div class="specs__row">
                         <dt>{row.label}</dt>
-                        <dd>
-                          {row.value.startsWith('http') ? (
-                            <a href={row.value} target="_blank" rel="nofollow noopener">Открыть источник</a>
-                          ) : (
-                            row.value
-                          )}
-                        </dd>
+                        <dd>{row.value}</dd>
                       </div>
                     ))}
                   </dl>

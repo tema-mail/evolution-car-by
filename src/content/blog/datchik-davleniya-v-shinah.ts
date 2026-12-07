@@ -530,7 +530,6 @@ export const datchikDavleniyaVShinah: BlogArticle = {
     { label: 'Wikipedia: Direct TPMS – 433 МГц в Европе, 315 МГц в других регионах, номера датчиков', href: 'https://en.wikipedia.org/wiki/Direct_TPMS', checked: '2026-12-04' },
     { label: 'Руководство Hyundai: TPMS – мигание лампы, запаска, герметик, радиопомехи', href: 'https://ownersmanual.hyundai.com/full_webhelp/CE1N/2025/ko_KR/id23C5E0QD0YK.html', checked: '2026-12-04' },
     { label: 'Jalopnik: сколько служат датчики TPMS – 5–10 лет', href: 'https://jalopnik.com/2211332/how-long-are-direct-tpms-sensors-designed-to-last/', checked: '2026-12-04' },
-    { label: 'Discount Tire: датчик Schrader – батарейка 7–10 лет или 100 000 миль, не снимается', href: 'https://www.discounttire.com/buy-accessories/schrader-tpms-sensor/p/98129', checked: '2026-12-04' },
     { label: 'Tire Review: способы прописки датчиков – стационарно и через OBD', href: 'https://www.tirereview.com/the-tpms-stationary-relearn-problem-and-the-obd-solution/', checked: '2026-12-04' },
     { label: 'AAA: давление падает около 1 psi на каждые 10 °F', href: 'https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure', checked: '2026-12-04' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-04' },
