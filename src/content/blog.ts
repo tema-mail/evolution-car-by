@@ -142,9 +142,19 @@ import { geelyAtlasIliMonjaro } from './blog/geely-atlas-ili-monjaro';
 import { belgeeX70IGeelyBoyue } from './blog/belgee-x70-i-geely-boyue';
 import { deepalS05IliS07 } from './blog/deepal-s05-ili-s07';
 import { bydYuanUpVersiiIZapasHoda } from './blog/byd-yuan-up-versii-i-zapas-hoda';
+import { copartIaaiBelarus } from './blog/copart-iaai-belarus';
+import { prignatAvtoBezMoshennikov } from './blog/prignat-avto-bez-moshennikov';
+import { encarZakazIzMinska } from './blog/encar-zakaz-iz-minska';
+import { dokumentyDlyaUchetaPrignannogoAvto } from './blog/dokumenty-dlya-ucheta-prignannogo-avto';
+import { prignatAvtoIzEvropy } from './blog/prignat-avto-iz-evropy';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  prignatAvtoIzEvropy,
+  dokumentyDlyaUchetaPrignannogoAvto,
+  encarZakazIzMinska,
+  prignatAvtoBezMoshennikov,
+  copartIaaiBelarus,
   bydYuanUpVersiiIZapasHoda,
   deepalS05IliS07,
   belgeeX70IGeelyBoyue,
