@@ -573,16 +573,5 @@ export const zeekr001RestaylingIKomplektacii: BlogArticle = {
   },
 
   sources: [
-    { label: 'InsideEVs: старт производства Zeekr 001 в 2021 году – версии, мощность, NEDC, цены, размеры', href: 'https://insideevs.com/news/541793/zeekr-001-enters-production-china/', checked: '2026-12-04' },
-    { label: 'CnEVPost, 01.01.2023: Zeekr 001 2023 – версии WE, ME, YOU, CLTC, цены, батарея Qilin 140 кВт·ч', href: 'https://cnevpost.com/2023/01/01/zeekr-launches-2023-zeekr-001-qilin-battery-available/', checked: '2026-12-04' },
-    { label: 'CnEVPost, 27.02.2024: рестайлинг Zeekr 001 – версии, мощность, CLTC, зарядка, 800 В, цены', href: 'https://cnevpost.com/2024/02/27/zeekr-launches-refreshed-zeekr-001/', checked: '2026-12-04' },
-    { label: 'Колёса.ру, 28.02.2024: рестайлинг Zeekr 001 – бамперы, диски, салон, длина', href: 'https://www.kolesa.ru/news/obnovlennyi-liftbek-zeekr-001-ot-geely-pocti-ta-ze-vnesnost-no-moshhnee-i-bystree', checked: '2026-12-04' },
-    { label: 'CarNewsChina, 14.08.2024: Zeekr 001 2025 модельного года – версии и цены, Nvidia Orin X', href: 'https://carnewschina.com/2024/08/14/zeekr-come-in-for-criticism-for-launching-another-new-001-just-6-months-after-the-last/', checked: '2026-12-04' },
-    { label: 'CarNewsChina, 23.09.2025: обновлённый Zeekr 001 2026 – мощность, батареи, подвеска, чип', href: 'https://carnewschina.com/2025/09/23/updated-zeekr-001-from-geely-started-presales-in-china-with-912-hp/', checked: '2026-12-04' },
-    { label: 'CarNewsChina: база данных Zeekr 001 2026 – версии, цены, CLTC, размеры', href: 'https://data.carnewschina.com/database/zeekr/zeekr-001/2026/params', checked: '2026-12-04' },
-    { label: 'Колёса.ру, 13.10.2025: Zeekr 001 2026 – салон, версии, цены, просвет', href: 'https://www.kolesa.ru/news/eshhe-raz-obnovlennyi-zeekr-001-vyxodit-na-rynok-bolse-moshhnosti-bogace-osnashhenie', checked: '2026-12-04' },
-    { label: 'CarNewsChina, 10.04.2026: юбилейная версия Zeekr 001', href: 'https://carnewschina.com/2026/04/10/zeekr-001-anniversary-edition-launches-with-2-91-second-sprint-680-kw-dual-motor-from-50400-usd/', checked: '2026-12-04' },
-    { label: 'CnEVPost, 01.10.2026: обновление Zeekr 001 в первом квартале 2027 года', href: 'https://cnevpost.com/2026/10/01/zeekr-plans-001-update-q1-2027-incentives-current-model', checked: '2026-12-04' },
-    { label: 'CnEVPost, 04.11.2026: обновлённый Zeekr 001 в реестре MIIT – 370 кВт, LFP', href: 'https://cnevpost.com/2026/11/04/zeekr-files-updated-001/', checked: '2026-12-04' },
   ],
 };

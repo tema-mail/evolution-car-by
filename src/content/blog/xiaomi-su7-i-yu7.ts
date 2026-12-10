@@ -564,20 +564,7 @@ export const xiaomiSu7IYu7: BlogArticle = {
   },
 
   sources: [
-    { label: 'CnEVPost, 19.03.2026: запуск нового Xiaomi SU7 – цены, батареи, запас хода, разгон', href: 'https://cnevpost.com/2026/03/19/xiaomi-launches-next-gen-su7-further-challenge-tesla/', checked: '2026-12-05' },
-    { label: 'Electrek, 19.03.2026: новый SU7 – мощность, напряжение 752 и 897 В, лидар', href: 'https://electrek.co/2026/03/19/xiaomi-launches-next-gen-su7-902-km-range-undercuts-tesla/', checked: '2026-12-05' },
-    { label: 'Wikipedia: Xiaomi SU7 – первое и второе поколение, SU7 Ultra, размеры', href: 'https://en.wikipedia.org/wiki/Xiaomi_SU7', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 11.02.2026: первое поколение SU7 снято с производства', href: 'https://carnewschina.com/2026/02/11/over-380000-units-sold-xiaomi-discontinues-first-gen-su7-as-new-model-approaches/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Xiaomi SU7 Ultra', href: 'https://data.carnewschina.com/database/xiaomi-auto/su7-ultra', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 27.02.2025: старт продаж SU7 Ultra', href: 'https://carnewschina.com/2025/02/27/xiaomi-su7-ultra-1526-hp-electric-sedan-started-sales-in-china-for-72830-usd', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 31.01.2026: продажи SU7 Ultra упали до 45 машин в месяц', href: 'https://carnewschina.com/2026/01/31/xiaomi-su7-ultra-sales-plummet-from-over-3000-to-just-45-units-monthly/', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 26.06.2025: запуск Xiaomi YU7 – версии, цены, батареи, размеры', href: 'https://carnewschina.com/2025/06/26/xiaomi-yu7-suv-launched-starts-at-35000-usd/', checked: '2026-12-05' },
-    { label: 'CnEVPost, 21.05.2026: новый YU7 Standard и переименование в Long Range', href: 'https://cnevpost.com/2026/05/21/xiaomi-launches-new-yu7-standard-challenge-tesla-model-y/', checked: '2026-12-05' },
-    { label: 'CnEVPost, 21.05.2026: запуск YU7 GT', href: 'https://cnevpost.com/2026/05/21/xiaomi-launches-yu7-gt-for-elite-drivers/', checked: '2026-12-05' },
-    { label: 'ArenaEV, 28.12.2025: зимний тест Autohome в Якеши, 67 электромобилей', href: 'https://www.arenaev.com/cold_truth_how_67_electric_cars_handled_a_brutal_chinese_winter-news-5455.php', checked: '2026-12-05' },
-    { label: 'XimiTimes, 08.12.2024: SU7 Max в зимнем тесте Autohome', href: 'https://ximitimes.com/xiaomi-su7-ranks-first-in-winter-resistance-test-of-pure-electric-sedans-19399/', checked: '2026-12-05' },
     { label: 'БелТА, 05.09.2026: ГТК – квота на беспошлинный ввоз электромобилей физлицами исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-05' },
     { label: 'pravo.by: новые ставки утилизационного сбора', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-05' },
-    { label: 'myfin.by, 26.10.2026: транспортный налог для электромобилей после окончания льготы', href: 'https://myfin.by/article/money/lgota-vse-vladelcy-elektrokarov-v-rb-zaplatat-transportnyj-nalog-v-2027-godu-49412', checked: '2026-12-05' },
   ],
 };

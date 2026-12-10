@@ -503,13 +503,6 @@ export const teplovoyNasosVElektromobile: BlogArticle = {
   },
 
   sources: [
-    { label: 'Carscoops, 01.2025: исследование Recurrent – 18 000 машин, 83 % хода с насосом и 75 % без', href: 'https://www.carscoops.com/2025/01/evs-lose-20-range-on-average-in-freezing-conditions-study-finds/', checked: '2026-12-04' },
-    { label: 'InsideEVs: данные Recurrent – потеря хода зимой по моделям, Tesla Model 3 с насосом и без', href: 'https://insideevs.com/news/747374/ev-range-loss-cold-heat-pump-data/', checked: '2026-12-04' },
-    { label: 'Recurrent, 25.11.2024: как работает тепловой насос, 3–4 единицы тепла, данные NREL', href: 'https://recurrentauto.com/research/heat-pumps', checked: '2026-12-04' },
     { label: 'Volkswagen Ireland: опциональный тепловой насос ID.3, ID.4, ID.5 на хладагенте R744', href: 'https://www.volkswagen.ie/en/electric-cars/software-and-technology/id-technology/heat-pump.html', checked: '2026-12-04' },
-    { label: 'Gasgoo, 08.2024: BYD Song Plus EV 2025 – тепловой насос во всех версиях', href: 'https://autonews.gasgoo.com/articles/ev/byds-2025-song-plus-ev-hits-market-starting-at-149800-yuan-70034220', checked: '2026-12-04' },
-    { label: 'kod.ru, 13.10.2026: Changan Qiyuan Q05 2027 – тепловой насос во всех версиях', href: 'https://kod.ru/changan-qiyuan-q05-vyshel-na-rynok', checked: '2026-12-04' },
-    { label: 'Electrek, 13.03.2020: у Tesla Model Y тепловой насос', href: 'https://electrek.co/2020/03/13/tesla-model-y-has-a-heat-pump-for-consistent-range-in-cold-climates/', checked: '2026-12-04' },
-    { label: 'neg.by: Белгидромет – январь 2025 года +1,2 °C, на 5,3 °C выше климатической нормы', href: 'https://neg.by/novosti/otkrytj/ot-vesennego-yanvarya-do-ledyanogo-maya-kak-pogoda-v-belarusi-udivila-v-nachale-2025-goda/', checked: '2026-12-04' },
   ],
 };

@@ -494,15 +494,6 @@ export const deepalS07VersiiICena: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 25.07.2024: Deepal S07 – десять версий, цены, батареи, размеры', href: 'https://carnewschina.com/2024/07/25/deepal-s07-suv-launches-and-is-the-first-car-with-huaweis-ads-3-0-vision-based-system/', checked: '2026-12-04' },
-    { label: 'Gasgoo/SMM, 23.09.2025: Deepal S07 модели 2026 года – цены, EREV 230 и 300 км, EV 550 км', href: 'https://news.metal.com/en/newscontent/103544970', checked: '2026-12-04' },
-    { label: 'CarNewsChina, 11.12.2025: Deepal S07 630 км – батарея 77,94 кВт·ч, цены', href: 'https://carnewschina.com/2025/12/11/changans-global-model-deepal-s07-expands-lineup-with-630-km-variant-starting-from-23100-usd/', checked: '2026-12-04' },
-    { label: 'CarNewsChina: база характеристик Deepal S07 2026 – версии, батареи, моторы', href: 'https://data.carnewschina.com/database/deepal/deepal-s07/2026/params', checked: '2026-12-04' },
-    { label: 'ifeng, 28.09.2026: запуск Deepal S07 AI LiDAR, официальные цены', href: 'https://auto.ifeng.com/c/8wnKWWXg5jh', checked: '2026-12-04' },
-    { label: '163.com, 29.09.2026: S07 AI LiDAR – 600 и 725 км, 800 В, 6C, 210 кВт, лидар', href: 'https://www.163.com/dy/article/L7V1QNV30527C2IL.html', checked: '2026-12-04' },
-    { label: 'CnEVPost, 08.10.2026: S07 AI LiDAR запущена 28 сентября, цены по акции', href: 'https://cnevpost.com/2026/10/08/changan-deepal-to-launch-2027-l06-oct-9/', checked: '2026-12-04' },
-    { label: 'CarExpert: экспортная Changan Deepal S07 2027 – батарея 78 кВт·ч, зарядка 200 кВт, PHEV', href: 'https://www.carexpert.com.au/car-news/2027-changan-deepal-s07-chinese-giants-tesla-model-y-rival-to-be-upgraded', checked: '2026-12-04' },
-    { label: 'Wikipedia: Deepal S07 – история, продажи, Euro NCAP', href: 'https://en.wikipedia.org/wiki/Deepal_S07', checked: '2026-12-04' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-04' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-04' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-04' },

@@ -497,20 +497,8 @@ export const kiaSorentoDizel: BlogArticle = {
   },
 
   sources: [
-    { label: 'Kia Sorento – поколения, моторы D4CB, D4HA, D4HB, D4HE (Wikipedia)', href: 'https://en.wikipedia.org/wiki/Kia_Sorento', checked: '2026-12-03' },
-    { label: 'Hyundai R engine: объёмы 1 995 и 2 199 см³ (Wikipedia)', href: 'https://en.wikipedia.org/wiki/Hyundai_R_engine', checked: '2026-12-03' },
-    { label: 'km77: Kia Sorento 2.5 CRDi 170 л.с. 5АКП – 2 497 см³, 392 Нм, расход 8,6 л', href: 'https://www.km77.com/coches/kia/sorento/2006/estandar/ex2/sorento-25-crdi-ex2-aut/datos', checked: '2026-12-03' },
-    { label: 'Money Today: Sorento R 2.2 – 200 л.с., 44,5 кгс·м, 14,1 км/л (02.04.2009)', href: 'https://www.mt.co.kr/stock/2009/04/02/2009040121394619927', checked: '2026-12-03' },
-    { label: 'Autoview: All New Sorento – 2.0 на 186 л.с., 2.2 на 202 л.с., 13,4–13,5 км/л (28.08.2014)', href: 'https://www.autoview.co.kr/ko-kr/articles/53062', checked: '2026-12-03' },
     { label: 'Hyundai Motor Group: Sorento 4 – Smartstream 2.2, 202 л.с., 8DCT, 14,3 км/л (17.03.2020)', href: 'https://www.hyundaimotorgroup.com/amp/CONT0000000000000907', checked: '2026-12-03' },
-    { label: 'ADAC: Kia Sorento 2.2 CRDi DCT8 (2024) – 2 151 см³, 194 л.с., 440 Нм, 6,2 л WLTP', href: 'https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4-facelift/333074/', checked: '2026-12-03' },
-    { label: '«За рулём»: тест Kia Sorento 2021 – дизель 199 л.с., расход 6,1 л', href: 'https://www.zr.ru/content/amp/articles/925829-kia-sorento-2021-test/', checked: '2026-12-03' },
-    { label: '«За рулём»: Kia Sorento (2009–2019) – дизель 2.2, ресурс 300 тыс. км', href: 'https://www.zr.ru/content/articles/923207-kia-sorento-2009-2019/', checked: '2026-12-03' },
-    { label: '«За рулём»: Kia Sorento Prime (2014–2020) – ресурс дизеля свыше 400 тыс. км', href: 'https://www.zr.ru/content/articles/969881-kia-sorento-prime-2014-2020', checked: '2026-12-03' },
-    { label: '«Колёса»: Kia Sorento I с пробегом – моторы и коробки', href: 'https://www.kolesa.ru/article/kia-sorento-l-s-probegom-samodelnye-krestoviny-i-provalnye-motory', checked: '2026-12-03' },
-    { label: 'News-wa: Kia прекратила выпуск дизельного Sorento в Корее (07.03.2026)', href: 'https://news-wa.com/article/automobiles/new-car/2026/03/07/20260307500020', checked: '2026-12-03' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-03' },
     { label: 'Pravo.by: ставки утилизационного сбора, постановление № 195', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-03' },
-    { label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (20.02.2024)', href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week', checked: '2026-12-03' },
   ],
 };

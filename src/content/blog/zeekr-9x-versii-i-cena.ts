@@ -495,10 +495,5 @@ export const zeekr9xVersiiICena: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 29.09.2025: запуск Zeekr 9X – версии, цены, габариты, моторы, зарядка, экраны, подвеска', href: 'https://carnewschina.com/2025/09/29/zeekr-9x-full-size-suv-from-geely-launched-in-china-for-63910-usd/', checked: '2026-12-06' },
-    { label: 'CarNewsChina: база данных Zeekr 9X – цены, батареи, CLTC, разгон, масса, шины, бак', href: 'https://data.carnewschina.com/database/zeekr/zeekr-9x/2025/params', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 29.08.2025: предпродажа Zeekr 9X и предварительные цены', href: 'https://carnewschina.com/2025/08/29/zeekr-9x-phev-with-the-largest-battery-started-presales-in-china-for-67080-usd/', checked: '2026-12-06' },
-    { label: 'CnEVPost, 28.07.2026: пятиместный Zeekr 9X – версии, цены, багажник, продажи по месяцам', href: 'https://cnevpost.com/2026/07/28/zeekr-launches-5-seat-9x/', checked: '2026-12-06' },
-    { label: 'electrive, 05.10.2026: Zeekr 9X в Германии – цена, 55,1 кВт·ч, 179 км WLTP, мотор как генератор', href: 'https://www.electrive.net/2026/10/05/deutschland-start-luxus-suv-zeekr-9x-mit-660-kw/', checked: '2026-12-06' },
   ],
 };

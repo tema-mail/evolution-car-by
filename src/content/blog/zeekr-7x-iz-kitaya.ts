@@ -513,12 +513,6 @@ export const zeekr7xIzKitaya: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 28.10.2025: Zeekr 7X 2026 – версии, мощность, запас хода CLTC, цены, размеры', href: 'https://carnewschina.com/2025/10/28/2026-zeekr-7x-launched-with-900v-and-dual-motor-2-98s-acceleration-from-31800-usd-in-china', checked: '2026-11-13' },
-    { label: 'CarNewsChina, 20.09.2024: запуск Zeekr 7X – версии и цены', href: 'https://carnewschina.com/2024/09/20/zeekr-7x-electric-suv-launches-and-will-head-overseas-with-various-safety-firsts/', checked: '2026-11-13' },
-    { label: 'CnEVPost, 05.11.2026: предпродажи Zeekr 7X 2027 – версии, батарея 85 кВт·ч, 900 В', href: 'https://cnevpost.com/2026/11/05/zeekr-starts-pre-sales-2027-7x/', checked: '2026-11-13' },
-    { label: 'Wikipedia: Zeekr 7X – поколения, батареи, размеры', href: 'https://en.wikipedia.org/wiki/Zeekr_7X', checked: '2026-11-13' },
     { label: 'Zeekr Europe: документы соответствия – модуль TCAM в антенне на крыше 7X', href: 'https://www.zeekr.eu/en-se/compliance', checked: '2026-11-13' },
-    { label: 'Хабр, 28.07.2024: Zeekr ограничивает машины для рынка Китая за границей', href: 'https://habr.com/ru/news/831996/', checked: '2026-11-13' },
-    { label: 'iXBT, 03.06.2025: блокировка Zeekr в Беларуси, что отключается', href: 'https://www.ixbt.com/news/2025/06/03/oni-avtomaticheski-fiksirujut-mestopolozhenie-i-priezzhajut-s-blokirovkoj-v-belorussii-podtverdili-blokirovku-seryh.html', checked: '2026-11-13' },
   ],
 };

@@ -251,7 +251,6 @@ export const prignatAvtoIzEvropy: BlogArticle = {
 
   sources: [
     { label: 'Регламент Совета ЕС 2024/1865 от 29.06.2024 об ограничительных мерах в отношении Беларуси', href: 'https://eur-lex.europa.eu/eli/reg/2024/1865/oj', checked: '2026-12-08' },
-    { label: '«Наша Ніва»: какие машины нельзя вывезти из ЕС в Беларусь по новому регламенту (06.07.2024)', href: 'https://nashaniva.com/ru/346356', checked: '2026-12-08' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей (ставки для легковых авто)', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-08' },
     { label: 'Pravo.by: ставки утилизационного сбора, постановление № 195', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-08' },
   ],

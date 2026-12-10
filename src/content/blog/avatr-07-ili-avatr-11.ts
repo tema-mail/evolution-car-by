@@ -482,12 +482,5 @@ export const avatr07IliAvatr11: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 22.09.2025: Avatr 07 2026 модельного года – цены версий, батареи, размеры', href: 'https://carnewschina.com/2025/09/22/2026-model-year-avatr-07-launched-in-china-for-31910-usd/', checked: '2026-12-06' },
-    { label: 'CarNewsChina: база характеристик Avatr 07 2026 – мощность, запас хода, бак, масса, багажник', href: 'https://data.carnewschina.com/database/avatr/avita-07/2026/params', checked: '2026-12-06' },
-    { label: 'CnEVPost, 08.08.2026: запуск Avatr 07L, обычный 07 остаётся в продаже', href: 'https://cnevpost.com/2026/08/08/avatr-launches-07l-suv/', checked: '2026-12-06' },
-    { label: 'CarNewsChina: база характеристик Avatr 11 2025 – версии, цены, батареи, размеры', href: 'https://data.carnewschina.com/database/avatr/avatr-11/2025/params', checked: '2026-12-06' },
-    { label: 'CnEVPost, 27.04.2025: обновлённый Avatr 11 – цены, запас хода, зарядка', href: 'https://cnevpost.com/2025/04/27/avatr-launches-2025-updated-11/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 03.12.2024: Avatr 11 с расширителем запаса хода – цена и батарея', href: 'https://carnewschina.com/2024/12/03/catl-backed-avatr-11-facelift-launched-in-china-for-38400-usd-to-boost-sales/', checked: '2026-12-06' },
-    { label: 'Wikipedia: Avatr 11 – история модели и батареи первых версий', href: 'https://en.wikipedia.org/wiki/Avatr_11', checked: '2026-12-06' },
   ],
 };

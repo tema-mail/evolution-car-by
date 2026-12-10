@@ -553,22 +553,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina: база характеристик Tesla Model Y 2026 для Китая – батареи, CLTC, мощность, размеры, багажник, шины', href: 'https://data.carnewschina.com/database/tesla/tesla-model-y/2026/params', checked: '2026-12-04' },
-    { label: 'CarNewsChina, 08.11.2025: Tesla Model Y Long Range RWD в Китае – 821 км по CLTC', href: 'https://carnewschina.com/2025/11/08/tesla-china-launches-long-range-rwd-model-y-821-km-range-for-40400-usd/', checked: '2026-12-04' },
-    { label: 'CnEVPost, 11.09.2026: Model Y Performance в Китае – цена, 659 км, 3,5 с, цены других версий', href: 'https://cnevpost.com/2026/09/11/tesla-launches-model-y-performance-china/', checked: '2026-12-04' },
-    { label: 'CnEVPost, 10.01.2025: обновлённая Model Y в Китае', href: 'https://cnevpost.com/2025/01/10/tesla-launches-facelifted-model-y-China/', checked: '2026-12-04' },
-    { label: 'CarNewsChina: база характеристик Tesla Model Y L – 82 кВт·ч, 751 км, размеры, 6 мест', href: 'https://data.carnewschina.com/database/tesla/model-y-l', checked: '2026-12-04' },
-    { label: 'AutoBuzz, 07.01.2026: Model Y в Китае получила экран 16 дюймов и экран для второго ряда', href: 'https://autobuzz.my/2026/01/07/tesla-model-y-in-china-now-gets-larger-16-inch-screen-inherited-from-the-model-y-l/', checked: '2026-12-04' },
-    { label: 'InsideEVs, 07.10.2025: Tesla Model Y Standard – цена, 321 миля EPA, что убрали', href: 'https://insideevs.com/news/774980/2026-tesla-model-y-standard-affordable-ev/', checked: '2026-12-04' },
-    { label: 'TheChargePort: Tesla Model Y – цены и запас хода EPA по версиям в США', href: 'https://thechargeport.com/ev/tesla-model-y', checked: '2026-12-04' },
-    { label: 'EV Database: Tesla Model Y RWD (Juniper) – реальный запас хода летом и при −10 °C', href: 'https://ev-database.org/car/3103/Tesla-Model-Y-RWD', checked: '2026-12-04' },
-    { label: 'EV Database: Tesla Model Y Long Range RWD (Juniper) – реальный запас хода', href: 'https://ev-database.org/car/3417/Tesla-Model-Y-Long-Range-RWD', checked: '2026-12-04' },
-    { label: 'EV Database: Tesla Model Y Long Range AWD (Juniper) – реальный запас хода, багажник', href: 'https://ev-database.org/car/3104/Tesla-Model-Y-Long-Range-AWD', checked: '2026-12-04' },
-    { label: 'EV Database: Tesla Model Y Performance (Juniper) – реальный запас хода', href: 'https://ev-database.org/car/3269/Tesla-Model-Y-Performance', checked: '2026-12-04' },
-    { label: 'InsideEVs: данные Recurrent – сохранение запаса хода в холод, Model Y 86 %', href: 'https://insideevs.com/news/747374/ev-range-loss-cold-heat-pump-data/', checked: '2026-12-04' },
-    { label: 'Electrek, 13.03.2020: у Tesla Model Y тепловой насос', href: 'https://electrek.co/2020/03/13/tesla-model-y-has-a-heat-pump-for-consistent-range-in-cold-climates/', checked: '2026-12-04' },
     { label: 'Tesla: руководство Model Y – размеры и объём багажника', href: 'https://www.tesla.com/ownersmanual/modely/en_gb/GUID-1E76B638-7B12-4D9A-8767-94B7F1E92A0E.html', checked: '2026-12-04' },
     { label: 'Tesla Model Y – руководство владельца для Китая: интервалы обслуживания', href: 'https://www.tesla.cn/ownersmanual/modely/en_cn/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html', checked: '2026-12-04' },
-    { label: 'Wikipedia: North American Charging System – NACS в США, GB/T в Китае, CCS2 в Европе', href: 'https://en.wikipedia.org/wiki/North_American_Charging_System', checked: '2026-12-04' },
   ],
 };

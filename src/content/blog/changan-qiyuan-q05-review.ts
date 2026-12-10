@@ -504,13 +504,6 @@ export const changanQiyuanQ05Review: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 15.10.2025: предпродажа Nevo Q05 – батареи 40,29 и 51,91 кВт·ч, CATL, 3C, размеры, багажник', href: 'https://carnewschina.com/2025/10/15/changan-nevo-q05-ev-starts-pre-sale-4nm-cockpit-chip-3c-battery-max-506km-range/', checked: '2026-11-13' },
-    { label: 'CarNewsChina, 21.11.2025: запуск Q05 2026 – шесть версий, 79 900–109 900 юаней, 120 кВт, лидар', href: 'https://carnewschina.com/2025/11/21/2026-changan-nevo-q05-electric-suv-with-506km-range-launched-starting-from-11200-usd', checked: '2026-11-13' },
-    { label: 'CarNewsChina: база характеристик Nevo Q05 2026 – версии, расход, момент 190 Н·м', href: 'https://data.carnewschina.com/database/changan-nevo/changan-nevo-q05/2026/params', checked: '2026-11-13' },
-    { label: 'Колёса.ру, 02.12.2025: Changan Qiyuan Q05 – цены, 163 л.с., 190 Н·м, оснащение версий', href: 'https://www.kolesa.ru/news/krossover-changan-qiyuan-q05-predlozen-s-privlekatelnymi-cenami-pozze-doberetsia-do-evropy', checked: '2026-11-13' },
-    { label: 'Wikipedia: Changan Nevo Q05 – масса, Cx, версии Laser, гибрид Q05 первого поколения', href: 'https://en.wikipedia.org/wiki/Changan_Nevo_Q05', checked: '2026-11-13' },
-    { label: 'kod.ru, 13.10.2026: Changan Qiyuan Q05 2027 модельного года – три версии, 506 км, тепловой насос', href: 'https://kod.ru/changan-qiyuan-q05-vyshel-na-rynok', checked: '2026-11-13' },
-    { label: 'Carscoops, 01.2025: исследование Recurrent – потеря запаса хода зимой, тепловой насос', href: 'https://www.carscoops.com/2025/01/evs-lose-20-range-on-average-in-freezing-conditions-study-finds/', checked: '2026-11-13' },
     { label: 'БЕЛТА, 05.09.2026: ГТК – квота для физлиц исчерпана, пошлина 15 %, НДС не платится', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-11-13' },
     { label: 'Правовой портал: ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-11-13' },
   ],

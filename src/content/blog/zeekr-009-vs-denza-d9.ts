@@ -524,18 +524,5 @@ export const zeekr009VsDenzaD9: BlogArticle = {
   },
 
   sources: [
-    { label: 'Zeekr: 009, официальный сайт (Филиппины) – 108 кВт·ч, 702 км CLTC, 580 кВт, размеры', href: 'https://www.zeekrlife.com/en-ph/models/009', checked: '2026-11-11' },
-    { label: 'Zeekr: 009, официальный сайт (Австралия) – 116 кВт·ч, WLTP, 450 кВт, зарядка', href: 'https://www.zeekrlife.com/en-au/models/009', checked: '2026-11-11' },
-    { label: 'Zeekr: 009, официальный сайт (глобальный) – 140 кВт·ч, 822 км CLTC', href: 'https://www.zeekrlife.com/global/vehicles/009', checked: '2026-11-11' },
-    { label: 'CarNewsChina, 20.05.2026: обновлённый Zeekr 009 – цены и характеристики', href: 'https://carnewschina.com/?p=260103', checked: '2026-11-11' },
-    { label: 'CarNewsChina: база характеристик и цен Zeekr 009 2024', href: 'https://data.carnewschina.com/database/zeekr/zeekr-009/2024/params', checked: '2026-11-11' },
-    { label: 'paultan.org, 24.04.2026: Zeekr 009 2026 – 900 В, мощность, зарядка', href: 'https://paultan.org/2026/04/24/2026-zeekr-009-facelift-debuts-in-beijing/', checked: '2026-11-11' },
-    { label: 'CleanTechnica, 16.07.2024: зарядка Zeekr 009 10–80 % около 11 минут', href: 'https://cleantechnica.com/2024/07/16/zeekr-009-is-just-qilin-it-record-fast-charging-in-under-11-minutes/', checked: '2026-11-11' },
-    { label: 'CnEVPost, 06.03.2024: Denza D9 – размеры, места, цены', href: 'https://cnevpost.com/2024/03/06/byd-denza-launches-updated-d9-mpv/', checked: '2026-11-11' },
-    { label: 'CarNewsChina, 20.12.2024: Denza D9 2025 – DM-i, батарея 39,9 кВт·ч, размеры', href: 'https://carnewschina.com/2024/12/20/2025-denza-d9-with-byds-dm-i-5-0-phev-system-will-launch-on-december-26', checked: '2026-11-11' },
-    { label: 'SMM (по Gasgoo), 27.12.2024: Denza D9 2025 – DM-i, запас хода, цены', href: 'https://news.metal.com/newscontent/103110782/2025-DENZA-D9-hits-market-with-upgraded-interior-smart-driving-features', checked: '2026-11-11' },
-    { label: 'Autocar India: Denza D9 EV – батарея 103,36 кВт·ч, WLTP, зарядка', href: 'https://www.autocarindia.com/cars/denza/d9/range', checked: '2026-11-11' },
-    { label: 'CnEVPost, 28.04.2026: Denza D9 второго поколения – цены, батареи, зарядка', href: 'https://cnevpost.com/2026/04/28/byd-denza-launches-second-gen-d9-mpv/', checked: '2026-11-11' },
-    { label: 'paultan.org, 31.03.2026: Denza D9 2026 – 115 кВт·ч, 800 км CLTC, моторы', href: 'https://paultan.org/2026/03/31/2026-denza-d9-in-china-all-new-interior-up-to-800-km-cltc-range-1500-kw-dc-charging-9-mins-full-charge/', checked: '2026-11-11' },
   ],
 };

@@ -257,9 +257,6 @@ export const encarZakazIzMinska: BlogArticle = {
   },
 
   sources: [
-    { label: 'Asia Business Daily: Encar – 1,2 млн машин в год, 30–40 % сделок', href: 'https://www.asiae.co.kr/en/article/2023120809040923970', checked: '2026-12-08' },
-    { label: 'Правила автомобильного закона Кореи, ст. 120: отчёт осмотра у дилера, 120 дней', href: 'https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ea%b4%80%eb%a6%ac%eb%b2%95-%ec%8b%9c%ed%96%89%ea%b7%9c%ec%b9%99-%ec%a0%9c120%ec%a1%b0/', checked: '2026-12-08' },
-    { label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (20.02.2024)', href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week', checked: '2026-12-08' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей (ставки для легковых авто)', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-08' },
   ],
 };

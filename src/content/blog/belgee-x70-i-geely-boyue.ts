@@ -351,11 +351,6 @@ export const belgeeX70IGeelyBoyue: BlogArticle = {
   },
 
   sources: [
-    { label: 'Wikipedia: Geely Boyue – поколения, Boyue Pro / Atlas Pro / BelGee X70, Boyue L', href: 'https://en.wikipedia.org/wiki/Geely_Boyue', checked: '2026-12-07' },
-    { label: 'Autonews, 27.11.2026: прекращение выпуска X70 в начале 2027 года', href: 'https://www.autonews.ru/news/6b085342d80194f11eb3868a', checked: '2026-12-07' },
-    { label: 'myfin.by, 27.11.2026: в Беларуси начали производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-07' },
-    { label: 'Kolesa.ru, 13.05.2025: Boyue L 2025 – цены, комплектации, размеры до и после', href: 'https://www.kolesa.ru/news/novyi-geely-atlas-postupil-v-prodazu-desevle-predsestvennika', checked: '2026-12-07' },
-    { label: 'IT Home, 24.09.2026: обновлённый Boyue L – 1.5TD Pro 148 кВт, цены, лидар', href: 'https://www.ithome.com/1/007/012.htm', checked: '2026-12-07' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-07' },
   ],
 };

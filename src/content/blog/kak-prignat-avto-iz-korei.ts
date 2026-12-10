@@ -723,45 +723,5 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
       href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/',
       checked: '2026-11-11',
     },
-    {
-      label: 'Asia Business Daily: Encar – с 2000 года, 1,2 млн машин в год, 30–40 % сделок',
-      href: 'https://www.asiae.co.kr/en/article/2023120809040923970',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Asia Business Daily: советы Encar – отчёт осмотра и объявления-приманки',
-      href: 'https://www.asiae.co.kr/en/article/2021030609013940891',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Правила автомобильного закона Кореи, ст. 120: отчёт осмотра у дилера, 120 дней',
-      href: 'https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ea%b4%80%eb%a6%ac%eb%b2%95-%ec%8b%9c%ed%96%89%ea%b7%9c%ec%b9%99-%ec%a0%9c120%ec%a1%b0/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Carhistory (Korean Insurance Development Institute): страховая история по номеру',
-      href: 'https://apps.apple.com/kr/app/id934751741',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (2024)',
-      href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Taxtimes: таможня Инчхона раскрыла вывоз 1 024 машин от 2 000 см³ в страны под санкциями (31.08.2026)',
-      href: 'https://taxtimes.co.kr/news/article.html?no=276613',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Reform.news: схема поставки больше 1 000 машин из Кореи в Россию и Беларусь (31.08.2026)',
-      href: 'https://reform.news/en/south-korea-uncovers-scheme-to-supply-more-than-1-000-cars-to-russia-and-belarus/',
-      checked: '2026-11-11',
-    },
-    {
-      label: '«За рулём»: как купить и доставить авто из Южной Кореи (паром до Владивостока)',
-      href: 'https://www.zr.ru/content/articles/973279-kak-kupit-avto-v-koree-2025/',
-      checked: '2026-11-11',
-    },
   ],
 };

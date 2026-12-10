@@ -316,13 +316,6 @@ export const bydYuanUpVersiiIZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'CnEVPost, 26.03.2024: запуск Yuan Up – версии, батареи 32 и 45,12 кВт·ч, моторы, размеры', href: 'https://cnevpost.com/2024/03/26/byd-launches-yuan-up/', checked: '2026-12-07' },
-    { label: 'CarNewsChina: база Yuan Up 2025 – версии, масса, зарядка, разгон, багажник', href: 'https://data.carnewschina.com/database/byd/byd-yuan-up/2025/params', checked: '2026-12-07' },
-    { label: 'CarNewsChina, 31.07.2025: Yuan Up 301 км без God\'s Eye', href: 'https://carnewschina.com/2025/07/31/byd-adds-new-yuan-up-entry-level-trim-priced-at-10400-usd-without-gods-eye/', checked: '2026-12-07' },
-    { label: 'Gasgoo / SMM, 10.02.2025: Yuan Up Smart Driving с God\'s Eye C', href: 'https://news.metal.com/newscontent/103173704/BYD-Yuan-UP-Smart-Driving-edition-hits-market-starting-at-99800-yuan', checked: '2026-12-07' },
-    { label: 'CnEVPost, 17.09.2026: обновлённый Yuan Up – 51,13 кВт·ч, 501 км, мотор 70 кВт', href: 'https://cnevpost.com/2026/09/17/byd-launches-updated-yuan-up-china/', checked: '2026-12-07' },
     { label: 'BYD UK: Atto 2 – багажник 400 и 1 340 л', href: 'https://byd.com/uk/electric-cars/atto-2', checked: '2026-12-07' },
-    { label: 'CarNewsChina: база Yuan Plus 2025 – батареи, мотор, размеры, багажник, зарядка', href: 'https://data.carnewschina.com/database/byd/byd-yuan-plus/2025/params', checked: '2026-12-07' },
-    { label: 'Wikipedia: BYD Atto 2 (Yuan Up) – батареи, CLTC, размеры, масса', href: 'https://en.wikipedia.org/wiki/BYD_Atto_2', checked: '2026-12-07' },
   ],
 };

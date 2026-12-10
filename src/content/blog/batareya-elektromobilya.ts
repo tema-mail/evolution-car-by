@@ -632,11 +632,6 @@ export const batareyaElektromobilya: BlogArticle = {
 
   sources: [
     {
-      label: 'Geotab: EV battery health remains strong as fast charging use increases (13.01.2026)',
-      href: 'https://www.geotab.com/press-release/ev-battery-health-degradation-fast-charging-study/',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Министерство энергетики США, FOTW #1339: замены батарей электромобилей из-за отказа (по данным Recurrent)',
       href: 'https://www.energy.gov/cmei/vehicles/articles/fotw-1339-april-22-2024-plug-electric-vehicle-battery-replacements-due',
       checked: '2026-11-11',
@@ -647,21 +642,6 @@ export const batareyaElektromobilya: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'BloombergNEF: цены литий-ионных пакетов упали до 108 $ за кВт·ч (09.12.2025)',
-      href: 'https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Volkswagen: батарейная система ID.3, ID.4 и ID.4 GTX – вес 320–500 кг (пресс-релиз, Automotive World)',
-      href: 'https://www.automotiveworld.com/news-releases/long-range-and-rapid-charging-the-battery-system-is-at-the-heart-of-the-volkswagen-id-3-id-4-and-id-4-gtx',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'electrive: BYD extends battery warranty to 250,000 kilometres (19.01.2026)',
-      href: 'https://www.electrive.com/2026/01/19/byd-extends-battery-warranty-to-250000-kilometres',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Zeekr Europe: гарантия на автомобиль и основную батарею',
       href: 'https://www.zeekr.eu/en-se/contact',
       checked: '2026-11-11',
@@ -669,16 +649,6 @@ export const batareyaElektromobilya: BlogArticle = {
     {
       label: 'Tesla: Vehicle Warranty – гарантия на батарею и привод',
       href: 'https://www.tesla.com/en_EU/support/vehicle-warranty',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'CnEVPost: Li Auto launches Lianshan in-house EV tech system (20.10.2026)',
-      href: 'https://cnevpost.com/2026/10/20/li-auto-launches-lianshan-in-house-ev-tech-system/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'InsideEVs: BYD Blade Battery – литий-железо-фосфатная батарея BYD',
-      href: 'https://insideevs.com/news/406839/byd-blade-battery/',
       checked: '2026-11-11',
     },
   ],

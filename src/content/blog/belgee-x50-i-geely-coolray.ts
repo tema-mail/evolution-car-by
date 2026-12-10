@@ -554,6 +554,5 @@ export const belgeeX50IGeelyCoolray: BlogArticle = {
 
   sources: [
     { label: 'Geely New Coolray: размеры, мотор, коробка – geely.com', href: 'https://www.geely.com/en/models/new-coolray', checked: '2026-11-11' },
-    { label: 'Belgee X50 первой версии: турбо 1,5 и робот 7 ступеней – myfin.by', href: 'https://myfin.by/cars/belgee/belgee-x50-i-vnedoroznik-5-dv', checked: '2026-11-11' },
   ],
 };

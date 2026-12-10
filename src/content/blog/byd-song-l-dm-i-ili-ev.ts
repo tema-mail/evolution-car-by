@@ -538,17 +538,6 @@ export const bydSongLDmIIliEv: BlogArticle = {
   },
 
   sources: [
-    { label: 'Wikipedia: BYD Song L EV – запуск, батареи, CLTC, моторы, размеры, масса, продажи', href: 'https://en.wikipedia.org/wiki/BYD_Song_L_EV', checked: '2026-12-05' },
-    { label: 'CnEVPost, 15.12.2023: запуск Song L – цены, запас хода, 4WD 380 кВт и 4,3 с', href: 'https://cnevpost.com/2023/12/15/byd-officially-launches-song-l/', checked: '2026-12-05' },
-    { label: 'Gasgoo, 30.08.2024: Song L EV модели 2025 года на рынке, 189 800–249 800 юаней', href: 'https://news.metal.com/newscontent/102932382/gasgoo-daily-2025-byd-song-l-ev-hits-market-starting-at-189800-yuan', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Song L EV 2025 – версии, цены, зарядка, масса, шины', href: 'https://data.carnewschina.com/byd/byd-song-l-ev/2025/params', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база Song L EV 2024 – версия 550 км, 115 кВт, расход', href: 'https://data.carnewschina.com/database/byd/byd-song-l-ev/2024/550km-150kw-0-24666', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 25.07.2024: запуск Song L DM-i и Song Plus на DM 5.0 – цены, батареи, расход', href: 'https://carnewschina.com/2024/07/25/byd-song-l-and-song-plus-launch-with-dm-5-0-phev-powertrain-range-up-to-1500-km/', checked: '2026-12-05' },
-    { label: 'Wikipedia: BYD Song L DM-i – батареи, CLTC и WLTC, мотор, размеры, продажи', href: 'https://en.wikipedia.org/wiki/BYD_Song_L_DM-i', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 23.10.2025: Song L DM-i 2026 – цены, 200 км, 1 630 км, DiSus-C', href: 'https://carnewschina.com/2025/10/23/2026-byd-song-l-dm-i-launches-from-13980-usd-with-200-km-ev-range-and-advanced-safety/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база Song L DM-i 2026 – батареи, WLTC, быстрая зарядка', href: 'https://data.carnewschina.com/database/byd/l-dm/2026/params', checked: '2026-12-05' },
-    { label: 'Gasgoo, январь 2026: Song Plus убран из модельного ряда BYD', href: 'https://autonews.gasgoo.com/articles/news/byds-former-sales-leader-song-plus-removed-from-the-ocean-network-lineup-2009288886771888128', checked: '2026-12-05' },
-    { label: 'Wikipedia: BYD Song Ultra – отдельная модель 2026 года', href: 'https://en.wikipedia.org/wiki/BYD_Song_Ultra', checked: '2026-12-05' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-05' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-05' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-05' },

@@ -680,11 +680,6 @@ export const zaryadkaElektromobilyaDoma: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Филиал «Энергосбыт» РУП «Минскэнерго»: тарифы для населения с 1 марта 2026 года (Минск-новости)',
-      href: 'https://minsknews.by/k-svedeniyu-potrebitelej-elektricheskoj-i-teplovoj-energii/',
-      checked: '2026-11-11',
-    },
-    {
       label: 'БЕЛТА: собственная зарядка для электрокара – пошаговая инструкция и цена вопроса (27.08.2026)',
       href: 'https://belta.by/society/view/sobstvennaja-zarjadka-dlja-elektrokara-poshagovaja-instruktsija-i-tsena-voprosa-798131-2026/',
       checked: '2026-11-11',
@@ -692,11 +687,6 @@ export const zaryadkaElektromobilyaDoma: BlogArticle = {
     {
       label: 'pravo.by: как будет развиваться инфраструктура для электротранспорта (03.08.2026)',
       href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/august/94449/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'GB/T charging standard – описание стандарта GB/T 20234',
-      href: 'https://en.wikipedia.org/wiki/GB/T_charging_standard',
       checked: '2026-11-11',
     },
   ],

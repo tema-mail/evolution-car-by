@@ -567,7 +567,6 @@ export const rekuperaciyaVElektromobile: BlogArticle = {
     { label: 'fueleconomy.gov (Минэнерго США): куда уходит энергия электромобиля – рекуперация 32 % в городе, 6 % на трассе, 22 % в смешанном цикле', href: 'https://www.fueleconomy.gov/feg/atv-ev.shtml', checked: '2026-12-04' },
     { label: 'fueleconomy.gov: гибриды – рекуперация, выигрыш в городе и почти нулевой на трассе', href: 'https://www.fueleconomy.gov/feg/atv-hev.shtml', checked: '2026-12-04' },
     { label: 'Минэнерго США, FOTW #1360, 16.09.2024: КПД электромобиля 87–91 % против около 30 % у бензиновой машины', href: 'https://www.energy.gov/cmei/vehicles/articles/fotw-1360-sept-16-2024-typical-ev-87-91-efficient-compared-30-conventional', checked: '2026-12-04' },
-    { label: 'Szumska, Jurecki, Energies, 2022: энергия рекуперации в разных условиях – до 20 % энергии городской поездки', href: 'https://www.mdpi.com/1996-1073/15/24/9369', checked: '2026-12-04' },
     { label: 'fueleconomy.gov: Toyota RAV4 Hybrid AWD 2023 – 41 миля на галлон в городе, 38 на трассе', href: 'https://www.fueleconomy.gov/feg/noframes/46078.shtml', checked: '2026-12-04' },
     { label: 'Toyota UK Magazine: как работает гибрид Toyota – зарядка от двигателя и рекуперации', href: 'https://mag.toyota.co.uk/how-does-toyota-hybrid-work/', checked: '2026-12-04' },
     { label: 'Nissan USA, 19.07.2017: e-Pedal – 90 % поездок одной педалью', href: 'https://usa.nissannews.com/en-US/releases/simple-things-can-be-amazing', checked: '2026-12-04' },

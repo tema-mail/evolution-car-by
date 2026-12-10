@@ -476,15 +476,11 @@ export const datchikiDavleniyaShinChevroletEquinox: BlogArticle = {
   },
 
   sources: [
-    { label: 'Modern Tire Dealer: TPMS Chevrolet Equinox 2023 – прописка EL-52545 и EL-50448, порядок колёс, моменты затяжки', href: 'https://www.moderntiredealer.com/industry-news/service/article/55090519/chevrolet-equinox-2023-tpms-tire-pressure-monitoring-system', checked: '2026-12-04' },
-    { label: 'Modern Tire Dealer: TPMS Chevrolet Equinox 2010–2013 – прописка изменением давления, 2 минуты на датчик', href: 'https://www.moderntiredealer.com/articles/1473-2010-2013-chevrolet-equinox-and-gmc-terrain', checked: '2026-12-04' },
     { label: 'NHTSA: бюллетень GM 16-NA-043 – частота датчиков 315 МГц (XL7) и 433 МГц (XL8)', href: 'https://static.nhtsa.gov/odi/tsbs/2016/SB-10082277-5448.pdf', checked: '2026-12-04' },
     { label: 'GM Parts: Tire Pressure Monitor (XL7 – 314.9 MHz), 13540604', href: 'https://parts.gmc.com/product/gm-genuine-parts-tire-pressure-monitor-(xl7-3149mhz)-13540604', checked: '2026-12-04' },
     { label: 'Chevrolet Accessories: Tire Pressure Monitor Sensor (XL8 – 433 MHz)', href: 'https://accessories.chevrolet.com/product/tire-pressure-monitor-sensor-(xl8-433-mhz)-84961888', checked: '2026-12-04' },
     { label: 'Chevrolet Accessories: датчик давления 13556202 для Equinox 2025–2026', href: 'https://accessories.chevrolet.com/product/gm-genuine-parts-tire-pressure-indicator-sensor-13556202', checked: '2026-12-04' },
     { label: 'GM TechLink: Unable to Learn Tire Pressure Monitor Sensors – Equinox 2025–2026 (31.07.2026)', href: 'https://gm-techlink.com/?p=21468', checked: '2026-12-04' },
-    { label: 'Schrader: EZ-sensor 33500 – 314,9, 315 и 433 МГц в одном датчике', href: 'https://www.schradertpms.com/en/our-products/schrader-ez-sensor', checked: '2026-12-04' },
-    { label: 'Wikipedia: Direct TPMS – 433 МГц в Европе, 315 МГц в других регионах', href: 'https://en.wikipedia.org/wiki/Direct_TPMS', checked: '2026-12-04' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-04' },
   ],
 };

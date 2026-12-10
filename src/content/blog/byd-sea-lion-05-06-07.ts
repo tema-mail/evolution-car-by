@@ -508,18 +508,6 @@ export const bydSeaLion050607: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 24.07.2025: запуск Sea Lion 06 EV и DM-i – батареи, цены, размеры', href: 'https://carnewschina.com/2025/07/24/byd-sealion-06-suv-launched-in-china-from-19300-usd-with-blade-battery-and-dual-motor-awd-option/', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 06.03.2026: обновлённый Sea Lion 06 EV – версии 605 и 710, цены', href: 'https://carnewschina.com/2026/03/06/byd-launches-refreshed-sealion-06-ev-with-up-to-710km-range-and-flash-charging/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Sea Lion 06 EV 2026', href: 'https://data.carnewschina.com/database/byd/sea-lion-06ev/2026/params', checked: '2026-12-05' },
-    { label: 'China EV Home, 26.05.2026: Sea Lion 06 DM-i 2026 – цены, батарея, запас хода', href: 'https://chinaevhome.com/2026/05/26/byd-launches-2026-sealion-06-dm-i-in-china-priced-from-19110/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Sea Lion 07 EV 2025', href: 'https://data.carnewschina.com/database/byd/byd-sealion-07-ev/2025/params', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Sea Lion 07 DM 2025', href: 'https://data.carnewschina.com/database/byd/sea-lion-07dm/2025/params', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 07.07.2026: Sea Lion 07 EV уходит с внутреннего рынка Китая', href: 'https://carnewschina.com/2026/07/07/over-215000-sold-byd-sealion-7-quietly-exits-chinese-domestic-market-for-export-focus/', checked: '2026-12-05' },
-    { label: 'Wikipedia: BYD Sea Lion 07 – платформа, батареи, зарядка', href: 'https://en.wikipedia.org/wiki/BYD_Sea_Lion_07', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 20.04.2026: запуск нового Sea Lion 05 EV и DM-i', href: 'https://carnewschina.com/2026/04/20/byd-sealion-05-launched-in-china-with-dm-i-version-offering-305-km-of-ev-range/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик Sea Lion 05 DM 2026', href: 'https://data.carnewschina.com/database/byd/byd-sealion-05-dm/2026/params', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 23.09.2024: первый Sea Lion 05 DM-i', href: 'https://carnewschina.com/2024/09/23/byd-sealion-05-dm-i-launched-in-china-starts-at-15980-usd/', checked: '2026-12-05' },
-    { label: 'electrive, 26.03.2025: первый Sea Lion 05 EV', href: 'https://www.electrive.com/es/2025/03/26/byd-launches-electric-compact-suv-sealion-05/', checked: '2026-12-05' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-05' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-05' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-05' },

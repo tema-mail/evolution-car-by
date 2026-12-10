@@ -524,9 +524,6 @@ export const datchikDavleniyaVShinahBelgee: BlogArticle = {
   },
 
   sources: [
-    { label: 'Wikipedia: Geely Binyue (Coolray) – переименование в BelGee X50 в Беларуси в 2023 году', href: 'https://en.wikipedia.org/wiki/Geely_Binyue', checked: '2026-12-05' },
-    { label: 'Autonews: как сбросить ошибку давления в шинах – прямая и косвенная система', href: 'https://www.autonews.ru/news/69b716c99a79475c09b14a24', checked: '2026-12-05' },
-    { label: 'Wikipedia: Direct TPMS – 433 МГц в Европе', href: 'https://en.wikipedia.org/wiki/Direct_TPMS', checked: '2026-12-05' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-05' },
   ],
 };

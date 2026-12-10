@@ -700,33 +700,13 @@ export const otkudaVygodneePrignatAvto: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (20.02.2024)',
-      href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Регламент Совета ЕС 2024/1865 от 29.06.2024 об ограничительных мерах в отношении Беларуси',
       href: 'https://eur-lex.europa.eu/eli/reg/2024/1865/oj',
       checked: '2026-11-11',
     },
     {
-      label: '«Наша Ніва»: какие машины нельзя вывезти из ЕС в Беларусь по новому регламенту (06.07.2024)',
-      href: 'https://nashaniva.com/ru/346356',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Neg.by: Латвия вслед за Польшей ограничила вывоз в Беларусь авто больше 1,9 л (28.03.2024)',
-      href: 'https://neg.by/novosti/otkrytj/latviya-vsled-za-polshey-vvela-zapret-na-vyvoz-v-belarus-avto-s-dvigatelem-bolee-1-9-litra/',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Federal Register: правило BIS о «предметах роскоши» для России и Беларуси, легковые машины (16.03.2022)',
       href: 'https://www.govinfo.gov/content/pkg/FR-2022-03-16/html/2022-05604.htm',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Electrive: Китай вводит лицензии на экспорт электромобилей с 1 января 2026 года',
-      href: 'https://www.electrive.com/2025/09/26/china-introduces-export-licences-for-electric-cars',
       checked: '2026-11-11',
     },
   ],

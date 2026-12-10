@@ -345,13 +345,6 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
   },
 
   sources: [
-    { label: 'myfin.by, 27.11.2026: в Беларуси начали производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-07' },
-    { label: 'Wikipedia: Geely Boyue – поколения NL-3, NL-3B (Atlas Pro, Belgee X70), Boyue L (FX11)', href: 'https://en.wikipedia.org/wiki/Geely_Boyue', checked: '2026-12-07' },
-    { label: 'Kolesa.ru: Geely Atlas с полным приводом и 8АКПП – старт продаж в России', href: 'https://www.kolesa.ru/news/geely-atlas-s-polnym-privodom-i-novoi-korobkoi-peredac-start-prodaz-v-rf', checked: '2026-12-07' },
-    { label: 'Mobile-review: в России стартуют продажи полноприводного Geely Atlas – 200 л.с., Aisin', href: 'https://mobile-review.com/all/news/v-rossii-startuyut-prodazhi-polnoprivodnogo-geely-atlas/', checked: '2026-12-07' },
-    { label: 'myfin.by: Geely Monjaro – мощность, размеры, база, багажник', href: 'https://myfin.by/cars/geely/geely-monjaro-i-vnedoroznik-5-dv', checked: '2026-12-07' },
-    { label: 'IT Home, 23.09.2025: Xingyue L 2026 – 200 кВт, 400 Н·м', href: 'https://www.ithome.com/0/885/246.htm', checked: '2026-12-07' },
-    { label: 'IT Home, 24.09.2026: обновлённый Boyue L – 1.5TD Pro 148 кВт, цены, размеры', href: 'https://www.ithome.com/1/007/012.htm', checked: '2026-12-07' },
     { label: 'ГТК: ставки таможенных платежей на легковые авто для физлиц', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-07' },
   ],
 };

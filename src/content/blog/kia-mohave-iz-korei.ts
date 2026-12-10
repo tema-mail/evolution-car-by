@@ -455,16 +455,7 @@ export const kiaMohaveIzKorei: BlogArticle = {
   },
 
   sources: [
-    { label: 'Kia Mohave – версии, коробки, годы выпуска (Wikipedia)', href: 'https://en.wikipedia.org/wiki/Kia_Mohave', checked: '2026-12-05' },
-    { label: 'Newswire: Mohave 2011 – мотор S2 и 8АКП, 12,8 км/л', href: 'https://www.newswire.co.kr/newsRead.php?no=551138', checked: '2026-12-05' },
-    { label: 'Carisyou: S2 – 260 л.с. и 56 кгс·м против 250 л.с. и 55 кгс·м у мотора S', href: 'https://m.carisyou.com/magazine/NEWCARINTRO/54259', checked: '2026-12-05' },
-    { label: 'Money Today: The New Mohave (16.02.2016) – 260 л.с., 57,1 кгс·м, SCR, 10,7 км/л', href: 'https://www.mt.co.kr/industry/2016/02/16/2016021609192064369', checked: '2026-12-05' },
-    { label: 'NewDaily: запуск Mohave The Master (05.09.2019) – 2 959 см³, 9,4 км/л', href: 'https://biz.newdaily.co.kr/site/data/html/2019/09/05/2019090500070.html', checked: '2026-12-05' },
-    { label: 'News-wa: конец выпуска Mohave в июле 2024 года и цены на вторичке', href: 'https://news-wa.com/article/automobiles/new-car/2026/08/10/20260810500081', checked: '2026-12-05' },
-    { label: '«Колёса»: Kia Mohave с пробегом – моторы, АКП, раздатка, АБС', href: 'https://www.kolesa.ru/article/kia-mohave-s-probegom-kaprizy-abs-udachnaya-8-stupka-i-pochti-idealnyy-dizel', checked: '2026-12-05' },
-    { label: '«Колёса»: Kia Mohave с пробегом – рама, кузов, электрика', href: 'https://www.kolesa.ru/article/kia-mohave-s-probegom-neozhidanno-nezhnaya-rama-i-elektrika-kotoraya-ne-lomaetsya', checked: '2026-12-05' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-05' },
     { label: 'Pravo.by: новые ставки утилизационного сбора (23.04.2026)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-05' },
-    { label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (20.02.2024)', href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week', checked: '2026-12-05' },
   ],
 };

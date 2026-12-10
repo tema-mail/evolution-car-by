@@ -521,17 +521,10 @@ export const datchikDavleniyaVShinah: BlogArticle = {
 
   sources: [
     { label: 'NHTSA: FMVSS No. 138 – финальное правило по TPMS, порог 25 %, срок 1 сентября 2007', href: 'https://www.nhtsa.gov/sites/nhtsa.gov/files/tpmsfinalrule.pdf', checked: '2026-12-04' },
-    { label: 'eCFR / Cornell LII: 49 CFR 571.138 – Tire pressure monitoring systems', href: 'https://www.law.cornell.edu/cfr/text/49/571.138', checked: '2026-12-04' },
     { label: 'EUR-Lex: Регламент ЕС 661/2009 – обязательная TPMS для легковых', href: 'https://eur-lex.europa.eu/eli/reg/2009/661/2019-04-24/eng', checked: '2026-12-04' },
     { label: 'EUR-Lex: Правила ООН № 141 (TPMS) – 20 % или 150 кПа, 10 минут', href: 'https://eur-lex.europa.eu/eli/reg/2018/1593/oj/eng', checked: '2026-12-04' },
     { label: 'Минтранс Кореи (MOLIT): обязательная TPMS – новые модели с 2013, остальные с 2015', href: 'https://www.molit.go.kr/USR/policyTarget/dtl.jsp?idx=492', checked: '2026-12-04' },
-    { label: 'Bitauto: обязательный стандарт GB 26149-2017 в Китае с 1 января 2020', href: 'https://www.bitauto.com/wiki/100122268787/', checked: '2026-12-04' },
-    { label: 'Wikipedia: Tire-pressure monitoring system – прямая и косвенная TPMS', href: 'https://en.wikipedia.org/wiki/Tire-pressure_monitoring_system', checked: '2026-12-04' },
-    { label: 'Wikipedia: Direct TPMS – 433 МГц в Европе, 315 МГц в других регионах, номера датчиков', href: 'https://en.wikipedia.org/wiki/Direct_TPMS', checked: '2026-12-04' },
     { label: 'Руководство Hyundai: TPMS – мигание лампы, запаска, герметик, радиопомехи', href: 'https://ownersmanual.hyundai.com/full_webhelp/CE1N/2025/ko_KR/id23C5E0QD0YK.html', checked: '2026-12-04' },
-    { label: 'Jalopnik: сколько служат датчики TPMS – 5–10 лет', href: 'https://jalopnik.com/2211332/how-long-are-direct-tpms-sensors-designed-to-last/', checked: '2026-12-04' },
-    { label: 'Tire Review: способы прописки датчиков – стационарно и через OBD', href: 'https://www.tirereview.com/the-tpms-stationary-relearn-problem-and-the-obd-solution/', checked: '2026-12-04' },
-    { label: 'AAA: давление падает около 1 psi на каждые 10 °F', href: 'https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure', checked: '2026-12-04' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-04' },
   ],
 };

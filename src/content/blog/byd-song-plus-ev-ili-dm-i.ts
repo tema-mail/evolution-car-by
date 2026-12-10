@@ -532,14 +532,6 @@ export const bydSongPlusEvIliDmI: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina: база характеристик BYD Song Plus EV 2025 – версии, цены, батареи, размеры', href: 'https://data.carnewschina.com/byd/byd-song-plus-ev/2025/params', checked: '2026-11-13' },
-    { label: 'CarNewsChina: база характеристик BYD Song Plus DM-i 2025 – версии, цены, батареи, размеры', href: 'https://data.carnewschina.com/byd/byd-song-plus-dm-i/2025/params', checked: '2026-11-13' },
-    { label: 'CarNewsChina: база характеристик BYD Song Plus EV 2023 Champion Edition', href: 'https://data.carnewschina.com/byd/byd-song-plus-ev/2023/params', checked: '2026-11-13' },
-    { label: 'Gasgoo, 20.08.2024: Song Plus EV 2025 – цены, батареи, тепловой насос', href: 'https://autonews.gasgoo.com/articles/ev/70034220', checked: '2026-11-13' },
-    { label: 'Gasgoo, июль 2024: Song Plus DM-i 2025 – DM 5.0, цены, 1 500 км', href: 'https://autonews.gasgoo.com/articles/ev/70034041', checked: '2026-11-13' },
-    { label: 'CnEVPost, июнь 2023: Song Plus Champion Edition – цены, размеры, прежний ряд', href: 'https://cnevpost.com/?p=71884', checked: '2026-11-13' },
-    { label: 'Gasgoo, январь 2026: Song Plus убран из модельного ряда BYD', href: 'https://autonews.gasgoo.com/articles/news/byds-former-sales-leader-song-plus-removed-from-the-ocean-network-lineup-2009288886771888128', checked: '2026-11-13' },
-    { label: 'Wikipedia: BYD Song Plus – поколения, батареи, WLTP, преемник', href: 'https://en.wikipedia.org/wiki/BYD_Song_Plus', checked: '2026-11-13' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-11-13' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-11-13' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-11-13' },

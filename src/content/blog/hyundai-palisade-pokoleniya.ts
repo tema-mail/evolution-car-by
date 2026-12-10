@@ -502,13 +502,7 @@ export const hyundaiPalisadePokoleniya: BlogArticle = {
   sources: [
     { label: 'Hyundai Korea: технические характеристики Palisade (LX2) – 2 199 и 3 778 см³, мощность, расход, масса', href: 'https://www.hyundai.com/kr/ko/vehicles/palisade/18lc/specifications.html', checked: '2026-12-04' },
     { label: 'Hyundai Motor Group: старт продаж The All New Palisade – 2.5 турбо 281 л.с., гибрид 334 л.с., 9,7 км/л, цены (15.01.2025)', href: 'https://www.hyundaimotorgroup.com/ko/news/CONT0000000000167851', checked: '2026-12-04' },
-    { label: 'NewDaily: старт продаж The New Palisade 19.05.2022 – изменения и цены', href: 'https://biz.newdaily.co.kr/site/data/html/2022/05/18/2022051800013.amp.html', checked: '2026-12-04' },
-    { label: 'Withnews: сертифицированный расход Palisade Hybrid – 11,4–14,1 км/л (03.04.2025)', href: 'https://car.withnews.kr/newcar/palisade-hybrid-fuel-economy-revealed?amp=1&noamp=mobile', checked: '2026-12-04' },
-    { label: 'Hyundai Palisade – поколения, рынки, разгон, размеры (Wikipedia)', href: 'https://en.wikipedia.org/wiki/Hyundai_Palisade', checked: '2026-12-04' },
-    { label: 'Hyundai R engine: D4HB 2 199 см³, применение на Palisade LX2 (Wikipedia)', href: 'https://en.wikipedia.org/wiki/Hyundai_R_engine', checked: '2026-12-04' },
-    { label: '«За рулём»: дизель D4HB 2.2 и автомат A8LF1/A8LF2 – ресурс, цепь, шкив, форсунки', href: 'https://www.zr.ru/content/articles/969881-kia-sorento-prime-2014-2020', checked: '2026-12-04' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-04' },
     { label: 'Pravo.by: новые ставки утилизационного сбора (23.04.2026)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-04' },
-    { label: 'Korea Times: запрет вывоза в Россию и Беларусь подержанных машин от 2 000 см³ (20.02.2024)', href: 'https://www.koreatimes.co.kr/economy/20240220/korea-to-enforce-tougher-export-ban-on-russia-belarus-this-week', checked: '2026-12-04' },
   ],
 };

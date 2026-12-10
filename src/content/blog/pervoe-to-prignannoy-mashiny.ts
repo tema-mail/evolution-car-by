@@ -658,15 +658,5 @@ export const pervoeToPrignannoyMashiny: BlogArticle = {
       href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/',
       checked: '2026-11-11',
     },
-    {
-      label: 'myfin.by: официальные дилеры перестали обслуживать Geely параллельного импорта (24.03.2026)',
-      href: 'https://myfin.by/article/avto/beldzi-perestala-obsluzivat-avtomobili-geely-kitajskoj-sborki-pocemu-44494',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Autohome: длительный тест BYD Qin Pro DM – интервал ТО по пробегу с работающим мотором (2019)',
-      href: 'https://www.autohome.com.cn/drive/201904/933433-9.html',
-      checked: '2026-11-11',
-    },
   ],
 };

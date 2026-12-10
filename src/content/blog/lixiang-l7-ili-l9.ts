@@ -514,17 +514,5 @@ export const lixiangL7IliL9: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina: база характеристик Li L7 2025 – Pro, Max, Ultra (цены, батарея, размеры, шины)', href: 'https://data.carnewschina.com/database/ideal-vehicle/li-auto-l7/2025/params', checked: '2026-11-11' },
-    { label: 'CarNewsChina, 08.05.2025: обновлённая L-серия Li Auto – цены L7 и L9', href: 'https://carnewschina.com/2025/05/08/li-auto-launched-updated-l-series-erev-crossovers-in-china/', checked: '2026-11-11' },
-    { label: 'China EV Home, 14.05.2025: L-серия 2025 – цены по версиям, 52,3 кВт·ч, пневмоподвеска', href: 'https://chinaevhome.com/2025/05/14/li-autos-2025-l-series-launch-enhanced-specs-at-no-extra-cost/', checked: '2026-11-11' },
-    { label: 'Wikipedia: Li L7 – батареи, CLTC и WLTC, моторы, история версий', href: 'https://en.wikipedia.org/wiki/Li_L7', checked: '2026-11-11' },
-    { label: 'CarNewsChina: база характеристик Li L9 2024 – Pro и Ultra', href: 'https://data.carnewschina.com/database/ideal-vehicle/li-auto-l9/2024/params', checked: '2026-11-11' },
-    { label: 'Wikipedia: Li L9 – размеры первого и второго поколения', href: 'https://en.wikipedia.org/wiki/Li_L9', checked: '2026-11-11' },
-    { label: 'CarNewsChina, 15.05.2026: новый Li L9 – цены, 72,7 кВт·ч, 420 км, размеры', href: 'https://carnewschina.com/?p=259827', checked: '2026-11-11' },
-    { label: 'China EV Home, 15.05.2026: Li Auto L9 2026 – цены и запас хода', href: 'https://chinaevhome.com/2026/05/15/li-auto-launches-2026-l9-price-starts-at-66671/', checked: '2026-11-11' },
-    { label: 'China EV Home, 18.03.2026: L9 перестал принимать заказы, остатки L7 и L8', href: 'https://chinaevhome.com/2026/03/18/li-auto-halts-orders-for-l-series-variants-ahead-of-next-gen-launch/', checked: '2026-11-11' },
-    { label: 'CnEVPost, 09.07.2026: поставки Li Auto за июнь – L7 без планов обновления', href: 'https://cnevpost.com/2026/07/09/li-auto-jun-2026-deliveries-breakdown/', checked: '2026-11-11' },
-    { label: 'CnEVPost, 20.07.2026: L7 – единственная модель L-серии без объявленного обновления', href: 'https://cnevpost.com/2026/07/20/li-auto-begins-deliveries-new-l6/', checked: '2026-11-11' },
-    { label: 'myfin.by, 11.10.2026: ставки транспортного налога на легковые автомобили по массе', href: 'https://myfin.by/article/money/v-belarusi-planiruut-povysit-stavki-transportnogo-naloga-na-skolko-oni-vyrastut-v-2027-godu-49078', checked: '2026-11-11' },
   ],
 };

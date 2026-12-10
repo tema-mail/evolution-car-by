@@ -506,12 +506,5 @@ export const geelyGalaxyE5IEx5ZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'CnEVPost, 24.09.2026: обновлённый Geely Galaxy E5 – цены, батареи, CLTC, 800 В, 245 кВт, зарядка 10–70 %', href: 'https://cnevpost.com/2026/09/24/geely-launches-updated-galaxy-e5/', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 24.09.2026: Geely EX5 (Galaxy E5) в Китае – версии, 6C, размеры', href: 'https://carnewschina.com/2026/09/24/geely-ex5-launches-in-china-now-featuring-6c-fast-charging-and-a-114-hp-power-boost', checked: '2026-12-05' },
-    { label: 'EV Database: Geely EX5 SE – 60,2 кВт·ч, WLTP, реальный запас хода летом и при −10 °C, тепловой насос', href: 'https://ev-database.org/uk/car/3308/Geely-EX5-SE', checked: '2026-12-05' },
-    { label: 'EV Database: Geely EX5 Ultra – 68,4 кВт·ч, WLTP, реальный запас хода, зарядка 120 кВт', href: 'https://ev-database.org/uk/car/3583/Geely-EX5-Ultra', checked: '2026-12-05' },
-    { label: 'myfin.by, 21.05.2025: в Беларуси стартовало производство Geely EX5 – 430 км, 218 л.с.', href: 'https://myfin.by/article/avto/na-beldzi-startovalo-proizvodstvo-elektrokarov-kakuu-model-vypuskaut-37626', checked: '2026-12-05' },
-    { label: 'myfin.by, 20.08.2026: в Беларуси стартовали продажи Geely EX5 Plus – 68,39 кВт·ч, 550 км NEDC, цена', href: 'https://myfin.by/article/avto/v-belarusi-startovali-prodazi-geely-ex5-plus-s-zapasom-hoda-do-550-km-cto-po-cene-47825', checked: '2026-12-05' },
-    { label: 'Wikipedia: North American Charging System – GB/T в Китае, CCS2 в Европе', href: 'https://en.wikipedia.org/wiki/North_American_Charging_System', checked: '2026-12-05' },
   ],
 };

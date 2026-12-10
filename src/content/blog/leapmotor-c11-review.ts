@@ -501,11 +501,5 @@ export const leapmotorC11Review: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 10.07.2025: Leapmotor C11 2026 – цены, батареи, запас хода, 800 В, размеры', href: 'https://carnewschina.com/2025/07/10/2026-leapmotor-c11-suv-enters-market-at-20870-usd-available-in-erev-and-bev-variants/', checked: '2026-12-06' },
-    { label: 'CarNewsChina: база характеристик Leapmotor C11 2026 по версиям', href: 'https://data.carnewschina.com/database/leapmotor/leapmotor-c11/2026/params', checked: '2026-12-06' },
-    { label: 'CarNewsChina: база характеристик Leapmotor C11 2024 по версиям', href: 'https://data.carnewschina.com/database/leapmotor/leapmotor-c11/2024/params', checked: '2026-12-06' },
-    { label: 'Wikipedia: Leapmotor C11 – размеры, старт продаж, продажи в Китае', href: 'https://en.wikipedia.org/wiki/Leapmotor_C11', checked: '2026-12-06' },
-    { label: 'myfin.by, 14.04.2025: Leapmotor официально в Беларуси – гарантия, сервис, склад запчастей', href: 'https://myfin.by/article/avto/v-belarus-oficialno-priekhali-elektromobili-leapmotor-pervaa-model-c11-uze-dostupna-s-garantiej-i-servisom-36739', checked: '2026-12-06' },
-    { label: 'myfin.by, 21.04.2025: Leapmotor C11 от 79 900 BYN', href: 'https://myfin.by/article/avto/leapmotor-c11-elektriceskij-krossover-za-79-900-byn-v-kotorom-est-vse-krome-benzina-36968', checked: '2026-12-06' },
   ],
 };

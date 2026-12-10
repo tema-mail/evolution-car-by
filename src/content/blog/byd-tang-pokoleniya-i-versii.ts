@@ -515,16 +515,6 @@ export const bydTangPokoleniyaIVersii: BlogArticle = {
   },
 
   sources: [
-    { label: 'Wikipedia: BYD Tang – поколения, гибриды DM, DM-i, DM-p, батарея 108,8 кВт·ч, третье поколение', href: 'https://en.wikipedia.org/wiki/BYD_Tang', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 25.10.2024: Tang DM-i на DM 5.0 – 1,5 л турбо 115 кВт, 21,504 кВт·ч, 115 и 1 150 км, размеры, цены', href: 'https://carnewschina.com/2024/10/25/byd-tang-launches-with-dm-5-0-phev-technology-giving-3-row-suv-a-1150km-range', checked: '2026-12-05' },
-    { label: 'SMM: BYD Han и Tang Honor Edition – версии Tang EV 2024, батареи 90,3 и 108,8 кВт·ч, цены', href: 'https://news.metal.com/newscontent/102638301/byd-han-tang-honor-editions-hit-market', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 10.04.2025: старт продаж Tang L EV и DM – батареи, запас хода, мощность, размеры, цены', href: 'https://carnewschina.com/2025/04/10/byd-tang-l-ev-and-phev-suv-launched-starting-at-31700-usd/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: база характеристик BYD Tang L DM – версии DM-i и DM-p, батарея', href: 'https://data.carnewschina.com/database/byd/byd-tang-l-dm', checked: '2026-12-05' },
-    { label: 'electrive, 18.06.2026: старт продаж Great Tang – версии, батареи, запас хода, мощность, размеры, цены', href: 'https://www.electrive.com/2026/06/18/byd-launches-the-great-tang-electric-suv-in-china/', checked: '2026-12-05' },
-    { label: 'CarNewsChina, 25.04.2026: предпродажа Great Tang – база 3 130 мм, гибриды DM-i и DM-p', href: 'https://carnewschina.com/2026/04/25/byd-great-tang-logs-over-30000-pre-orders-in-24-hours-priced-from-36460-usd/', checked: '2026-12-05' },
-    { label: 'Electrek, 17.06.2026: Great Tang – 150 000 предзаказов, цена от 239 900 юаней', href: 'https://electrek.co/2026/06/17/byd-launches-flagship-ev-suv-record-150000-preorders/', checked: '2026-12-05' },
-    { label: 'CnEVPost, 24.11.2026: старт продаж Tang третьего поколения – цены, мощность, запас хода, размеры, судьба Tang L', href: 'https://cnevpost.com/2026/11/24/byd-launches-3rd-gen-tang-electric-suv/', checked: '2026-12-05' },
-    { label: 'CarNewsChina: Tang третьего поколения – батареи 88,7 и 105,8 кВт·ч, багажник, размеры', href: 'https://carnewschina.com/?p=269216', checked: '2026-12-05' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-05' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-05' },
     { label: 'Pravo.by: новые ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-05' },

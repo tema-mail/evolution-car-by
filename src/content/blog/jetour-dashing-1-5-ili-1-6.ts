@@ -448,14 +448,6 @@ export const jetourDashing15Ili16: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 09.09.2022: старт Jetour Dashing в Китае – моторы 1.5T и 1.6T, гибрид, размеры', href: 'https://carnewschina.com/2022/09/09/jetour-dasheng-suv-officially-launched-in-china-price-starts-at-14700-usd/', checked: '2026-11-13' },
-    { label: 'Wikipedia: Jetour Dashing – моторы, мощность, размеры, масса, гибрид', href: 'https://en.wikipedia.org/wiki/Jetour_Dashing', checked: '2026-11-13' },
-    { label: 'Sohu Auto: модельные годы 2022–2026, моторы и официальные цены по версиям', href: 'https://db.auto.sohu.com/model_6805', checked: '2026-11-13' },
-    { label: 'IT Home, 18.10.2023: старт Dashing 2024 модельного года – 1.6T 7DCT и 1.5T 6DCT', href: 'https://www.ithome.com/0/725/779.htm', checked: '2026-11-13' },
-    { label: 'CarNewsChina: характеристики Dashing i-DM 2022 – батарея, запас хода, цены', href: 'https://data.carnewschina.com/database/jetour/jetour-dashing-i-dm/2022/params', checked: '2026-11-13' },
-    { label: 'auto-data.net: Dashing 1.5 TCI – 1 498 см³, расход, бак', href: 'https://www.auto-data.net/en/jetour-dashing-1.5-tci-156hp-dct-54205', checked: '2026-11-13' },
-    { label: 'auto-data.net: Dashing 1.6 TGDI – 1 598 см³, расход, клиренс, багажник', href: 'https://www.auto-data.net/en/jetour-dashing-1.6-tgdi-197hp-dct-54215', checked: '2026-11-13' },
-    { label: 'myfin.by, 16.08.2023: Jetour Dashing в Беларуси – версии 147 и 190 л.с.', href: 'https://myfin.by/article/avto/dve-modeli-pat-modifikacij-skolko-stoat-novye-kitajskie-krossovery-jetour-v-belarusi', checked: '2026-11-13' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей (ставки для легковых авто)', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-11-13' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-11-13' },
     { label: 'Указ № 443 «О таможенных сборах»: 120 рублей за транспортное средство физлица', href: 'https://etalonline.by/document/?regnum=P30600443', checked: '2026-11-13' },

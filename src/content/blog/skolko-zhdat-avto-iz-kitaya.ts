@@ -707,43 +707,8 @@ export const skolkoZhdatAvtoIzKitaya: BlogArticle = {
 
   sources: [
     {
-      label: 'Синьхуа: уведомление Канцелярии Госсовета КНР о праздниках 2027 года (№ 10, 05.11.2026)',
-      href: 'https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'China Briefing: график праздников Китая на 2027 год',
-      href: 'https://www.china-briefing.com/news/china-public-holiday-schedule-2027-official-calendar-working-days/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'electrive: Китай вводит экспортные лицензии на электромобили с 01.01.2026',
-      href: 'https://www.electrive.com/2025/09/26/china-introduces-export-licences-for-electric-cars',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Maersk: поправка 42-24 к кодексу IMDG – перевозка машин с батареями (06.01.2026)',
       href: 'https://www.maersk.com/news/articles/2026/01/06/imdg-code-42-24-battery-vehicles-regulatory-changes',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'REFORM.news: сроки ж/д и морской перевозки Китай – Европа, слова министра транспорта РФ (07.05.2026)',
-      href: 'https://reform.news/en/rail-container-transit-from-china-to-europe-rises-45-in-march',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Профиль: очереди автовозов на Хоргосе и Забайкальске, закрытие пунктов пропуска (02.10.2025)',
-      href: 'https://profile.ru/news/society/tysyachi-fur-s-gruzami-iz-kitaya-zastryali-v-probkah-na-granice-rossii-i-kazahstana-1762389/amp/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Национальная экономическая газета: оформление ЭПТС при ввозе с 25.09.2026',
-      href: 'https://neg.by/novosti/otkrytj/oformlenie-elektronnykh-pasportov-na-avtotransport-pravila-obnovleny-s-25-sentyabrya-2026-goda/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'CarNewsChina: очередь на Xiaomi YU7 – от 33–56 до 7–14 недель (13.05.2026)',
-      href: 'https://carnewschina.com/2026/05/13/xiaomi-yu7-waits-drop-from-33-56-weeks-to-2-hour-delivery-for-some-stock-suvs/',
       checked: '2026-11-11',
     },
   ],

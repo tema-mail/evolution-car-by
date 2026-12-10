@@ -492,14 +492,6 @@ export const geelyBoyueLKomplektacii: BlogArticle = {
   },
 
   sources: [
-    { label: 'Wikipedia: Geely Boyue – Boyue L 2022 и версия 2025, размеры, моторы, масса', href: 'https://en.wikipedia.org/wiki/Geely_Boyue', checked: '2026-12-03' },
-    { label: 'CarNewsChina, 19.05.2024: обновлённый Boyue L – салон, экраны, моторы, цены', href: 'https://carnewschina.com/2024/05/19/new-geely-boyue-l-enters-market-at-16000-usd/', checked: '2026-12-03' },
-    { label: 'Kolesa.ru, 13.05.2025: Boyue L 2025 – цены, комплектации, размеры до и после', href: 'https://www.kolesa.ru/news/novyi-geely-atlas-postupil-v-prodazu-desevle-predsestvennika', checked: '2026-12-03' },
-    { label: 'Toutiao: комплектации Boyue L 2025 и разница в оснащении', href: 'https://www.toutiao.com/zixun/7531264878703839241', checked: '2026-12-03' },
-    { label: 'IT Home, 24.09.2026: обновлённый Boyue L – 1.5TD Pro 148 кВт, цены, размеры, лидар', href: 'https://www.ithome.com/1/007/012.htm', checked: '2026-12-03' },
-    { label: 'Kolesa.ru, 09.09.2026: бензиновый Boyue L/Atlas – новый мотор; Atlas в России с полным приводом и 8АКПП', href: 'https://www.kolesa.ru/news/benzinovyi-geely-atlas-korrektirovka-vnesnosti-novyi-motor-i-rassirennoe-osnashhenie', checked: '2026-12-03' },
-    { label: 'PCauto, 20.05.2024: Boyue L 1.5T и 2.0T – расход WLTC, комплектации', href: 'https://www.pcauto.com/th/news/starting-from-rmb-115700-the-new-geely-boyue-l-is-on-the-market-with-a-price-reduction-and-additional-configuration-13320', checked: '2026-12-03' },
-    { label: 'myfin.by, 27.11.2026: в Беларуси начали производство нового Geely Atlas', href: 'https://myfin.by/article/avto/v-belarusi-nacalos-proizvodstvo-novogo-geely-atlas-cem-udivit-49925', checked: '2026-12-03' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей (ставки для легковых авто)', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-03' },
     { label: 'Правительство пересчитало ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-03' },
     { label: 'Указ № 443 «О таможенных сборах»: 120 рублей за транспортное средство физлица', href: 'https://etalonline.by/document/?regnum=P30600443', checked: '2026-12-03' },

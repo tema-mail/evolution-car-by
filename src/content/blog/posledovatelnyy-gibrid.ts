@@ -513,16 +513,7 @@ export const posledovatelnyyGibrid: BlogArticle = {
   },
 
   sources: [
-    { label: 'CnEVPost, 18.04.2024: Li Auto L6 – 36,8 кВт·ч, 212 км CLTC, мотор 1,5T только генератор', href: 'https://cnevpost.com/2024/04/18/li-auto-launches-li-l6/', checked: '2026-11-13' },
-    { label: 'CnEVPost, 16.07.2026: обновлённый Li L6 – 51 кВт·ч, 300 км CLTC', href: 'https://cnevpost.com/2026/07/16/li-auto-launches-revamped-l6/', checked: '2026-11-13' },
-    { label: 'electrive, 05.10.2026: Zeekr 9X – мотор 2,0 л как генератор, 55,1 кВт·ч, 179 км WLTP', href: 'https://www.electrive.net/2026/10/05/deutschland-start-luxus-suv-zeekr-9x-mit-660-kw/', checked: '2026-11-13' },
     { label: 'BYD Japan: Super Hybrid – режимы EHS, прямой привод через сцепление, КПД 43,04 %', href: 'https://www.byd.com/jp/super-hybrid', checked: '2026-11-13' },
-    { label: 'CarNewsChina, 17.10.2024: Geely Galaxy L7 – Thor 1.5T, 3DHT Pro, батареи 9,11 и 18,7 кВт·ч', href: 'https://carnewschina.com/2024/10/17/new-geely-galaxy-l7-powered-by-geelys-next-gen-thor-phev-system-revealed/', checked: '2026-11-13' },
-    { label: 'paultan.org, 01.11.2024: Geely EM-i – моторы P1 и P3, КПД 46,5 %', href: 'https://paultan.org/2024/11/01/geely-galaxy-starship-7-em-i-phev-system-detailed-46-5-thermal-efficiency-2-67-l-100km-2390-km-range/', checked: '2026-11-13' },
-    { label: 'CarNewsChina, 06.05.2023: Lynk & Co 08 EM-P – мотор 1,5T, моторы P1 и P3, роли в движении', href: 'https://carnewschina.com/2023/05/06/lynk-co-08-revealed-its-powertrain-536-hp-and-245-km-battery-range/', checked: '2026-11-13' },
-    { label: 'ADAC: Lynk & Co 08 – расход на электричестве и с разряженной батареей', href: 'https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lynk--co/08/1generation/340272/', checked: '2026-11-13' },
-    { label: 'CarNewsChina: Li Auto L9 2023 – расход по WLTC', href: 'https://data.carnewschina.com/ideal-vehicle/li-auto-l9/2023/180km-330kw-429800-567', checked: '2026-11-13' },
     { label: 'Постановление Совета Министров от 25.02.2026 № 93 – тарифы на электроэнергию для населения', href: 'https://etalonline.by/document/?regnum=C22600093', checked: '2026-11-13' },
-    { label: 'GS.BY, 02.11.2026: Белнефтехим, цены на топливо с 4 ноября', href: 'https://www.gs.by/2026/11/02/v-belarusi-s-4-noyabrya-snova-podorozhayut-benzin-i-dizel-novye-ceny-na-azs/', checked: '2026-11-13' },
   ],
 };

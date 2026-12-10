@@ -548,58 +548,8 @@ export const zapasHodaElektromobilya: BlogArticle = {
 
   sources: [
     {
-      label: 'China Light-Duty Vehicle Test Cycle: параметры CLTC-P и сравнение с WLTC',
-      href: 'https://en.wikipedia.org/wiki/China_Light-Duty_Vehicle_Test_Cycle',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'EV Database: Zeekr X Long Range RWD – WLTP и реальный запас хода',
-      href: 'https://ev-database.org/car/3198/Zeekr-X-Long-Range-RWD',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'EV Database: BYD Seal 82,5 кВт·ч RWD Design – WLTP и реальный запас хода',
-      href: 'https://ev-database.org/car/2001/BYD-SEAL-825-kWh-RWD-Design',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'EV Database: BYD Sealion 7 82,5 кВт·ч RWD Comfort – WLTP и реальный запас хода',
-      href: 'https://ev-database.org/car/3070/BYD-SEALION-7-825-kWh-RWD-Comfort',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'EV Database: Zeekr 001 Long Range RWD – WLTP и реальный запас хода',
-      href: 'https://ev-database.org/car/1933/Zeekr-001-Long-Range-RWD',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'CarNewsChina: Zeekr X – 560 км по CLTC у заднеприводной версии',
-      href: 'https://carnewschina.com/2023/04/12/zeekr-x-launched-with-560-km-range-for-27600-usd-coming-to-europe/',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'CarNewsChina: BYD Seal – 700 км по CLTC у версии 82,5 кВт·ч',
-      href: 'https://carnewschina.com/2022/07/29/byd-seal-started-sales-with-530-hp-and-starting-price-of-31200-usd/',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'Wikipedia: BYD Sea Lion 07 – версии, батареи и запас хода CLTC',
-      href: 'https://en.wikipedia.org/wiki/BYD_Sea_Lion_07',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'Zeekr: Zeekr 001 – 750 км по CLTC у заднеприводной версии',
-      href: 'https://www.zeekrlife.com/global/vehicles/001',
-      checked: '2026-12-04',
-    },
-    {
       label: 'Pravo.by: Указ № 145 – 120 км/ч на автомагистралях и дорогах для автомобилей',
       href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2022/april/69681/',
-      checked: '2026-12-04',
-    },
-    {
-      label: 'Speed limits in Belarus: 60, 90 и 120 км/ч для легковых автомобилей',
-      href: 'https://en.wikipedia.org/wiki/Speed_limits_in_Belarus',
       checked: '2026-12-04',
     },
   ],

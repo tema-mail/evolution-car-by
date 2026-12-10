@@ -757,53 +757,8 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
       checked: '2026-11-11',
     },
     {
-      label: 'Myfin, 21.05.2026: зарядные станции в Минске – сети, тарифы, разъёмы, приложения',
-      href: 'https://myfin.by/article/avto/zaradnye-stancii-v-minske-skolko-stoit-zaradka-elektromobila-v-2026-godu-45674',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Myfin со ссылкой на БЕЛТА, 05.06.2026: 975 станций Malanka и план на 2026 год',
-      href: 'https://myfin.by/article/belarus/s-2029-goda-tolko-bystrye-kompleksy-set-zaradok-malanka-perejdet-na-novyj-format-46079',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Myfin со ссылкой на БЕЛТА, 07.10.2026: 570 станций в Минске и области, комплекс «Привольный»',
-      href: 'https://myfin.by/article/avto/bolee-270-bystryh-zaradok-poavitsa-v-minske-i-oblasti-do-konca-2027-goda-48979',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Наша Ніва, 01.07.2026: единая цена 0,65 BYN на быстрых станциях Malanka в июле',
-      href: 'https://nashaniva.com/ru/398970',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Myfin, 26.08.2026: хаб forEVo на Долгиновском тракте, 14 GB/T и 6 CCS2',
-      href: 'https://myfin.by/article/belarus/v-minske-otkrylsa-krupnejsij-v-belarusi-hab-dla-zaradki-elektromobilej-forevo-gde-imenno-47952',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Myfin, 27.10.2026: хаб BatteryFly в Витебске на 31 коннектор',
-      href: 'https://myfin.by/article/belarus/set-batteryfly-zapuskaet-v-vitebske-krupnejsij-zaradnyj-hab-v-belarusi-49451',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'dev.by, 30.10.2026: BatteryFly – зарядка до любого процента',
-      href: 'https://devby.io/news/na-odnoi-iz-belarusskih-setei-ezs-teper-mozhno-zaryazhatsya-do-lubogo-protsenta',
-      checked: '2026-11-11',
-    },
-    {
       label: 'Минэнерго, Департамент по энергоэффективности, 18.03.2025: 453 из 720 станций Malanka с GB/T',
       href: 'https://energoeffect.gov.by/news/news_2025/20250318_news1',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Myfin, 22.07.2025: разъёмы GB/T и CCS2 в сети BatteryFly в пропорции 3 к 1',
-      href: 'https://myfin.by/article/avto/v-belarusi-stanet-bolse-zaradnyh-stancij-dla-elektromobilej-gde-ih-iskat-39040',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Green Car Reports: Южная Корея выбрала CCS1 стандартом быстрой зарядки',
-      href: 'https://www.greencarreports.com/news/1114590_south-korea-to-standardize-on-ccs-fast-charging-standard-used-by-us-german-makers',
       checked: '2026-11-11',
     },
   ],

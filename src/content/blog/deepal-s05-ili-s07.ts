@@ -313,13 +313,6 @@ export const deepalS05IliS07: BlogArticle = {
   },
 
   sources: [
-    { label: 'CnEVPost, 07.08.2026: обновлённая Deepal S05 – версии, цены, батареи, 200 кВт, размеры', href: 'https://cnevpost.com/2026/08/07/deepal-launches-updated-s05-suv/', checked: '2026-12-07' },
-    { label: 'CarNewsChina, 01.08.2025: Deepal S05 модели 2026 года – батарея 68,8 кВт·ч, цены', href: 'https://carnewschina.com/2025/08/01/deepal-s05-electric-crossover-launched-in-china-with-a-110-km-range-increase', checked: '2026-12-07' },
-    { label: 'CarNewsChina, 20.10.2024: запуск Deepal S05 – EV и EREV, батареи, размеры', href: 'https://carnewschina.com/2024/10/20/changans-deepal-s05-enters-market-starting-from-16900-usd/', checked: '2026-12-07' },
-    { label: 'CarNewsChina: база характеристик Deepal S05 2026 – версии EV и EREV 215 Max', href: 'https://data.carnewschina.com/database/deepal/dark-blue-s05/2026/params', checked: '2026-12-07' },
-    { label: 'CarNewsChina: база характеристик Deepal S07 2026 – версии, батареи, размеры', href: 'https://data.carnewschina.com/database/deepal/deepal-s07/2026/params', checked: '2026-12-07' },
-    { label: 'Gasgoo/SMM, 23.09.2025: Deepal S07 модели 2026 года – цены, EREV 230 и 300 км', href: 'https://news.metal.com/en/newscontent/103544970', checked: '2026-12-07' },
-    { label: 'CarNewsChina, 11.12.2025: Deepal S07 630 км – батарея 77,94 кВт·ч, цены', href: 'https://carnewschina.com/2025/12/11/changans-global-model-deepal-s07-expands-lineup-with-630-km-variant-starting-from-23100-usd/', checked: '2026-12-07' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-07' },
     { label: 'BelTA: квота по беспошлинному ввозу физлицами электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-07' },
   ],

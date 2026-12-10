@@ -516,12 +516,8 @@ export const kakPropisatDatchikiDavleniyaVShinah: BlogArticle = {
   },
 
   sources: [
-    { label: 'eCFR / Cornell LII: 49 CFR 571.138 (FMVSS 138) – порог 25 %, 20 минут, мигание 60–90 секунд при неисправности', href: 'https://www.law.cornell.edu/cfr/text/49/571.138', checked: '2026-12-06' },
     { label: 'EUR-Lex: Правила ООН № 141 (TPMS) – 20 % или 150 кПа, 10 минут', href: 'https://eur-lex.europa.eu/eli/reg/2018/1593/oj/eng', checked: '2026-12-06' },
-    { label: 'Руководство BYD Atto 3 (2022): TPMS – повторная привязка после перестановки колёс, мигание лампы, помехи', href: 'https://www.manualslib.com/manual/2789558/Byd-Atto-3-2022.html?page=122', checked: '2026-12-06' },
     { label: 'BYD: руководство владельца Atto 3 (2022), официальный PDF', href: "https://www.byd.com/material/BYD%20ATTO3%202022%20Owner's%20Manual-20251004-EN.pdf", checked: '2026-12-06' },
-    { label: 'Tire Review: способы прописки датчиков – около 27 % машин с прямой TPMS через OBD', href: 'https://www.tirereview.com/the-tpms-stationary-relearn-problem-and-the-obd-solution/', checked: '2026-12-06' },
-    { label: 'AAA: давление падает около 1 psi на каждые 10 °F', href: 'https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure', checked: '2026-12-06' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-06' },
   ],
 };

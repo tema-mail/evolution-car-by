@@ -539,14 +539,5 @@ export const zeekrXVersiiIZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'CarNewsChina, 12.04.2023: запуск Zeekr X – версии, мощность, батарея, запас хода CLTC, цены, размеры', href: 'https://carnewschina.com/2023/04/12/zeekr-x-launched-with-560-km-range-for-27600-usd-coming-to-europe/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 10.01.2024: Zeekr X 2024 – цены и изменения', href: 'https://carnewschina.com/2024/01/10/2024-zeekr-x-all-electric-compact-suv-with-560-km-range-launched-in-China-price-starts-at-28000-usd/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 01.07.2024: Zeekr X 2025 – версии, запас хода, цены', href: 'https://carnewschina.com/2024/07/01/2025-zeekr-x-all-electric-suv-launched-price-starts-at-27500-usd/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 01.11.2024: Zeekr X 2025 с батареей 49 кВт·ч и сниженными ценами', href: 'https://carnewschina.com/2024/11/01/2025-model-year-zeekr-x-launched-in-china-with-a-25-sliced-price/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 03.11.2025: Zeekr X 2026 – мотор 250 кВт, полный привод 365 кВт', href: 'https://carnewschina.com/2025/11/03/2026-zeekr-x-with-250-kw-motor-and-matte-finish-launching-november-5-in-china/', checked: '2026-12-06' },
-    { label: 'CarNewsChina, 05.11.2025: запуск Zeekr X 2026 – цены, батареи, салон', href: 'https://carnewschina.com/2025/11/05/new-zeekr-x-compact-suv-launched-a-489-hp-global-model-starting-from-21800-usd/', checked: '2026-12-06' },
-    { label: 'CarNewsChina Database: Zeekr X 2026 – параметры по версиям', href: 'https://data.carnewschina.com/database/zeekr/zeekr-x/2026/params', checked: '2026-12-06' },
-    { label: 'Wikipedia: Zeekr X – история, багажник, масса', href: 'https://en.wikipedia.org/wiki/Zeekr_X', checked: '2026-12-06' },
-    { label: 'Euro NCAP: Zeekr X, результаты 2024 года', href: 'https://www.euroncap.com/assessments/zeekr/x/1038/', checked: '2026-12-06' },
   ],
 };

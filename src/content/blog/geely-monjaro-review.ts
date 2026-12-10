@@ -584,13 +584,5 @@ export const geelyMonjaroReview: BlogArticle = {
   },
 
   sources: [
-    { label: 'IT Home: Xingyue L 2026 – 200 кВт, 400 Н·м, цены (23.09.2025)', href: 'https://www.ithome.com/0/885/246.htm', checked: '2026-11-11' },
-    { label: 'IT Home: Xingyue L Changfeng (09.03.2026)', href: 'https://www.ithome.com/0/927/363.htm', checked: '2026-11-11' },
-    { label: 'IT Home: Xingyue L i-HEV, цены и размеры (29.04.2026)', href: 'https://www.ithome.com/0/945/200.htm', checked: '2026-11-11' },
-    { label: 'IT Home: Xingyue L Hi·P, батарея и запас хода (2022)', href: 'https://www.ithome.com/0/656/769.htm', checked: '2026-11-11' },
-    { label: 'Paultan: запуск Xingyue L в Китае, моторы (21.07.2021)', href: 'https://paultan.org/2021/07/21/geely-xingyue-l-flagship-suv-officially-launched-in-china-2-0t-l2-autonomous-hybrid-coming-soon', checked: '2026-11-11' },
-    { label: 'CleanTechnica: гибрид Xingyue L Hi·X (30.12.2021)', href: 'https://cleantechnica.com/2021/12/30/geely-launches-xingyue-l-hi-x-hybrid-for-2022-model-year/', checked: '2026-11-11' },
-    { label: 'Колёса.ру: Monjaro – экспортное имя Xingyue L (KX11)', href: 'https://www.kolesa.ru/news/geely-opredelilas-s-imenem-flagmanskogo-suv-dlya-rossii-eto-monjaro-i-u-nego-nachinka-volvo', checked: '2026-11-11' },
-    { label: 'ifeng: дебют Xingyue L PLUS, размеры и моторы (05.09.2026)', href: 'https://tech.ifeng.com/c/8wBFtLZwiSd', checked: '2026-11-11' },
   ],
 };
