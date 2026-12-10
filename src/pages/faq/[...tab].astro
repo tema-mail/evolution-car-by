@@ -1,42 +1,52 @@
 ---
-// /faq/ – вопросы и ответы о пригоне (10.12.2026). Тексты и правила – в content/faq.ts.
-// Все ответы лежат в HTML (гармошки details, а не вкладки на скрипте) –
-// робот и нейросеть видят каждый ответ без клика. Разметка FAQPage – тот же текст.
-import '../styles/theme-v1.css';
-import '../styles/islands.css';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import Header from '../components/v1/Header.astro';
-import Footer from '../components/v1/Footer.astro';
-import Breadcrumbs from '../components/v1/Breadcrumbs.astro';
-import ModalHost from '../components/islands/ModalHost';
-import LeadForm from '../components/islands/LeadForm';
-import { faqPage as t, faqSections, faqAll, faqLdText } from '../content/faq';
-import { breadcrumbsLd, abs } from '../lib/seo';
-import { site } from '../content/site';
-import { quiz, finalOffer } from '../content/home';
+// /faq/ и /faq/usa|china|korea|europa/ – вопросы и ответы (10.12.2026, вторая версия).
+// Вкладки – отдельные страницы, как у главного конкурента: каждая со своей разметкой
+// FAQPage и своим запросом («пригон авто из Китая вопросы»). Тексты – content/faq.ts.
+// Ответы лежат в HTML (details), робот и нейросеть видят их без клика.
+import '../../styles/theme-v1.css';
+import '../../styles/islands.css';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/v1/Header.astro';
+import Footer from '../../components/v1/Footer.astro';
+import Breadcrumbs from '../../components/v1/Breadcrumbs.astro';
+import ModalHost from '../../components/islands/ModalHost';
+import LeadForm from '../../components/islands/LeadForm';
+import { faqTabs, faqMeta, tabPath, tabQuestions, faqLdText, type FaqTab } from '../../content/faq';
+import { breadcrumbsLd, abs } from '../../lib/seo';
+import { site } from '../../content/site';
+import { quiz, finalOffer } from '../../content/home';
+
+export function getStaticPaths() {
+  return faqTabs.map((t) => ({ params: { tab: t.slug || undefined }, props: { t } }));
+}
+
+const { t } = Astro.props as { t: FaqTab };
+const path = tabPath(t);
+const url = abs(path);
 
 const crumbs = [
   { name: 'Главная', href: '/' },
   { name: 'Вопросы и ответы', href: '/faq/' },
+  ...(t.slug ? [{ name: t.label, href: path }] : []),
 ];
-const url = abs('/faq/');
 
+const questions = tabQuestions(t);
 const faqLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   '@id': `${url}#faq`,
   url,
+  name: t.h1,
   inLanguage: 'ru-BY',
-  dateModified: t.updated,
+  dateModified: faqMeta.updated,
   about: { '@type': 'Organization', name: site.brand, legalName: site.company, url: abs('/') },
-  mainEntity: faqAll.map((it) => ({
+  mainEntity: questions.map((it) => ({
     '@type': 'Question',
     '@id': `${url}#${it.id}`,
     name: it.q,
     acceptedAnswer: { '@type': 'Answer', text: faqLdText(it) },
   })),
 };
-const total = faqAll.length;
 ---
 
 <BaseLayout
@@ -49,125 +59,91 @@ const total = faqAll.length;
   <Header />
   <Breadcrumbs crumbs={crumbs} />
 
-  <main>
-    <section class="section section--top">
-      <div class="container">
-        <div class="head">
-          <div>
-            <p class="kicker">[ Вопросы и ответы ]</p>
-            <h1>{t.h1}</h1>
-            <p class="head__lead">{t.lead}</p>
-            <p class="head__meta">
-              {total} ответов · обновлено <time datetime={t.updated}>{t.updatedText}</time>
-            </p>
-            <label class="search">
-              <span class="visually-hidden">Поиск по вопросам</span>
-              <input id="faq-search" type="search" placeholder="Найти вопрос: растаможка, сроки, Корея…" autocomplete="off" />
-            </label>
-            <p class="search__empty" id="faq-empty" hidden>
-              Такого вопроса пока нет – задайте его менеджеру, ответим и добавим сюда.
-              <a href="#request">Задать вопрос</a>
-            </p>
-          </div>
+  <main class="faqp">
+    <div class="container faqp__in">
+      <header class="hero">
+        <h1>{t.h1}</h1>
+        <p class="hero__lead">{t.lead}</p>
+        <p class="hero__meta">Обновлено <time datetime={faqMeta.updated}>{faqMeta.updatedText}</time></p>
+      </header>
 
-          <div class="card capsule">
-            <p class="capsule__label">Коротко</p>
-            <p class="capsule__title">{t.capsuleTitle}</p>
-            <dl class="capsule__list">
-              {t.capsule.map((c) => (
-                <div class="capsule__row">
-                  <dt>{c.k}</dt>
-                  <dd>{c.v}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <nav class="tabs" aria-label="Разделы вопросов">
-      <div class="container tabs__in">
-        {faqSections.map((s) => (
-          <a class="tabs__a" href={`#${s.id}`}>{s.short}<span>{s.items.length}</span></a>
+      <nav class="ftabs" aria-label="Направления">
+        {faqTabs.map((x) => (
+          <a
+            class={x.slug === t.slug ? 'ftabs__a is-active' : 'ftabs__a'}
+            href={tabPath(x)}
+            aria-current={x.slug === t.slug ? 'page' : undefined}
+          >{x.label}</a>
         ))}
-      </div>
-    </nav>
+      </nav>
 
-    {faqSections.map((s) => (
-      <section class="section section--tight fs" id={s.id} data-section>
-        <div class="container fs__in">
-          <h2 class="fs__title">{s.title}</h2>
-          <div class="faq">
-            {s.items.map((it) => (
-              <details class="faq__item" id={it.id} data-q>
-                <summary class="faq__q">
-                  <h3 class="faq__h">{it.q}</h3>
-                  <span class="faq__mark" aria-hidden="true">↗</span>
+      {t.groups.map((g) => (
+        <section class="fg">
+          <h2 class="fg__title">{g.title}</h2>
+          <div class={g.steps ? 'acc acc--steps' : 'acc'}>
+            {g.items.map((it, i) => (
+              <details class="acc__item" id={it.id}>
+                <summary class="acc__q">
+                  {g.steps && <span class="acc__n">{i + 1}</span>}
+                  <h3 class="acc__h">{it.q}</h3>
+                  <span class="acc__ic" aria-hidden="true"></span>
                 </summary>
-                <div class="faq__body">
-                  <p class="faq__a">{it.a}</p>
-                  {it.list && (
-                    <ul class="faq__list">{it.list.map((li) => <li>{li}</li>)}</ul>
-                  )}
+                <div class="acc__body">
+                  <p>{it.a}</p>
+                  {it.list && <ul class="acc__list">{it.list.map((li) => <li>{li}</li>)}</ul>}
                   {it.table && (
                     <div class="tw">
                       <table class="tbl">
                         <thead><tr>{it.table.head.map((h) => <th>{h}</th>)}</tr></thead>
                         <tbody>
                           {it.table.rows.map((r) => (
-                            <tr>{r.map((c, i) => <td class={i === 1 ? 'tbl__hl' : ''}>{c}</td>)}</tr>
+                            <tr>{r.map((c, ci) => <td class={ci === 1 ? 'tbl__hl' : ''}>{c}</td>)}</tr>
                           ))}
                         </tbody>
                       </table>
                     </div>
                   )}
-                  {(it.links || it.src) && (
-                    <div class="faq__more">
-                      {it.links?.map((l) => <a class="chip" href={l.href}>{l.label}</a>)}
-                      {it.src && (
-                        <p class="faq__src">
-                          Источник: {it.src.map((l, i) => (
-                            <>{i > 0 && ', '}<a href={l.href} target="_blank" rel="noopener">{l.label}</a></>
-                          ))}
-                        </p>
-                      )}
-                    </div>
+                  {it.links && (
+                    <p class="acc__more">
+                      Подробнее: {it.links.map((l, li) => <>{li > 0 && ' · '}<a href={l.href}>{l.label}</a></>)}
+                    </p>
                   )}
-                  <a class="faq__anchor" href={`#${it.id}`} data-copy>Ссылка на ответ</a>
+                  {it.src && (
+                    <p class="acc__src">
+                      Источник: {it.src.map((l, li) => (
+                        <>{li > 0 && ', '}<a href={l.href} target="_blank" rel="noopener">{l.label}</a></>
+                      ))}
+                    </p>
+                  )}
                 </div>
               </details>
             ))}
           </div>
-        </div>
-      </section>
-    ))}
+        </section>
+      ))}
 
-    <section class="section" id="request">
-      <div class="container">
-        <div class="card request">
-          <div>
-            <h2 class="request__title">Не нашли свой вопрос?</h2>
-            <p class="request__text">
-              Напишите модель и страну – менеджер Evolution Car ответит и пришлёт бесплатный расчёт
-              под ключ: машина, доставка, пошлина, сбор и оформление по строкам.
-            </p>
-            <p class="request__contacts">
-              <a href={site.phoneHref}>{site.phonePlain}</a> · {site.address} · {site.hoursShowroom}
-            </p>
-          </div>
-          <LeadForm
-            client:visible
-            namePlaceholder={finalOffer.namePlaceholder}
-            phonePlaceholder={finalOffer.phonePlaceholder}
-            cta={finalOffer.cta}
-            consent={finalOffer.consent}
-            success={finalOffer.success}
-            source="Страница: вопросы и ответы"
-          />
+      <section class="ask" id="request">
+        <div class="ask__text">
+          <h2 class="ask__title">Остались вопросы?</h2>
+          <p>
+            Напишите модель и страну – менеджер Evolution Car ответит и пришлёт бесплатный расчёт под ключ
+            по строкам: машина, доставка, пошлина, сбор, оформление.
+          </p>
+          <p class="ask__contacts">
+            <a href={site.phoneHref}>{site.phonePlain}</a> · {site.address} · {site.hoursShowroom}
+          </p>
         </div>
-      </div>
-    </section>
+        <LeadForm
+          client:visible
+          namePlaceholder={finalOffer.namePlaceholder}
+          phonePlaceholder={finalOffer.phonePlaceholder}
+          cta={finalOffer.cta}
+          consent={finalOffer.consent}
+          success={finalOffer.success}
+          source={`Страница: вопросы и ответы – ${t.label}`}
+        />
+      </section>
+    </div>
   </main>
 
   <Footer />
@@ -184,7 +160,7 @@ const total = faqAll.length;
 </BaseLayout>
 
 <script>
-  // Открыть ответ по якорю (/faq/#lizing) и прокрутить к нему.
+  // Открыть ответ по якорю (/faq/china/#china-srok) и прокрутить к нему.
   const openHash = () => {
     const id = decodeURIComponent(location.hash.slice(1));
     const el = id ? document.getElementById(id) : null;
@@ -192,140 +168,99 @@ const total = faqAll.length;
   };
   openHash();
   window.addEventListener('hashchange', openHash);
-
-  // «Ссылка на ответ» – копирует адрес ответа, переход по якорю сохраняется.
-  document.querySelectorAll<HTMLAnchorElement>('[data-copy]').forEach((a) => {
-    a.addEventListener('click', () => {
-      navigator.clipboard?.writeText(a.href).then(() => {
-        const old = a.textContent; a.textContent = 'Ссылка скопирована';
-        setTimeout(() => { a.textContent = old; }, 1600);
-      }).catch(() => {});
-    });
-  });
-
-  // Поиск: прячет неподходящие вопросы и пустые разделы, подходящие раскрывает.
-  const input = document.getElementById('faq-search') as HTMLInputElement | null;
-  const empty = document.getElementById('faq-empty');
-  const items = [...document.querySelectorAll<HTMLDetailsElement>('[data-q]')];
-  const sections = [...document.querySelectorAll<HTMLElement>('[data-section]')];
-  const norm = (s: string) => s.toLowerCase().replace(/ё/g, 'е');
-  input?.addEventListener('input', () => {
-    const words = norm(input.value).split(/\s+/).filter((w) => w.length > 1);
-    let shown = 0;
-    items.forEach((d) => {
-      const hit = !words.length || words.every((w) => norm(d.textContent || '').includes(w));
-      d.hidden = !hit;
-      if (hit) shown++;
-      if (words.length) d.open = hit && shown <= 3;
-    });
-    sections.forEach((s) => { s.hidden = !s.querySelector('[data-q]:not([hidden])'); });
-    if (empty) empty.hidden = shown > 0;
-  });
 </script>
 
 <style>
-  .section--top { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
-  .section--tight { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+  .faqp { padding-block: clamp(1.25rem, 1rem + 1.5vw, 2.25rem) clamp(3rem, 2rem + 4vw, 5rem); }
+  .faqp__in { max-width: 58rem; }
 
-  .head { display: grid; gap: clamp(1.5rem, 1rem + 2vw, 3rem); }
-  @media (min-width: 1024px) { .head { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; } }
-  .head h1 { margin-top: .875rem; }
-  .head__lead { color: var(--c-text-2); margin-top: 1.25rem; font-size: 1.0625rem; max-width: 54ch; }
-  .head__meta { color: var(--c-text-3); font-size: .875rem; margin-top: 1rem; }
+  .hero h1 { font-size: clamp(1.875rem, 1.3rem + 2.4vw, 3rem); line-height: 1.1; }
+  .hero__lead { color: var(--c-text-2); font-size: 1.0625rem; line-height: 1.55; margin-top: 1rem; max-width: 56ch; }
+  .hero__meta { color: var(--c-text-3); font-size: .8125rem; margin-top: .75rem; }
 
-  .search { display: block; margin-top: 1.5rem; max-width: 34rem; }
-  .search input {
-    width: 100%; font: inherit; font-size: 16px; color: var(--c-text);
-    background: var(--c-surface); border: 1px solid var(--c-line-strong); border-radius: var(--r-btn);
-    padding: .875rem 1rem;
+  /* Вкладки направлений */
+  .ftabs {
+    display: flex; gap: .5rem; margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem);
+    overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
   }
-  .search input:focus { outline: none; border-color: var(--c-accent); }
-  .search__empty { margin-top: .875rem; color: var(--c-text-2); font-size: .9375rem; }
-  .search__empty a { color: var(--c-accent); }
+  .ftabs::-webkit-scrollbar { display: none; }
+  .ftabs__a {
+    flex: none; padding: .75rem 1.25rem; border-radius: var(--r-pill);
+    border: 1px solid var(--c-line-strong); color: var(--c-text-2);
+    font-size: .9375rem; font-weight: 500; text-decoration: none; white-space: nowrap;
+    transition: border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease);
+  }
+  .ftabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
+  .ftabs__a.is-active { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
 
-  .capsule { padding: clamp(1.5rem, 1rem + 2vw, 2rem); background: var(--c-bg-alt); display: grid; gap: 1rem; }
-  .capsule__label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--c-accent); }
-  .capsule__title { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; line-height: 1.3; }
-  .capsule__list { display: grid; gap: .625rem; }
-  .capsule__row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; font-size: .9rem; line-height: 1.45; }
-  .capsule__row dt { color: var(--c-text-3); }
-  .capsule__row dd { color: var(--c-text-2); margin: 0; }
+  /* Группа вопросов */
+  .fg { margin-top: clamp(2.25rem, 1.75rem + 2vw, 3.25rem); }
+  .fg__title { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.625rem); margin-bottom: .75rem; }
 
-  .tabs {
-    position: sticky; top: var(--header-h, 0px); z-index: 5;
-    background: color-mix(in srgb, var(--c-bg) 88%, transparent);
-    backdrop-filter: blur(10px);
-    border-block: 1px solid var(--c-line);
+  .acc { border-top: 1px solid var(--c-line); }
+  .acc__item { border-bottom: 1px solid var(--c-line); scroll-margin-top: calc(var(--header-h, 92px) + 1rem); }
+  .acc__q {
+    display: flex; align-items: center; gap: 1rem; cursor: pointer; list-style: none;
+    padding: 1.125rem 0;
   }
-  .tabs__in { display: flex; gap: .5rem; overflow-x: auto; padding-block: .75rem; scrollbar-width: none; }
-  .tabs__in::-webkit-scrollbar { display: none; }
-  .tabs__a {
-    flex: none; display: inline-flex; align-items: center; gap: .5rem;
-    padding: .5rem .875rem; border: 1px solid var(--c-line-strong); border-radius: var(--r-pill);
-    color: var(--c-text-2); font-size: .875rem; text-decoration: none; white-space: nowrap;
-    transition: border-color .2s var(--ease), color .2s var(--ease);
+  .acc__q::-webkit-details-marker { display: none; }
+  .acc__h {
+    flex: 1; margin: 0; font-family: var(--font-display); font-weight: 500; text-transform: none; letter-spacing: 0;
+    font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); line-height: 1.4; color: var(--c-text);
+    transition: color .2s var(--ease);
   }
-  .tabs__a span { color: var(--c-text-3); font-size: .75rem; }
-  .tabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
+  .acc__q:hover .acc__h { color: var(--c-accent); }
+  .acc__item[open] .acc__h { color: var(--c-accent); }
 
-  .fs { scroll-margin-top: 11rem; }
-  .fs__in { display: grid; gap: clamp(1rem, .8rem + 1vw, 1.5rem); }
-  @media (min-width: 1024px) { .fs__in { grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; align-items: start; } }
-  .fs__title { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
-  @media (min-width: 1024px) { .fs__title { position: sticky; top: 13rem; } }
+  /* плюс → минус */
+  .acc__ic { flex: none; position: relative; width: 1.25rem; height: 1.25rem; }
+  .acc__ic::before, .acc__ic::after {
+    content: ''; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; border-radius: 2px;
+    background: var(--c-text-2); translate: -50% -50%; transition: rotate .25s var(--ease), background .2s var(--ease);
+  }
+  .acc__ic::after { rotate: 90deg; }
+  .acc__item[open] .acc__ic::after { rotate: 0deg; }
+  .acc__item[open] .acc__ic::before, .acc__item[open] .acc__ic::after { background: var(--c-accent); }
 
-  .faq { display: grid; gap: .75rem; }
-  .faq__item {
-    background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card);
-    padding: clamp(1rem, .85rem + .6vw, 1.375rem) clamp(1.125rem, 1rem + .8vw, 1.625rem);
-    scroll-margin-top: 11rem;
+  /* шаги «Путь клиента» */
+  .acc__n {
+    flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid var(--c-line-strong); color: var(--c-text-2); font-size: .8125rem; font-weight: 600;
   }
-  .faq__item[open] { border-color: var(--c-line-strong); }
-  .faq__q { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; cursor: pointer; list-style: none; }
-  .faq__q::-webkit-details-marker { display: none; }
-  .faq__h {
-    font-family: var(--font-display); font-weight: 600; text-transform: none; letter-spacing: 0;
-    font-size: clamp(1rem, .95rem + .3vw, 1.125rem); line-height: 1.35; margin: 0;
-  }
-  .faq__mark {
-    flex: none; width: 2.25rem; height: 2.25rem; display: grid; place-items: center;
-    border: 1px solid var(--c-line-strong); border-radius: 8px; color: var(--c-text-2);
-    transition: background .25s var(--ease), color .25s var(--ease), rotate .25s var(--ease);
-  }
-  .faq__item[open] .faq__mark { background: var(--c-accent); border-color: var(--c-accent); color: #fff; rotate: 90deg; }
-  .faq__body { display: grid; gap: 1rem; margin-top: 1rem; }
-  .faq__a { color: var(--c-text-2); line-height: 1.65; max-width: 78ch; }
-  .faq__list { display: grid; gap: .5rem; }
-  .faq__list li { position: relative; padding-left: 1.5rem; color: var(--c-text-2); font-size: .9375rem; line-height: 1.5; }
-  .faq__list li::before { content: '✓'; position: absolute; left: 0; color: var(--c-accent); }
+  .acc__item[open] .acc__n { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
+  .acc--steps .acc__body { padding-left: 2.75rem; }
+
+  .acc__body { display: grid; gap: .875rem; padding: 0 2.25rem 1.375rem 0; color: var(--c-text-2); line-height: 1.65; }
+  .acc__list { display: grid; gap: .375rem; }
+  .acc__list li { position: relative; padding-left: 1.25rem; font-size: .9375rem; line-height: 1.5; }
+  .acc__list li::before { content: ''; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c-accent); }
+  .acc__more, .acc__src { font-size: .875rem; color: var(--c-text-3); line-height: 1.5; }
+  .acc__more a { color: var(--c-accent); text-decoration: none; }
+  .acc__more a:hover { text-decoration: underline; }
+  .acc__src a { color: var(--c-text-3); text-decoration: underline; text-underline-offset: 2px; }
 
   .tw { overflow-x: auto; border: 1px solid var(--c-line); border-radius: 12px; background: var(--c-bg-alt); }
-  .tbl { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .9rem; }
-  .tbl th, .tbl td { text-align: left; padding: .75rem 1rem; border-bottom: 1px solid var(--c-line); vertical-align: top; }
+  .tbl { border-collapse: collapse; width: 100%; min-width: 480px; font-size: .9rem; }
+  .tbl th, .tbl td { text-align: left; padding: .7rem 1rem; border-bottom: 1px solid var(--c-line); vertical-align: top; }
   .tbl th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--c-text-3); font-weight: 400; }
   .tbl tbody tr:last-child td { border-bottom: 0; }
   .tbl td:first-child { color: var(--c-text); white-space: nowrap; }
-  .tbl td { color: var(--c-text-2); }
   .tbl__hl { color: var(--c-accent) !important; }
 
-  .faq__more { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
-  .chip {
-    display: inline-flex; padding: .375rem .75rem; border-radius: var(--r-pill);
-    background: var(--c-btn2-bg); color: var(--c-text-2); font-size: .8125rem; text-decoration: none;
+  /* Остались вопросы */
+  .ask {
+    margin-top: clamp(3rem, 2.25rem + 3vw, 4.5rem); padding: clamp(1.5rem, 1rem + 2.5vw, 2.75rem);
+    background: var(--c-bg-alt); border: 1px solid var(--c-line); border-radius: var(--r-card);
+    display: grid; gap: 1.75rem; align-items: center;
   }
-  .chip:hover { background: var(--c-btn2-bg-hover); color: var(--c-text); }
-  .faq__src { flex-basis: 100%; color: var(--c-text-3); font-size: .8125rem; line-height: 1.5; }
-  .faq__src a { color: var(--c-text-3); text-decoration: underline; text-underline-offset: 2px; }
-  .faq__anchor { justify-self: start; color: var(--c-text-3); font-size: .8125rem; text-decoration: none; }
-  .faq__anchor:hover { color: var(--c-accent); }
+  @media (min-width: 900px) { .ask { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: 3rem; } }
+  .ask__title { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); }
+  .ask__text p { color: var(--c-text-3); font-size: .9375rem; margin-top: .875rem; max-width: 52ch; }
+  .ask__text .ask__contacts { color: var(--c-text-2); font-size: .875rem; }
+  .ask__contacts a { color: var(--c-accent); }
 
-  .request {
-    padding: clamp(1.75rem, 1rem + 2.5vw, 3rem); background: var(--c-bg-alt);
-    display: grid; gap: 2rem; align-items: center;
+  @media (max-width: 600px) {
+    .acc__body { padding-right: 0; }
+    .acc--steps .acc__body { padding-left: 0; }
   }
-  @media (min-width: 1024px) { .request { grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 3.5rem; } }
-  .request__title { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem); }
-  .request__text { color: var(--c-text-3); font-size: .9375rem; margin-top: 1rem; max-width: 56ch; }
-  .request__contacts { color: var(--c-text-2); font-size: .875rem; margin-top: 1.25rem; }
-  .request__contacts a { color: var(--c-accent); }
 </style>
