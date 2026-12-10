@@ -179,11 +179,8 @@ const faqLd = {
   .hero__meta { color: var(--c-text-3); font-size: .8125rem; margin-top: .75rem; }
 
   /* Вкладки направлений */
-  .ftabs {
-    display: flex; gap: .5rem; margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem);
-    overflow-x: auto; scrollbar-width: none; padding-bottom: 2px;
-  }
-  .ftabs::-webkit-scrollbar { display: none; }
+  /* в две строки на телефоне, а не прокруткой: иначе «Корея» и «Европа» уходят за край */
+  .ftabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
   .ftabs__a {
     flex: none; padding: .75rem 1.25rem; border-radius: var(--r-pill);
     border: 1px solid var(--c-line-strong); color: var(--c-text-2);
@@ -260,6 +257,7 @@ const faqLd = {
   .ask__contacts a { color: var(--c-accent); }
 
   @media (max-width: 600px) {
+    .ftabs__a { padding: .625rem 1rem; font-size: .875rem; }
     .acc__body { padding-right: 0; }
     .acc--steps .acc__body { padding-left: 0; }
   }
