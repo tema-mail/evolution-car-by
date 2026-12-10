@@ -36,7 +36,7 @@ export interface FaqTab {
   slug: '' | 'usa' | 'china' | 'korea' | 'europa';
   label: string;
   /** флаг-эмодзи у вкладки страны, как у конкурента */
-  flag?: string;
+  flag?: 'us' | 'cn' | 'kr' | 'eu';
   h1: string;
   lead: string;
   seoTitle: string;
@@ -503,7 +503,7 @@ const general: FaqTab = {
 const usa: FaqTab = {
   slug: 'usa',
   label: 'США',
-  flag: '🇺🇸',
+  flag: 'us',
   h1: 'Вопросы о пригоне авто из США',
   lead: 'Аукционы, проверка по VIN, доставка 7–10 недель и цены под ключ – ответы Evolution Car.',
   seoTitle: 'Пригон авто из США в Беларусь: вопросы и ответы | Evolution Car',
@@ -723,7 +723,7 @@ const usa: FaqTab = {
 const china: FaqTab = {
   slug: 'china',
   label: 'Китай',
-  flag: '🇨🇳',
+  flag: 'cn',
   h1: 'Вопросы о пригоне авто из Китая',
   lead: 'Сроки 4–7 недель, маршруты, растаможка электромобилей и гибридов, цены популярных моделей – ответы Evolution Car.',
   seoTitle: 'Пригон авто из Китая в Беларусь: вопросы и ответы | Evolution Car',
@@ -979,7 +979,7 @@ const china: FaqTab = {
 const korea: FaqTab = {
   slug: 'korea',
   label: 'Корея',
-  flag: '🇰🇷',
+  flag: 'kr',
   h1: 'Вопросы о пригоне авто из Кореи',
   lead: 'Encar, проверка страховой истории, доставка 3–6 недель и цены популярных моделей – ответы Evolution Car.',
   seoTitle: 'Пригон авто из Кореи в Беларусь: вопросы и ответы | Evolution Car',
@@ -1131,7 +1131,7 @@ const korea: FaqTab = {
 const europa: FaqTab = {
   slug: 'europa',
   label: 'Европа',
-  flag: '🇪🇺',
+  flag: 'eu',
   h1: 'Вопросы о пригоне авто из Европы',
   lead: 'Ограничения ЕС, сервисная история, доставка 4–7 недель и растаможка – ответы Evolution Car.',
   seoTitle: 'Пригон авто из Европы в Беларусь: вопросы и ответы | Evolution Car',

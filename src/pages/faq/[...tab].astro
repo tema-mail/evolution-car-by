@@ -9,6 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/v1/Header.astro';
 import Footer from '../../components/v1/Footer.astro';
 import Breadcrumbs from '../../components/v1/Breadcrumbs.astro';
+import FaqFlag from '../../components/v1/FaqFlag.astro';
 import ModalHost from '../../components/islands/ModalHost';
 import LeadForm from '../../components/islands/LeadForm';
 import { faqTabs, faqMeta, tabPath, tabQuestions, faqLdText, type FaqTab } from '../../content/faq';
@@ -54,6 +55,9 @@ const faqLd = {
   title={t.seoTitle}
   description={t.seoDescription}
   canonical={url}
+  ogImage={`/img/og/${t.slug ? `faq-${t.slug}` : 'faq'}.jpg`}
+  ogImageAlt={`${t.h1} – Evolution Car, Минск`}
+  ogImageSize={[1200, 630]}
   jsonLd={[breadcrumbsLd(crumbs), faqLd]}
 >
   <Header />
@@ -73,7 +77,7 @@ const faqLd = {
             class={x.slug === t.slug ? 'ftabs__a is-active' : 'ftabs__a'}
             href={tabPath(x)}
             aria-current={x.slug === t.slug ? 'page' : undefined}
-          >{x.flag && <span class="ftabs__flag" aria-hidden="true">{x.flag}</span>}{x.label}</a>
+          >{x.flag && <FaqFlag code={x.flag} />}{x.label}</a>
         ))}
       </nav>
 
@@ -188,7 +192,6 @@ const faqLd = {
     transition: border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease);
   }
   .ftabs__a { display: inline-flex; align-items: center; gap: .5rem; }
-  .ftabs__flag { font-size: 1.125em; line-height: 1; }
   .ftabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
   .ftabs__a.is-active { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
 

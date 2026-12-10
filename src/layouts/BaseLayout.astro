@@ -12,6 +12,9 @@ interface Props {
   description: string;
   canonical?: string;
   ogImage?: string;
+  /** подпись и размер превью для соцсетей – только у своих карточек 1200×630 */
+  ogImageAlt?: string;
+  ogImageSize?: [number, number];
   /** пока сайт не запущен, страницы закрыты от индексации */
   noindex?: boolean;
   /** Русские написания марки и модели для поиска: видимые тексты не меняем */
@@ -26,6 +29,8 @@ const {
   description,
   canonical,
   ogImage = '/img/hero-evolution-hd-v2.webp',
+  ogImageAlt,
+  ogImageSize,
   noindex = false,
   keywords,
   jsonLd,
@@ -329,8 +334,15 @@ const b24Url = /^https:\/\/[a-z0-9.-]+\.bitrix24\.[a-z]{2,3}\/[A-Za-z0-9_/.-]+\.
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
+    {ogImage.endsWith('.jpg') && <meta property="og:image:type" content="image/jpeg" />}
+    {ogImageSize && <meta property="og:image:width" content={String(ogImageSize[0])} />}
+    {ogImageSize && <meta property="og:image:height" content={String(ogImageSize[1])} />}
+    {ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
     <meta property="og:locale" content="ru_RU" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL(ogImage, Astro.site).href} />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
