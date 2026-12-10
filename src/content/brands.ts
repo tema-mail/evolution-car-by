@@ -155,6 +155,14 @@ const PLAIN: Record<string, { country: string; tagline: string }> = {
   deepal: { country: 'Китай', tagline: 'Электрическое подразделение Changan' },
   'alfa-romeo': { country: 'Европа', tagline: 'Stelvio и Giulia' },
   kgm: { country: 'Южная Корея', tagline: 'Бывший SsangYong: Torres, Rexton' },
+  dongfeng: { country: 'Китай', tagline: 'Кроссоверы, седаны и электромобили Nammi одного из старейших автоконцернов Китая' },
+  haval: { country: 'Китай', tagline: 'Кроссоверы Great Wall: Jolion, M6, H6' },
+  jeep: { country: 'США', tagline: 'Grand Cherokee, Compass и другие внедорожники с американского рынка' },
+  subaru: { country: 'США и Япония', tagline: 'Forester и Outback с постоянным полным приводом' },
+  mazda: { country: 'США и Япония', tagline: 'Кроссоверы CX-5 и другие модели с американского рынка' },
+  lexus: { country: 'США, Европа и Япония', tagline: 'Премиальные кроссоверы RX и гибриды' },
+  skoda: { country: 'Европа', tagline: 'Superb и Kodiaq с европейского рынка' },
+  porsche: { country: 'Европа и США', tagline: 'Cayenne и Macan с подтверждённой историей' },
 };
 
 export const brandSlug = (name: string) => slugify(name);
