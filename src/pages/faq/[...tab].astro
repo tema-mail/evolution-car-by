@@ -73,7 +73,7 @@ const faqLd = {
             class={x.slug === t.slug ? 'ftabs__a is-active' : 'ftabs__a'}
             href={tabPath(x)}
             aria-current={x.slug === t.slug ? 'page' : undefined}
-          >{x.label}</a>
+          >{x.flag && <span class="ftabs__flag" aria-hidden="true">{x.flag}</span>}{x.label}</a>
         ))}
       </nav>
 
@@ -187,6 +187,8 @@ const faqLd = {
     font-size: .9375rem; font-weight: 500; text-decoration: none; white-space: nowrap;
     transition: border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease);
   }
+  .ftabs__a { display: inline-flex; align-items: center; gap: .5rem; }
+  .ftabs__flag { font-size: 1.125em; line-height: 1; }
   .ftabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
   .ftabs__a.is-active { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
 
