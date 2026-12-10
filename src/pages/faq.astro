@@ -1,0 +1,331 @@
+---
+// /faq/ – вопросы и ответы о пригоне (10.12.2026). Тексты и правила – в content/faq.ts.
+// Все ответы лежат в HTML (гармошки details, а не вкладки на скрипте) –
+// робот и нейросеть видят каждый ответ без клика. Разметка FAQPage – тот же текст.
+import '../styles/theme-v1.css';
+import '../styles/islands.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/v1/Header.astro';
+import Footer from '../components/v1/Footer.astro';
+import Breadcrumbs from '../components/v1/Breadcrumbs.astro';
+import ModalHost from '../components/islands/ModalHost';
+import LeadForm from '../components/islands/LeadForm';
+import { faqPage as t, faqSections, faqAll, faqLdText } from '../content/faq';
+import { breadcrumbsLd, abs } from '../lib/seo';
+import { site } from '../content/site';
+import { quiz, finalOffer } from '../content/home';
+
+const crumbs = [
+  { name: 'Главная', href: '/' },
+  { name: 'Вопросы и ответы', href: '/faq/' },
+];
+const url = abs('/faq/');
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  url,
+  inLanguage: 'ru-BY',
+  dateModified: t.updated,
+  about: { '@type': 'Organization', name: site.brand, legalName: site.company, url: abs('/') },
+  mainEntity: faqAll.map((it) => ({
+    '@type': 'Question',
+    '@id': `${url}#${it.id}`,
+    name: it.q,
+    acceptedAnswer: { '@type': 'Answer', text: faqLdText(it) },
+  })),
+};
+const total = faqAll.length;
+---
+
+<BaseLayout
+  theme="v1"
+  title={t.seoTitle}
+  description={t.seoDescription}
+  canonical={url}
+  jsonLd={[breadcrumbsLd(crumbs), faqLd]}
+>
+  <Header />
+  <Breadcrumbs crumbs={crumbs} />
+
+  <main>
+    <section class="section section--top">
+      <div class="container">
+        <div class="head">
+          <div>
+            <p class="kicker">[ Вопросы и ответы ]</p>
+            <h1>{t.h1}</h1>
+            <p class="head__lead">{t.lead}</p>
+            <p class="head__meta">
+              {total} ответов · обновлено <time datetime={t.updated}>{t.updatedText}</time>
+            </p>
+            <label class="search">
+              <span class="visually-hidden">Поиск по вопросам</span>
+              <input id="faq-search" type="search" placeholder="Найти вопрос: растаможка, сроки, Корея…" autocomplete="off" />
+            </label>
+            <p class="search__empty" id="faq-empty" hidden>
+              Такого вопроса пока нет – задайте его менеджеру, ответим и добавим сюда.
+              <a href="#request">Задать вопрос</a>
+            </p>
+          </div>
+
+          <div class="card capsule">
+            <p class="capsule__label">Коротко</p>
+            <p class="capsule__title">{t.capsuleTitle}</p>
+            <dl class="capsule__list">
+              {t.capsule.map((c) => (
+                <div class="capsule__row">
+                  <dt>{c.k}</dt>
+                  <dd>{c.v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Разделы вопросов">
+      <div class="container tabs__in">
+        {faqSections.map((s) => (
+          <a class="tabs__a" href={`#${s.id}`}>{s.short}<span>{s.items.length}</span></a>
+        ))}
+      </div>
+    </nav>
+
+    {faqSections.map((s) => (
+      <section class="section section--tight fs" id={s.id} data-section>
+        <div class="container fs__in">
+          <h2 class="fs__title">{s.title}</h2>
+          <div class="faq">
+            {s.items.map((it) => (
+              <details class="faq__item" id={it.id} data-q>
+                <summary class="faq__q">
+                  <h3 class="faq__h">{it.q}</h3>
+                  <span class="faq__mark" aria-hidden="true">↗</span>
+                </summary>
+                <div class="faq__body">
+                  <p class="faq__a">{it.a}</p>
+                  {it.list && (
+                    <ul class="faq__list">{it.list.map((li) => <li>{li}</li>)}</ul>
+                  )}
+                  {it.table && (
+                    <div class="tw">
+                      <table class="tbl">
+                        <thead><tr>{it.table.head.map((h) => <th>{h}</th>)}</tr></thead>
+                        <tbody>
+                          {it.table.rows.map((r) => (
+                            <tr>{r.map((c, i) => <td class={i === 1 ? 'tbl__hl' : ''}>{c}</td>)}</tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {(it.links || it.src) && (
+                    <div class="faq__more">
+                      {it.links?.map((l) => <a class="chip" href={l.href}>{l.label}</a>)}
+                      {it.src && (
+                        <p class="faq__src">
+                          Источник: {it.src.map((l, i) => (
+                            <>{i > 0 && ', '}<a href={l.href} target="_blank" rel="noopener">{l.label}</a></>
+                          ))}
+                        </p>
+                      )}
+                    </div>
+                  )}
+                  <a class="faq__anchor" href={`#${it.id}`} data-copy>Ссылка на ответ</a>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    ))}
+
+    <section class="section" id="request">
+      <div class="container">
+        <div class="card request">
+          <div>
+            <h2 class="request__title">Не нашли свой вопрос?</h2>
+            <p class="request__text">
+              Напишите модель и страну – менеджер Evolution Car ответит и пришлёт бесплатный расчёт
+              под ключ: машина, доставка, пошлина, сбор и оформление по строкам.
+            </p>
+            <p class="request__contacts">
+              <a href={site.phoneHref}>{site.phonePlain}</a> · {site.address} · {site.hoursShowroom}
+            </p>
+          </div>
+          <LeadForm
+            client:visible
+            namePlaceholder={finalOffer.namePlaceholder}
+            phonePlaceholder={finalOffer.phonePlaceholder}
+            cta={finalOffer.cta}
+            consent={finalOffer.consent}
+            success={finalOffer.success}
+            source="Страница: вопросы и ответы"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+  <ModalHost
+    client:idle
+    quizTitle={quiz.title}
+    quizSteps={quiz.steps}
+    contactQuestion={quiz.contactStep.q}
+    channels={quiz.contactStep.channels}
+    consent={finalOffer.consent}
+    success={finalOffer.success}
+    videoPoster="/img/unsplash/service.jpg"
+  />
+</BaseLayout>
+
+<script>
+  // Открыть ответ по якорю (/faq/#lizing) и прокрутить к нему.
+  const openHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id ? document.getElementById(id) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  openHash();
+  window.addEventListener('hashchange', openHash);
+
+  // «Ссылка на ответ» – копирует адрес ответа, переход по якорю сохраняется.
+  document.querySelectorAll<HTMLAnchorElement>('[data-copy]').forEach((a) => {
+    a.addEventListener('click', () => {
+      navigator.clipboard?.writeText(a.href).then(() => {
+        const old = a.textContent; a.textContent = 'Ссылка скопирована';
+        setTimeout(() => { a.textContent = old; }, 1600);
+      }).catch(() => {});
+    });
+  });
+
+  // Поиск: прячет неподходящие вопросы и пустые разделы, подходящие раскрывает.
+  const input = document.getElementById('faq-search') as HTMLInputElement | null;
+  const empty = document.getElementById('faq-empty');
+  const items = [...document.querySelectorAll<HTMLDetailsElement>('[data-q]')];
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-section]')];
+  const norm = (s: string) => s.toLowerCase().replace(/ё/g, 'е');
+  input?.addEventListener('input', () => {
+    const words = norm(input.value).split(/\s+/).filter((w) => w.length > 1);
+    let shown = 0;
+    items.forEach((d) => {
+      const hit = !words.length || words.every((w) => norm(d.textContent || '').includes(w));
+      d.hidden = !hit;
+      if (hit) shown++;
+      if (words.length) d.open = hit && shown <= 3;
+    });
+    sections.forEach((s) => { s.hidden = !s.querySelector('[data-q]:not([hidden])'); });
+    if (empty) empty.hidden = shown > 0;
+  });
+</script>
+
+<style>
+  .section--top { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+  .section--tight { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+
+  .head { display: grid; gap: clamp(1.5rem, 1rem + 2vw, 3rem); }
+  @media (min-width: 1024px) { .head { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; } }
+  .head h1 { margin-top: .875rem; }
+  .head__lead { color: var(--c-text-2); margin-top: 1.25rem; font-size: 1.0625rem; max-width: 54ch; }
+  .head__meta { color: var(--c-text-3); font-size: .875rem; margin-top: 1rem; }
+
+  .search { display: block; margin-top: 1.5rem; max-width: 34rem; }
+  .search input {
+    width: 100%; font: inherit; font-size: 16px; color: var(--c-text);
+    background: var(--c-surface); border: 1px solid var(--c-line-strong); border-radius: var(--r-btn);
+    padding: .875rem 1rem;
+  }
+  .search input:focus { outline: none; border-color: var(--c-accent); }
+  .search__empty { margin-top: .875rem; color: var(--c-text-2); font-size: .9375rem; }
+  .search__empty a { color: var(--c-accent); }
+
+  .capsule { padding: clamp(1.5rem, 1rem + 2vw, 2rem); background: var(--c-bg-alt); display: grid; gap: 1rem; }
+  .capsule__label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--c-accent); }
+  .capsule__title { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; line-height: 1.3; }
+  .capsule__list { display: grid; gap: .625rem; }
+  .capsule__row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; font-size: .9rem; line-height: 1.45; }
+  .capsule__row dt { color: var(--c-text-3); }
+  .capsule__row dd { color: var(--c-text-2); margin: 0; }
+
+  .tabs {
+    position: sticky; top: var(--header-h, 0px); z-index: 5;
+    background: color-mix(in srgb, var(--c-bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-block: 1px solid var(--c-line);
+  }
+  .tabs__in { display: flex; gap: .5rem; overflow-x: auto; padding-block: .75rem; scrollbar-width: none; }
+  .tabs__in::-webkit-scrollbar { display: none; }
+  .tabs__a {
+    flex: none; display: inline-flex; align-items: center; gap: .5rem;
+    padding: .5rem .875rem; border: 1px solid var(--c-line-strong); border-radius: var(--r-pill);
+    color: var(--c-text-2); font-size: .875rem; text-decoration: none; white-space: nowrap;
+    transition: border-color .2s var(--ease), color .2s var(--ease);
+  }
+  .tabs__a span { color: var(--c-text-3); font-size: .75rem; }
+  .tabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
+
+  .fs { scroll-margin-top: 7rem; }
+  .fs__in { display: grid; gap: clamp(1rem, .8rem + 1vw, 1.5rem); }
+  @media (min-width: 1024px) { .fs__in { grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; align-items: start; } }
+  .fs__title { font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); }
+  @media (min-width: 1024px) { .fs__title { position: sticky; top: 8rem; } }
+
+  .faq { display: grid; gap: .75rem; }
+  .faq__item {
+    background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card);
+    padding: clamp(1rem, .85rem + .6vw, 1.375rem) clamp(1.125rem, 1rem + .8vw, 1.625rem);
+    scroll-margin-top: 7rem;
+  }
+  .faq__item[open] { border-color: var(--c-line-strong); }
+  .faq__q { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; cursor: pointer; list-style: none; }
+  .faq__q::-webkit-details-marker { display: none; }
+  .faq__h {
+    font-family: var(--font-display); font-weight: 600; text-transform: none; letter-spacing: 0;
+    font-size: clamp(1rem, .95rem + .3vw, 1.125rem); line-height: 1.35; margin: 0;
+  }
+  .faq__mark {
+    flex: none; width: 2.25rem; height: 2.25rem; display: grid; place-items: center;
+    border: 1px solid var(--c-line-strong); border-radius: 8px; color: var(--c-text-2);
+    transition: background .25s var(--ease), color .25s var(--ease), rotate .25s var(--ease);
+  }
+  .faq__item[open] .faq__mark { background: var(--c-accent); border-color: var(--c-accent); color: #fff; rotate: 90deg; }
+  .faq__body { display: grid; gap: 1rem; margin-top: 1rem; }
+  .faq__a { color: var(--c-text-2); line-height: 1.65; max-width: 78ch; }
+  .faq__list { display: grid; gap: .5rem; }
+  .faq__list li { position: relative; padding-left: 1.5rem; color: var(--c-text-2); font-size: .9375rem; line-height: 1.5; }
+  .faq__list li::before { content: '✓'; position: absolute; left: 0; color: var(--c-accent); }
+
+  .tw { overflow-x: auto; border: 1px solid var(--c-line); border-radius: 12px; background: var(--c-bg-alt); }
+  .tbl { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .9rem; }
+  .tbl th, .tbl td { text-align: left; padding: .75rem 1rem; border-bottom: 1px solid var(--c-line); vertical-align: top; }
+  .tbl th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--c-text-3); font-weight: 400; }
+  .tbl tbody tr:last-child td { border-bottom: 0; }
+  .tbl td:first-child { color: var(--c-text); white-space: nowrap; }
+  .tbl td { color: var(--c-text-2); }
+  .tbl__hl { color: var(--c-accent) !important; }
+
+  .faq__more { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+  .chip {
+    display: inline-flex; padding: .375rem .75rem; border-radius: var(--r-pill);
+    background: var(--c-btn2-bg); color: var(--c-text-2); font-size: .8125rem; text-decoration: none;
+  }
+  .chip:hover { background: var(--c-btn2-bg-hover); color: var(--c-text); }
+  .faq__src { flex-basis: 100%; color: var(--c-text-3); font-size: .8125rem; line-height: 1.5; }
+  .faq__src a { color: var(--c-text-3); text-decoration: underline; text-underline-offset: 2px; }
+  .faq__anchor { justify-self: start; color: var(--c-text-3); font-size: .8125rem; text-decoration: none; }
+  .faq__anchor:hover { color: var(--c-accent); }
+
+  .request {
+    padding: clamp(1.75rem, 1rem + 2.5vw, 3rem); background: var(--c-bg-alt);
+    display: grid; gap: 2rem; align-items: center;
+  }
+  @media (min-width: 1024px) { .request { grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 3.5rem; } }
+  .request__title { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem); }
+  .request__text { color: var(--c-text-3); font-size: .9375rem; margin-top: 1rem; max-width: 56ch; }
+  .request__contacts { color: var(--c-text-2); font-size: .875rem; margin-top: 1.25rem; }
+  .request__contacts a { color: var(--c-accent); }
+</style>

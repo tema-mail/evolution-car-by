@@ -194,6 +194,7 @@ export const footer = {
     { title: 'Компания', links: [
       { label: 'О компании', href: '/about/' },
       { label: 'Блог', href: '/blog/' },
+      { label: 'Вопросы и ответы', href: '/faq/' },
       { label: 'Пригнанные авто', href: '/portfolio/' },
       { label: 'Отзывы', href: '/rew/' },
       { label: 'Партнёрам', href: '/partneram/' },
