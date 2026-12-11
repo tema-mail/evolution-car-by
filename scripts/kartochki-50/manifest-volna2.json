@@ -1,0 +1,23 @@
+{
+  "_": "Источники фото и характеристик 20 карточек волны 2 (сбор 10–11.12.2026). Только официальные сайты и пресс-центры марок. Исходники фото – ~/Documents/evcar-50-foto/volna2/, аргументы обрезки – foto-volna2.txt, рамки номеров – nomera.json.",
+  "audi-a6": {"stranitsa": "https://www.audi.com/en/audi-a6-sedan-16598", "foto": "https://www.audi.com/en/images/album/audi-a6-sedan-2818 (A263923)", "nomer": "нет"},
+  "audi-q5-2024": {"stranitsa": "https://www.audi.com/en/audi-q5-suv-12871", "foto": "https://www.audi.com/en/images/album/audi-q5-suv-2639 (A250234)", "nomer": "закрыт"},
+  "audi-q3": {"stranitsa": "https://www.audi.com/en/audi-q3-suv-16689", "foto": "https://www.audi.com/en/images/album/audi-q3-suv-2867 (A251602)", "nomer": "закрыт"},
+  "bmw-x3-g45": {"stranitsa": "https://newsroom.bmwgroup.com/global/the-new-bmw-x3---additional-media-assets/", "foto": "там же", "nomer": "закрыт"},
+  "bmw-m5": {"stranitsa": "https://newsroom.bmwgroup.com/global/the-all-new-bmw-m5/", "foto": "там же", "nomer": "закрыт"},
+  "mini-cooper": {"stranitsa": "https://newsroom.bmwgroup.com/global/the-new-mini-cooper-s-in-jcw-trim-sporty-design-with-brand-typical-performance/", "foto": "там же", "nomer": "закрыт"},
+  "volkswagen-passat": {"stranitsa": "https://www.volkswagen-newsroom.com/en/passat-17451", "foto": "там же", "nomer": "закрыт"},
+  "volkswagen-tiguan-3": {"stranitsa": "https://www.volkswagen-newsroom.com/en/tiguan-17320", "foto": "там же", "nomer": "закрыт"},
+  "jeep-cherokee": {"stranitsa": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26994&mid=426", "foto": "https://media.stellantisnorthamerica.com/image-gallery.do?method=view&imageGalleryId=1524", "nomer": "нет"},
+  "dodge-charger": {"stranitsa": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27979&mid=60", "foto": "https://media.stellantisnorthamerica.com/image-gallery.do?method=view&imageGalleryId=1567", "nomer": "нет"},
+  "gmc-terrain-2024": {"stranitsa": "https://www.gmc.com/suvs/terrain", "foto": "там же", "nomer": "нет"},
+  "chevrolet-equinox-2024": {"stranitsa": "https://www.chevrolet.com/suvs/equinox", "foto": "там же", "nomer": "нет"},
+  "hyundai-santa-fe-mx5": {"stranitsa": "https://www.hyundai.com/worldwide/en/suv/santafe-2023/highlights", "foto": "там же", "nomer": "закрыт"},
+  "hyundai-palisade-2025": {"stranitsa": "https://www.hyundai.com/worldwide/en/suv/palisade-2026/highlights", "foto": "там же", "nomer": "закрыт"},
+  "toyota-rav4-2025": {"stranitsa": "https://www.toyota.com/vehicles/rav4/2027", "foto": "там же (студийный кадр)", "nomer": "нет"},
+  "peugeot-3008": {"stranitsa": "https://www.peugeot.co.uk/models/new-peugeot-3008/hybrid.html", "foto": "там же", "nomer": "нет, на его месте табличка с названием модели"},
+  "peugeot-5008": {"stranitsa": "https://www.peugeot.co.uk/models/new-peugeot-5008/hybrid.html", "foto": "там же", "nomer": "нет, на его месте табличка с названием модели"},
+  "renault-duster": {"stranitsa": "https://media.renault.com/new-renault-duster-the-suv-sensation/?lang=eng", "foto": "там же", "nomer": "закрыт"},
+  "smart-3": {"stranitsa": "https://media.smart.com/en-INT/260651-chase-the-thrill-the-all-new-smart-3-celebrated-its-world-premiere-in-shanghai/", "foto": "там же", "nomer": "нет, табличка «#3»"},
+  "ford-mustang-s650": {"stranitsa": "https://www.ford.com/cars/mustang/", "foto": "там же", "nomer": "нет"}
+}

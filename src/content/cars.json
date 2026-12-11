@@ -10134,5 +10134,879 @@
     "countries": [
       "usa"
     ]
+  },
+  {
+    "slug": "gmc-terrain-2024",
+    "brand": "GMC",
+    "title": "GMC Terrain (новое поколение)",
+    "country": "usa",
+    "categories": [
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/gmc-terrain-2024.webp",
+    "description": "Новое поколение компактного кроссовера GMC: рубленый дизайн в стиле больших внедорожников марки, турбомотор 1,5 л и версия Denali с богатой отделкой. Evolution Car возит автомобили из США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "1,5 л, турбо"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Автомат, 8 ступеней"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный"
+      }
+    ],
+    "countries": [
+      "usa"
+    ]
+  },
+  {
+    "slug": "chevrolet-equinox-2024",
+    "brand": "Chevrolet",
+    "title": "Chevrolet Equinox (новое поколение)",
+    "country": "usa",
+    "categories": [
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/chevrolet-equinox-2024.webp",
+    "description": "Новое поколение семейного кроссовера Chevrolet: более брутальная внешность, турбомотор 1,5 л, пять мест и полный привод на выбор. Evolution Car возит автомобили из США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "1,5 л, турбо"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      }
+    ],
+    "countries": [
+      "usa"
+    ]
+  },
+  {
+    "slug": "jeep-cherokee",
+    "brand": "Jeep",
+    "title": "Jeep Cherokee",
+    "country": "usa",
+    "categories": [
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/jeep-cherokee.webp",
+    "description": "Новое поколение Jeep Cherokee – гибрид: турбомотор 1,6 л, полный привод уже в базе и больше 800 км на одном баке. Evolution Car возит автомобили из США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Гибрид"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "1,6 л, турбо"
+      },
+      {
+        "label": "Мощность",
+        "value": "210 л.с."
+      },
+      {
+        "label": "Запас хода",
+        "value": "более 800 км на одном баке"
+      },
+      {
+        "label": "Привод",
+        "value": "Полный (Jeep Active Drive)"
+      }
+    ],
+    "countries": [
+      "usa"
+    ]
+  },
+  {
+    "slug": "dodge-charger",
+    "brand": "Dodge",
+    "title": "Dodge Charger",
+    "country": "usa",
+    "categories": [
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/dodge-charger.webp",
+    "description": "Новое поколение Dodge Charger: купе или седан, бензиновый твин-турбо 3,0 л или электрическая версия Daytona – и полный привод в любой из них. Evolution Car возит автомобили из США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Спортивный автомобиль"
+      },
+      {
+        "label": "Кузов",
+        "value": "Купе или седан"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или электро"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "3,0 л, твин-турбо (Scat Pack)"
+      },
+      {
+        "label": "Мощность",
+        "value": "550 л.с. (Scat Pack), 670 л.с. (электрический Daytona Scat Pack)"
+      },
+      {
+        "label": "Привод",
+        "value": "Полный"
+      }
+    ],
+    "countries": [
+      "usa"
+    ]
+  },
+  {
+    "slug": "ford-mustang-s650",
+    "brand": "Ford",
+    "title": "Ford Mustang (новое поколение)",
+    "country": "usa",
+    "categories": [
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/ford-mustang-s650.webp",
+    "description": "Новое поколение Mustang: фастбэк или кабриолет, турбомотор 2,3 л EcoBoost или классический V8, есть версии с механической коробкой. Evolution Car возит автомобили из США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Спортивный автомобиль"
+      },
+      {
+        "label": "Кузов",
+        "value": "Купе или кабриолет"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "2,3 л EcoBoost или V8"
+      },
+      {
+        "label": "Мощность",
+        "value": "315 л.с. (2,3 л EcoBoost)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Есть 6-ступенчатая механика"
+      }
+    ],
+    "countries": [
+      "usa"
+    ]
+  },
+  {
+    "slug": "audi-a6",
+    "brand": "Audi",
+    "title": "Audi A6",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/audi-a6.webp",
+    "description": "Новое поколение бизнес-седана Audi: бензиновые и дизельные моторы, есть версии с мягким гибридом и полным приводом quattro, обтекаемый кузов с коэффициентом сопротивления 0,23. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Седан бизнес-класса"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или дизель"
+      },
+      {
+        "label": "Мощность",
+        "value": "204–367 л.с. (150–270 кВт)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Робот S tronic"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный quattro"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "audi-q5-2024",
+    "brand": "Audi",
+    "title": "Audi Q5 (новое поколение)",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/audi-q5-2024.webp",
+    "description": "Третье поколение Audi Q5: премиальный кроссовер на каждый день с бензиновыми и дизельными моторами и полным приводом quattro. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный премиальный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или дизель"
+      },
+      {
+        "label": "Мощность",
+        "value": "204–299 л.с. (150–220 кВт)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Робот S tronic"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный quattro"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "audi-q3",
+    "brand": "Audi",
+    "title": "Audi Q3",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/audi-q3.webp",
+    "description": "Третье поколение компактного кроссовера Audi: бензиновые версии с мягким гибридом, полный привод quattro и подключаемый гибрид для поездок на электричестве. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный премиальный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или подключаемый гибрид"
+      },
+      {
+        "label": "Мощность",
+        "value": "160–272 л.с. (118–200 кВт)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Робот S tronic"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный quattro"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "bmw-x3-g45",
+    "brand": "BMW",
+    "title": "BMW X3 (новое поколение)",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/bmw-x3-g45.webp",
+    "description": "Новое поколение BMW X3 с полным приводом xDrive: от повседневной версии X3 20 до X3 M50 с рядной шестёркой 3,0 л. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный премиальный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "3,0 л, 6 цилиндров (X3 M50 xDrive)"
+      },
+      {
+        "label": "Мощность",
+        "value": "443 л.с. (326 кВт) у X3 M50 xDrive"
+      },
+      {
+        "label": "Привод",
+        "value": "Полный xDrive"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "bmw-m5",
+    "brand": "BMW",
+    "title": "BMW M5",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/bmw-m5.webp",
+    "description": "Седьмое поколение M5 – подключаемый гибрид: V8 4,4 л работает вместе с электромотором, а по городу машина может ехать на одной батарее. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Спортивный седан бизнес-класса"
+      },
+      {
+        "label": "Кузов",
+        "value": "Седан"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Подключаемый гибрид"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "4,4 л, V8"
+      },
+      {
+        "label": "Мощность",
+        "value": "727 л.с. (535 кВт)"
+      },
+      {
+        "label": "Батарея",
+        "value": "18,6 кВт·ч"
+      },
+      {
+        "label": "Запас хода",
+        "value": "67–69 км на электротяге (WLTP)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Автомат M Steptronic, 8 ступеней"
+      },
+      {
+        "label": "Привод",
+        "value": "Полный M xDrive"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "mini-cooper",
+    "brand": "MINI",
+    "title": "MINI Cooper",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/mini-cooper.webp",
+    "description": "Новое поколение MINI Cooper: бензиновые версии C и S и электрический Cooper SE – компактный городской автомобиль с узнаваемой внешностью. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный хэтчбек"
+      },
+      {
+        "label": "Кузов",
+        "value": "Хэтчбек"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или электро"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "2,0 л (Cooper S)"
+      },
+      {
+        "label": "Мощность",
+        "value": "156 л.с. (Cooper C), 204 л.с. (Cooper S), до 218 л.с. (электрический Cooper SE)"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 400 км у электрического Cooper SE (WLTP)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Автомат"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "hyundai-santa-fe-mx5",
+    "brand": "Hyundai",
+    "title": "Hyundai Santa Fe (новое поколение)",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/hyundai-santa-fe-mx5.webp",
+    "description": "Новое поколение Santa Fe с квадратным кузовом и вместительным салоном: семейный кроссовер для дальних поездок, с бензиновым мотором или гибридом. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или гибрид"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "hyundai-palisade-2025",
+    "brand": "Hyundai",
+    "title": "Hyundai Palisade (новое поколение)",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/hyundai-palisade-2025.webp",
+    "description": "Новое поколение флагманского кроссовера Hyundai: большой салон для семьи, бензиновая или гибридная версия. Evolution Car возит автомобили из Кореи и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Полноразмерный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или гибрид"
+      }
+    ],
+    "countries": [
+      "korea"
+    ]
+  },
+  {
+    "slug": "toyota-rav4-2025",
+    "brand": "Toyota",
+    "title": "Toyota RAV4 (новое поколение)",
+    "country": "korea",
+    "categories": [
+      "Автомобили из Кореи",
+      "Автомобили из США"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/toyota-rav4-2025.webp",
+    "description": "Новое поколение RAV4: гибрид или подключаемый гибрид, передний или полный привод – экономичный кроссовер на каждый день. Evolution Car возит автомобили из Кореи и США и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Гибрид или подключаемый гибрид"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний или полный"
+      }
+    ],
+    "countries": [
+      "korea",
+      "usa"
+    ]
+  },
+  {
+    "slug": "volkswagen-passat",
+    "brand": "Volkswagen",
+    "title": "Volkswagen Passat",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/volkswagen-passat.webp",
+    "description": "Девятое поколение Passat выпускается универсалом: просторный семейный автомобиль с бензиновыми моторами, полным приводом 4MOTION и подключаемым гибридом eHybrid. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный универсал"
+      },
+      {
+        "label": "Кузов",
+        "value": "Универсал"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или подключаемый гибрид"
+      },
+      {
+        "label": "Мощность",
+        "value": "265 л.с. (2.0 TSI 4MOTION), 272 л.с. (eHybrid, 200 кВт)"
+      },
+      {
+        "label": "Привод",
+        "value": "Есть версии с полным приводом 4MOTION"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "volkswagen-tiguan-3",
+    "brand": "Volkswagen",
+    "title": "Volkswagen Tiguan (новое поколение)",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/volkswagen-tiguan-3.webp",
+    "description": "Третье поколение Tiguan: дизель, бензин, мягкий гибрид и подключаемые гибриды, в старших версиях – полный привод 4MOTION. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин, дизель, мягкий гибрид или подключаемый гибрид"
+      },
+      {
+        "label": "Мощность",
+        "value": "до 265 л.с. (2.0 TSI 4MOTION)"
+      },
+      {
+        "label": "Привод",
+        "value": "Есть версии с полным приводом 4MOTION"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "peugeot-3008",
+    "brand": "Peugeot",
+    "title": "Peugeot 3008",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/peugeot-3008.webp",
+    "description": "Новое поколение Peugeot 3008 – кроссовер с покатой крышей: гибрид, подключаемый гибрид или полностью электрическая версия E-3008. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Гибрид, подключаемый гибрид или электро (E-3008)"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 80 км на электротяге у подключаемого гибрида (WLTP)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Автомат e-DSC6"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "peugeot-5008",
+    "brand": "Peugeot",
+    "title": "Peugeot 5008",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/peugeot-5008.webp",
+    "description": "Семиместный кроссовер Peugeot нового поколения: три ряда сидений уже в базе, гибрид или подключаемый гибрид. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный кроссовер, 7 мест"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Гибрид или подключаемый гибрид"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 88 км на электротяге у подключаемого гибрида (WLTP)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Автомат e-DSC6"
+      },
+      {
+        "label": "Мест",
+        "value": "7"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "renault-duster",
+    "brand": "Renault",
+    "title": "Renault Duster",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/renault-duster.webp",
+    "description": "Новое поколение Duster: практичный компактный кроссовер с гибридными версиями. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Гибрид"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "smart-3",
+    "brand": "Smart",
+    "title": "Smart #3",
+    "country": "china",
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/smart-3.webp",
+    "description": "Электрический кроссовер-купе Smart: компактный снаружи, с покатой крышей и салоном на каждый день. Evolution Car возит автомобили из Китая и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер-купе"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер-купе"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Электро"
+      }
+    ],
+    "countries": [
+      "china"
+    ]
   }
 ]
