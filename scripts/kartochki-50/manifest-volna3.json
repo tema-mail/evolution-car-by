@@ -1,0 +1,7 @@
+{
+  "_": "Источники фото и характеристик карточек волны 3 (сбор 11.12.2026). Только официальные сайты и пресс-центры марок. Исходники фото – ~/Documents/evcar-50-foto/volna3/.",
+  "nissan-n7": {"stranitsa": "https://global.nissannews.com/en/releases/nissan-receives-over-17000-orders-for-new-n7-sedan-in-1st-month-of-sales", "foto": "https://global.nissannews.com/en/releases/dongfeng-nissan-reveals-all-new-n7-ev-sedan-at-auto-guangzhou (кадр 755 px – крупнее в пресс-центре нет)", "nomer": "нет"},
+  "smart-5": {"stranitsa": "https://media.smart.com/en-INT/261630-smart-5-claims-six-major-awards-in-global-launch-year/", "foto": "там же", "nomer": "закрыт"},
+  "jetour-t2": {"stranitsa": "https://www.jetourglobal.com/T2", "foto": "там же", "nomer": "нет, табличка «T2»"},
+  "byd-seagull": {"stranitsa": "https://www.byd.com/mx/car/dolphin-mini", "foto": "там же", "nomer": "нет, табличка с названием модели"}
+}
