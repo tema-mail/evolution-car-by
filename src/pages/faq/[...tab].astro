@@ -1,0 +1,269 @@
+---
+// /faq/ и /faq/usa|china|korea|europa/ – вопросы и ответы (10.12.2026, вторая версия).
+// Вкладки – отдельные страницы, как у главного конкурента: каждая со своей разметкой
+// FAQPage и своим запросом («пригон авто из Китая вопросы»). Тексты – content/faq.ts.
+// Ответы лежат в HTML (details), робот и нейросеть видят их без клика.
+import '../../styles/theme-v1.css';
+import '../../styles/islands.css';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/v1/Header.astro';
+import Footer from '../../components/v1/Footer.astro';
+import Breadcrumbs from '../../components/v1/Breadcrumbs.astro';
+import FaqFlag from '../../components/v1/FaqFlag.astro';
+import ModalHost from '../../components/islands/ModalHost';
+import LeadForm from '../../components/islands/LeadForm';
+import { faqTabs, faqMeta, tabPath, tabQuestions, faqLdText, type FaqTab } from '../../content/faq';
+import { breadcrumbsLd, abs } from '../../lib/seo';
+import { site } from '../../content/site';
+import { quiz, finalOffer } from '../../content/home';
+
+export function getStaticPaths() {
+  return faqTabs.map((t) => ({ params: { tab: t.slug || undefined }, props: { t } }));
+}
+
+const { t } = Astro.props as { t: FaqTab };
+const path = tabPath(t);
+const url = abs(path);
+
+const crumbs = [
+  { name: 'Главная', href: '/' },
+  { name: 'Вопросы и ответы', href: '/faq/' },
+  ...(t.slug ? [{ name: t.label, href: path }] : []),
+];
+
+const questions = tabQuestions(t);
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  url,
+  name: t.h1,
+  inLanguage: 'ru-BY',
+  dateModified: faqMeta.updated,
+  about: { '@type': 'Organization', name: site.brand, legalName: site.company, url: abs('/') },
+  mainEntity: questions.map((it) => ({
+    '@type': 'Question',
+    '@id': `${url}#${it.id}`,
+    name: it.q,
+    acceptedAnswer: { '@type': 'Answer', text: faqLdText(it) },
+  })),
+};
+---
+
+<BaseLayout
+  theme="v1"
+  title={t.seoTitle}
+  description={t.seoDescription}
+  canonical={url}
+  ogImage={`/img/og/${t.slug ? `faq-${t.slug}` : 'faq'}.jpg`}
+  ogImageAlt={`${t.h1} – Evolution Car, Минск`}
+  ogImageSize={[1200, 630]}
+  jsonLd={[breadcrumbsLd(crumbs), faqLd]}
+>
+  <Header />
+  <Breadcrumbs crumbs={crumbs} />
+
+  <main class="faqp">
+    <div class="container faqp__in">
+      <header class="hero">
+        <h1>{t.h1}</h1>
+        <p class="hero__lead">{t.lead}</p>
+        <p class="hero__meta">Обновлено <time datetime={faqMeta.updated}>{faqMeta.updatedText}</time></p>
+      </header>
+
+      <nav class="ftabs" aria-label="Направления">
+        {faqTabs.map((x) => (
+          <a
+            class={x.slug === t.slug ? 'ftabs__a is-active' : 'ftabs__a'}
+            href={tabPath(x)}
+            aria-current={x.slug === t.slug ? 'page' : undefined}
+          >{x.flag && <FaqFlag code={x.flag} />}{x.label}</a>
+        ))}
+      </nav>
+
+      {t.groups.map((g) => (
+        <section class="fg">
+          <h2 class="fg__title">{g.title}</h2>
+          <div class={g.steps ? 'acc acc--steps' : 'acc'}>
+            {g.items.map((it, i) => (
+              <details class="acc__item" id={it.id}>
+                <summary class="acc__q">
+                  {g.steps && <span class="acc__n">{i + 1}</span>}
+                  <h3 class="acc__h">{it.q}</h3>
+                  <span class="acc__ic" aria-hidden="true"></span>
+                </summary>
+                <div class="acc__body">
+                  <p>{it.a}</p>
+                  {it.list && <ul class="acc__list">{it.list.map((li) => <li>{li}</li>)}</ul>}
+                  {it.table && (
+                    <div class="tw">
+                      <table class="tbl">
+                        <thead><tr>{it.table.head.map((h) => <th>{h}</th>)}</tr></thead>
+                        <tbody>
+                          {it.table.rows.map((r) => (
+                            <tr>{r.map((c, ci) => <td class={ci === 1 ? 'tbl__hl' : ''}>{c}</td>)}</tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {it.links && (
+                    <p class="acc__more">
+                      Подробнее: {it.links.map((l, li) => <>{li > 0 && ' · '}<a href={l.href}>{l.label}</a></>)}
+                    </p>
+                  )}
+                  {it.src && (
+                    <p class="acc__src">
+                      Источник: {it.src.map((l, li) => (
+                        <>{li > 0 && ', '}<a href={l.href} target="_blank" rel="noopener">{l.label}</a></>
+                      ))}
+                    </p>
+                  )}
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <section class="ask" id="request">
+        <div class="ask__text">
+          <h2 class="ask__title">Остались вопросы?</h2>
+          <p>
+            Напишите модель и страну – менеджер Evolution Car ответит и пришлёт бесплатный расчёт под ключ
+            по строкам: машина, доставка, пошлина, сбор, оформление.
+          </p>
+          <p class="ask__contacts">
+            <a href={site.phoneHref}>{site.phonePlain}</a> · {site.address} · {site.hoursShowroom}
+          </p>
+        </div>
+        <LeadForm
+          client:visible
+          namePlaceholder={finalOffer.namePlaceholder}
+          phonePlaceholder={finalOffer.phonePlaceholder}
+          cta={finalOffer.cta}
+          consent={finalOffer.consent}
+          success={finalOffer.success}
+          source={`Страница: вопросы и ответы – ${t.label}`}
+        />
+      </section>
+    </div>
+  </main>
+
+  <Footer />
+  <ModalHost
+    client:idle
+    quizTitle={quiz.title}
+    quizSteps={quiz.steps}
+    contactQuestion={quiz.contactStep.q}
+    channels={quiz.contactStep.channels}
+    consent={finalOffer.consent}
+    success={finalOffer.success}
+    videoPoster="/img/unsplash/service.jpg"
+  />
+</BaseLayout>
+
+<script>
+  // Открыть ответ по якорю (/faq/china/#china-srok) и прокрутить к нему.
+  const openHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id ? document.getElementById(id) : null;
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  };
+  openHash();
+  window.addEventListener('hashchange', openHash);
+</script>
+
+<style>
+  .faqp { padding-block: clamp(1.25rem, 1rem + 1.5vw, 2.25rem) clamp(3rem, 2rem + 4vw, 5rem); }
+  .faqp__in { max-width: 58rem; }
+
+  .hero h1 { font-size: clamp(1.875rem, 1.3rem + 2.4vw, 3rem); line-height: 1.1; }
+  .hero__lead { color: var(--c-text-2); font-size: 1.0625rem; line-height: 1.55; margin-top: 1rem; max-width: 56ch; }
+  .hero__meta { color: var(--c-text-3); font-size: .8125rem; margin-top: .75rem; }
+
+  /* Вкладки направлений */
+  /* в две строки на телефоне, а не прокруткой: иначе «Корея» и «Европа» уходят за край */
+  .ftabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
+  .ftabs__a {
+    flex: none; padding: .75rem 1.25rem; border-radius: var(--r-pill);
+    border: 1px solid var(--c-line-strong); color: var(--c-text-2);
+    font-size: .9375rem; font-weight: 500; text-decoration: none; white-space: nowrap;
+    transition: border-color .2s var(--ease), color .2s var(--ease), background .2s var(--ease);
+  }
+  .ftabs__a { display: inline-flex; align-items: center; gap: .5rem; }
+  .ftabs__a:hover { border-color: var(--c-accent); color: var(--c-text); }
+  .ftabs__a.is-active { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
+
+  /* Группа вопросов */
+  .fg { margin-top: clamp(2.25rem, 1.75rem + 2vw, 3.25rem); }
+  .fg__title { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.625rem); margin-bottom: .75rem; }
+
+  .acc { border-top: 1px solid var(--c-line); }
+  .acc__item { border-bottom: 1px solid var(--c-line); scroll-margin-top: calc(var(--header-h, 92px) + 1rem); }
+  .acc__q {
+    display: flex; align-items: center; gap: 1rem; cursor: pointer; list-style: none;
+    padding: 1.125rem 0;
+  }
+  .acc__q::-webkit-details-marker { display: none; }
+  .acc__h {
+    flex: 1; margin: 0; font-family: var(--font-display); font-weight: 500; text-transform: none; letter-spacing: 0;
+    font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); line-height: 1.4; color: var(--c-text);
+    transition: color .2s var(--ease);
+  }
+  .acc__q:hover .acc__h { color: var(--c-accent); }
+  .acc__item[open] .acc__h { color: var(--c-accent); }
+
+  /* плюс → минус */
+  .acc__ic { flex: none; position: relative; width: 1.25rem; height: 1.25rem; }
+  .acc__ic::before, .acc__ic::after {
+    content: ''; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; border-radius: 2px;
+    background: var(--c-text-2); translate: -50% -50%; transition: rotate .25s var(--ease), background .2s var(--ease);
+  }
+  .acc__ic::after { rotate: 90deg; }
+  .acc__item[open] .acc__ic::after { rotate: 0deg; }
+  .acc__item[open] .acc__ic::before, .acc__item[open] .acc__ic::after { background: var(--c-accent); }
+
+  /* шаги «Путь клиента» */
+  .acc__n {
+    flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid var(--c-line-strong); color: var(--c-text-2); font-size: .8125rem; font-weight: 600;
+  }
+  .acc__item[open] .acc__n { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
+  .acc--steps .acc__body { padding-left: 2.75rem; }
+
+  .acc__body { display: grid; gap: .875rem; padding: 0 2.25rem 1.375rem 0; color: var(--c-text-2); line-height: 1.65; }
+  .acc__list { display: grid; gap: .375rem; }
+  .acc__list li { position: relative; padding-left: 1.25rem; font-size: .9375rem; line-height: 1.5; }
+  .acc__list li::before { content: ''; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c-accent); }
+  .acc__more, .acc__src { font-size: .875rem; color: var(--c-text-3); line-height: 1.5; }
+  .acc__more a { color: var(--c-accent); text-decoration: none; }
+  .acc__more a:hover { text-decoration: underline; }
+  .acc__src a { color: var(--c-text-3); text-decoration: underline; text-underline-offset: 2px; }
+
+  .tw { overflow-x: auto; border: 1px solid var(--c-line); border-radius: 12px; background: var(--c-bg-alt); }
+  .tbl { border-collapse: collapse; width: 100%; min-width: 480px; font-size: .9rem; }
+  .tbl th, .tbl td { text-align: left; padding: .7rem 1rem; border-bottom: 1px solid var(--c-line); vertical-align: top; }
+  .tbl th { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--c-text-3); font-weight: 400; }
+  .tbl tbody tr:last-child td { border-bottom: 0; }
+  .tbl td:first-child { color: var(--c-text); white-space: nowrap; }
+  .tbl__hl { color: var(--c-accent) !important; }
+
+  /* Остались вопросы */
+  .ask {
+    margin-top: clamp(3rem, 2.25rem + 3vw, 4.5rem); padding: clamp(1.5rem, 1rem + 2.5vw, 2.75rem);
+    background: var(--c-bg-alt); border: 1px solid var(--c-line); border-radius: var(--r-card);
+    display: grid; gap: 1.75rem; align-items: center;
+  }
+  @media (min-width: 900px) { .ask { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: 3rem; } }
+  .ask__title { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); }
+  .ask__text p { color: var(--c-text-3); font-size: .9375rem; margin-top: .875rem; max-width: 52ch; }
+  .ask__text .ask__contacts { color: var(--c-text-2); font-size: .875rem; }
+  .ask__contacts a { color: var(--c-accent); }
+
+  @media (max-width: 600px) {
+    .ftabs__a { padding: .625rem 1rem; font-size: .875rem; }
+    .acc__body { padding-right: 0; }
+    .acc--steps .acc__body { padding-left: 0; }
+  }
+</style>

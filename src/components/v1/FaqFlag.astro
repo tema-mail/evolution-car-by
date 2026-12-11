@@ -1,0 +1,66 @@
+---
+// Флаг страны во вкладках /faq/ – SVG, а не эмодзи: Windows показывает эмодзи-флаги буквами (US, CN…).
+interface Props { code: 'us' | 'cn' | 'kr' | 'eu' }
+const { code } = Astro.props;
+const star = (cx: number, cy: number, r: number) => {
+  const p: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const rr = i % 2 ? r * 0.4 : r;
+    p.push(`${(cx + rr * Math.cos(a)).toFixed(2)},${(cy + rr * Math.sin(a)).toFixed(2)}`);
+  }
+  return p.join(' ');
+};
+const euStars = Array.from({ length: 12 }, (_, i) => {
+  const a = (i * Math.PI) / 6;
+  return star(15 + 6 * Math.sin(a), 10 - 6 * Math.cos(a), 1.3);
+});
+---
+<svg class="flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true" focusable="false">
+  {code === 'us' && (
+    <>
+      <rect width="30" height="20" fill="#fff" />
+      {[0, 2, 4, 6, 8, 10, 12].map((i) => <rect y={(i * 20) / 13} width="30" height={20 / 13} fill="#b22234" />)}
+      <rect width="13" height={(7 * 20) / 13} fill="#3c3b6e" />
+      {[[2.2, 2], [6.5, 2], [10.8, 2], [4.3, 4.6], [8.6, 4.6], [2.2, 7.2], [6.5, 7.2], [10.8, 7.2], [4.3, 9.8], [8.6, 9.8]].map(([x, y]) => (
+        <circle cx={x} cy={y} r=".7" fill="#fff" />
+      ))}
+    </>
+  )}
+  {code === 'cn' && (
+    <>
+      <rect width="30" height="20" fill="#de2910" />
+      <polygon points={star(5, 5, 3)} fill="#ffde00" />
+      <polygon points={star(10, 2, 1)} fill="#ffde00" />
+      <polygon points={star(12, 4, 1)} fill="#ffde00" />
+      <polygon points={star(12, 7, 1)} fill="#ffde00" />
+      <polygon points={star(10, 9, 1)} fill="#ffde00" />
+    </>
+  )}
+  {code === 'kr' && (
+    <>
+      <rect width="30" height="20" fill="#fff" />
+      <g transform="translate(15 10) rotate(33.7)">
+        <path d="M-5 0a5 5 0 0 1 10 0z" fill="#cd2e3a" />
+        <path d="M-5 0a5 5 0 0 0 10 0z" fill="#0047a0" />
+        <circle cx="-2.5" r="2.5" fill="#cd2e3a" />
+        <circle cx="2.5" r="2.5" fill="#0047a0" />
+      </g>
+      <g fill="#000">
+        <g transform="translate(15 10) rotate(-56.3) translate(0 -8.2)"><rect x="-2.5" y="-1.6" width="5" height=".7" /><rect x="-2.5" y="-.35" width="5" height=".7" /><rect x="-2.5" y=".9" width="5" height=".7" /></g>
+        <g transform="translate(15 10) rotate(56.3) translate(0 -8.2)"><rect x="-2.5" y="-1.6" width="5" height=".7" /><rect x="-2.5" y="-.35" width="2.1" height=".7" /><rect x=".4" y="-.35" width="2.1" height=".7" /><rect x="-2.5" y=".9" width="5" height=".7" /></g>
+        <g transform="translate(15 10) rotate(123.7) translate(0 -8.2)"><rect x="-2.5" y="-1.6" width="2.1" height=".7" /><rect x=".4" y="-1.6" width="2.1" height=".7" /><rect x="-2.5" y="-.35" width="5" height=".7" /><rect x="-2.5" y=".9" width="2.1" height=".7" /><rect x=".4" y=".9" width="2.1" height=".7" /></g>
+        <g transform="translate(15 10) rotate(-123.7) translate(0 -8.2)"><rect x="-2.5" y="-1.6" width="2.1" height=".7" /><rect x=".4" y="-1.6" width="2.1" height=".7" /><rect x="-2.5" y="-.35" width="2.1" height=".7" /><rect x=".4" y="-.35" width="2.1" height=".7" /><rect x="-2.5" y=".9" width="2.1" height=".7" /><rect x=".4" y=".9" width="2.1" height=".7" /></g>
+      </g>
+    </>
+  )}
+  {code === 'eu' && (
+    <>
+      <rect width="30" height="20" fill="#003399" />
+      {euStars.map((p) => <polygon points={p} fill="#ffcc00" />)}
+    </>
+  )}
+</svg>
+<style>
+  .flag { flex: none; display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+</style>

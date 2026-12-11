@@ -16,8 +16,13 @@ const paths = [
   '/dlya-taksoparkov/',
   '/partneram/',
   ...directions.map((d) => `/${d.slug}/`),
-    '/dostavka-i-rastamozhka/',
+  '/dostavka-i-rastamozhka/',
   '/servis/',
+  '/faq/',
+  '/faq/usa/',
+  '/faq/china/',
+  '/faq/korea/',
+  '/faq/europa/',
   ...cities.map((c) => `/${c.slug}/`),
   // Сохранённый адрес самой сильной страницы сайта: 1 207 кликов
   // и позиция 7,8. В карту сайта не попадал, потому что собирается
