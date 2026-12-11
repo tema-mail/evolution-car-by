@@ -13,8 +13,8 @@ from dannye import D as D1
 from dannye2 import D as D2
 from dannye3 import D as D3
 
-# Топ-20 спроса Минска без Haval Jolion (19)
-TOP = ['gmc-terrain-2024', 'geely-ex2', 'geely-atlas', 'geely-ex5', 'geely-emgrand', 'chevrolet-equinox-2024',
+# Топ-20 спроса Минска без Haval Jolion и без дублей (16)
+TOP = ['gmc-terrain-2024', 'geely-emgrand', 'chevrolet-equinox-2024',
        'audi-a6', 'toyota-corolla', 'dongfeng-vigo', 'volkswagen-passat', 'bmw-x3-g45', 'hyundai-santa-fe-mx5',
        'nissan-qashqai', 'dongfeng-nammi-box', 'peugeot-5008', 'geely-cityray', 'nissan-rogue',
        'toyota-rav4-2025', 'peugeot-3008']
@@ -22,6 +22,19 @@ TOP = ['gmc-terrain-2024', 'geely-ex2', 'geely-atlas', 'geely-ex5', 'geely-emgra
 KITAY = ['dongfeng-mage', 'toyota-land-cruiser', 'smart-3', 'nissan-n7', 'zeekr-8x', 'smart-5',
          'voyah-courage', 'jetour-t2', 'byd-seagull']
 V_BOY = TOP + KITAY
+
+# ПРАВИЛО АРТЁМА 11.12.2026: дубли не ставим. Если машина уже есть на сайте (та же машина, та же
+# страна, тоже новая, а не с пробегом) – вторую карточку не делаем; под другое название можно
+# статью, но не карточку. Здесь – новая карточка: та, что уже стоит на сайте.
+# 11.12 три таких карточки ушли в бой и были сняты в тот же день.
+DUBLI = {
+    'geely-ex2': 'geely-xingyuan',      # EX2 – экспортное имя Xingyuan
+    'geely-atlas': 'geely-boyue-l',     # новый Atlas – экспортное имя Boyue L
+    'geely-ex5': 'geely-galaxy-e5',     # EX5 – экспортное имя Galaxy E5
+}
+zapret = [s for s in V_BOY if s in DUBLI]
+if zapret:
+    print('ДУБЛИ в V_BOY – на сайте эти машины уже есть:', {s: DUBLI[s] for s in zapret}); sys.exit(1)
 
 HERE = os.path.dirname(__file__)
 CARS = os.path.join(HERE, '..', '..', 'src/content/cars.json')
@@ -39,6 +52,17 @@ zhdut = [c for s, c in vse.items() if s not in V_BOY]
 json.dump(osnova + v_boy, open(CARS, 'w'), ensure_ascii=False, indent=2)
 json.dump(zhdut, open(ZHDUT, 'w'), ensure_ascii=False, indent=2)
 print(f'в каталоге {len(osnova) + len(v_boy)}: прежних {len(osnova)}, новых на сайт {len(v_boy)}; ждут {len(zhdut)}')
+# Похожие по названию: одна модель в прежних и новых карточках – решает человек (поколение, пробег, страна).
+import re
+def klyuch(c):
+    m = c['slug'][len(re.sub(r'[^a-z0-9]+', '-', c['brand'].lower()).strip('-')) + 1:]
+    return c['brand'], re.sub(r'-(20\d\d|g\d\d|mx5|tm|nx4|s650|\d)$', '', m)
+stare = {}
+for c in osnova:
+    stare.setdefault(klyuch(c), []).append(c['slug'])
+for c in v_boy:
+    if klyuch(c) in stare:
+        print(f"ПОХОЖИЕ: {c['slug']} и уже стоящая {stare[klyuch(c)]} – проверь, не дубль ли")
 net = [s for s in V_BOY if s not in vse]
 if net:
     print('НЕТ карточки для:', net); sys.exit(1)

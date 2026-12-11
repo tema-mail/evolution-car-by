@@ -1886,5 +1886,147 @@
     "countries": [
       "europe"
     ]
+  },
+  {
+    "slug": "geely-ex2",
+    "brand": "Geely",
+    "title": "Geely EX2",
+    "country": "china",
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-ex2.webp",
+    "description": "Небольшой электромобиль для города: удобно парковать, дёшево заряжать. Evolution Car возит автомобили из Китая и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный хэтчбек"
+      },
+      {
+        "label": "Кузов",
+        "value": "Хэтчбек"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Электро"
+      },
+      {
+        "label": "Запас хода",
+        "value": "345 км (WLTP)"
+      },
+      {
+        "label": "Привод",
+        "value": "Задний"
+      }
+    ],
+    "countries": [
+      "china"
+    ]
+  },
+  {
+    "slug": "geely-atlas",
+    "brand": "Geely",
+    "title": "Geely Atlas",
+    "country": "china",
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-atlas.webp",
+    "description": "Новое поколение Atlas: просторный семейный кроссовер с богатым оснащением китайских версий. Evolution Car возит автомобили из Китая и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин, турбо"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "1,5 или 2,0 л"
+      },
+      {
+        "label": "Мощность",
+        "value": "147 л.с. (1,5 л) или 200 л.с. (2,0 л)"
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Робот 7DCT (1,5 л) или 8-ступенчатый автомат (2,0 л)"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний (1,5 л) или полный (2,0 л)"
+      }
+    ],
+    "countries": [
+      "china"
+    ]
+  },
+  {
+    "slug": "geely-ex5",
+    "brand": "Geely",
+    "title": "Geely EX5",
+    "country": "china",
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-ex5.webp",
+    "description": "Электрический кроссовер на каждый день: тихий, с большим экраном и запасом хода на поездки между городами. Evolution Car возит автомобили из Китая и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Компактный кроссовер"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Электро"
+      },
+      {
+        "label": "Мощность",
+        "value": "218 л.с. (160 кВт)"
+      },
+      {
+        "label": "Батарея",
+        "value": "60 кВт·ч"
+      },
+      {
+        "label": "Запас хода",
+        "value": "495 км (NEDC)"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний"
+      }
+    ],
+    "countries": [
+      "china"
+    ]
   }
 ]
