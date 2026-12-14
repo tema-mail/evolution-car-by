@@ -9,6 +9,7 @@ __pycache__/
 # Отчёты кабинета и ключи сборщика – коммерческие данные, в публичный репозиторий не кладём
 analytics/out/
 analytics/secrets/
+analytics/.ev-work/
 .claude/settings.local.json
 
 # промежуточные файлы генерации картинок карточек (большие PNG и логи Codex)

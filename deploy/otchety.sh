@@ -32,6 +32,11 @@ if [[ "$MODE" == "serp" ]]; then
 else
   .venv/bin/python collect.py "$MODE"
 fi
+# «Метрика и каналы» – кодом эталона EV (Артём 14.12.2026: «у нас стандарт же есть»): out/metrika-ev.json.
+# Сбой не валит остальные отчёты: прежний итог остаётся на хостинге, причина – в выводе и в last_error.
+if [[ "$MODE" == "daily" || "$MODE" == "metrika" ]]; then
+  .venv/bin/python metrika_ev.py || echo "Метрика (EV): сбор не удался – на хостинге остаётся прежний итог" >&2
+fi
 
 cd "$HERE"
 echo "везу отчёты на хостинг"
@@ -56,5 +61,5 @@ for try in 1 2 3; do
 done
 
 echo "проверяю, что кабинет их видит"
-eval "$SSH_CMD $SSH_LOGIN@$SSH_HOST 'for n in metrika positions; do test -r ~/data/reports/\$n.json && echo \"   \$n: есть\" || echo \"   \$n: НЕТ\"; done'"
+eval "$SSH_CMD $SSH_LOGIN@$SSH_HOST 'for n in metrika metrika-ev positions; do test -r ~/data/reports/\$n.json && echo \"   \$n: есть\" || echo \"   \$n: НЕТ\"; done'"
 echo "готово"

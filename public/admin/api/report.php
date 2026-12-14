@@ -17,7 +17,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
-const ALLOWED = ['metrika', 'positions', 'recommendations'];
+const ALLOWED = ['metrika', 'metrika-ev', 'positions', 'recommendations'];
 
 function home(): string
 {
