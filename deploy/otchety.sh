@@ -40,7 +40,12 @@ SSH_CMD="ssh -J claude-vps -i $KEY -o ConnectTimeout=30"
 # hoster.by через claude-vps иногда не отвечает («timed out during banner exchange», 14.12.2026),
 # а частые соединения подряд его защита (Imunify) считает атакой и закрывает адрес claude-vps целиком –
 # поэтому два соединения на запуск (заливка с mkdir внутри + одна проверка) и повтор через 5 минут.
+# Сервер-прыжок: DEPLOY_JUMP, иначе claude-vps, а вторая попытка – через firstvds-msk
+# (если hoster.by закрыл один адрес, второй обычно открыт).
+JUMPS=("${DEPLOY_JUMP:-claude-vps}" firstvds-msk "${DEPLOY_JUMP:-claude-vps}")
 for try in 1 2 3; do
+  [[ "${DEPLOY_DIRECT:-}" == "1" ]] || SSH_CMD="ssh -J ${JUMPS[$try]} -i $KEY -o ConnectTimeout=30"
+  echo "   попытка $try через ${JUMPS[$try]}"
   if rsync -az -e "$SSH_CMD" --rsync-path="mkdir -p ~/data/reports && rsync" \
        --include='*.json' --exclude='months/' --exclude='serp/' \
        "$HERE/analytics/out/" "$SSH_LOGIN@$SSH_HOST:~/data/reports/"; then

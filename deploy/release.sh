@@ -30,11 +30,15 @@ export PUBLIC_SITE_URL="${PUBLIC_SITE_URL:-https://evolutioncar.by}"
 # (ветки prod, karty-kitay, chernaya-pyatnica живут параллельно). Каждая
 # выкладка кладёт на сайт build-commit.txt; если коммита с боевого нет в
 # собираемой версии – значит, мы затрём чужую работу, и заливки не будет.
-echo "0/4 сверка с боевым"
+# Сверка и проверки – через тот же сервер, что и заливка: 14.12.2026 hoster.by закрыл адрес claude-vps,
+# заливка шла через DEPLOY_JUMP=firstvds-msk, а проверки по-прежнему ходили на claude-vps и молча
+# пропускали сверку с боевым.
+CHECK_HOST="${DEPLOY_JUMP:-claude-vps}"
+echo "0/4 сверка с боевым (через $CHECK_HOST)"
 if [[ "${DEPLOY_DIRECT:-}" == "1" ]]; then
   zhivoy=$(curl -s --max-time 20 "$PUBLIC_SITE_URL/build-commit.txt" 2>/dev/null || true)
 else
-  zhivoy=$(ssh -o ConnectTimeout=25 claude-vps "curl -s --max-time 20 '$PUBLIC_SITE_URL/build-commit.txt'" 2>/dev/null || true)
+  zhivoy=$(ssh -o ConnectTimeout=25 "$CHECK_HOST" "curl -s --max-time 20 '$PUBLIC_SITE_URL/build-commit.txt'" 2>/dev/null || true)
 fi
 zhivoy=$(print -r -- "$zhivoy" | head -1 | tr -dc '0-9a-f' | cut -c1-40)
 if [[ ${#zhivoy} -eq 40 ]]; then
@@ -73,7 +77,7 @@ echo "4/4 проверка живого сайта"
 # отдавать старое или кабинет оказаться открытым. С мака hoster.by не всегда
 # доступен (Imunify), поэтому запросы идут с claude-vps.
 check() {
-  ssh -o ConnectTimeout=25 claude-vps \
+  ssh -o ConnectTimeout=25 "$CHECK_HOST" \
     "curl -s -o /dev/null -w '%{http_code}' --max-time 20 '$1'" 2>/dev/null
 }
 main_code=$(check "https://evolutioncar.by/")
@@ -85,7 +89,7 @@ echo "   главная: $main_code, кабинет без пароля: $admin_
 # Коды не видят чужой домен: зеркало в canonical и sitemap тоже отвечает 200.
 SITE_HOST="https://evolutioncar.by"
 page() {
-  ssh -o ConnectTimeout=25 claude-vps "curl -s --max-time 25 '$1'" 2>/dev/null
+  ssh -o ConnectTimeout=25 "$CHECK_HOST" "curl -s --max-time 25 '$1'" 2>/dev/null
 }
 proverit_domen() {  # главная и sitemap: только боевой домен
   local glavnaya="$1" karta="$2"
