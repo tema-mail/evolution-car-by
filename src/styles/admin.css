@@ -316,3 +316,10 @@ details.pcat[open] .caret{transform:rotate(90deg)}
 .lc-ask__btns{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:18px}
 @media(max-width:560px){.lc-row{flex-direction:column;gap:2px}.lc-row>span:first-child{flex:none;font-size:12px}
  .lc-ask__btns{flex-direction:column;align-items:stretch}.lc-ask__btns button{width:100%;justify-content:center}}
+/* Период заявок (14.12.2026): выбор пресета, свои даты, ссылка «за всё время» */
+.tools select.lb-period{min-width:170px}
+.lb-dates{display:inline-flex;gap:6px;align-items:center}
+.lb-dates input{height:36px;padding:0 10px;border:1px solid #d9dedc;border-radius:8px;font:inherit;font-size:13px;background:#fff}
+.btn.is-off{opacity:.45;pointer-events:none}
+.lb-link{border:0;background:none;padding:0;font:inherit;color:#1c201f;text-decoration:underline;cursor:pointer}
+@media (max-width:600px){.lb-dates input{font-size:16px}.tools select.lb-period{min-width:0;flex:1}}

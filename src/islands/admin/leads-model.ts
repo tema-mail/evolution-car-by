@@ -108,6 +108,45 @@ export function fromServer(r: any): Lead {
   };
 }
 
+/* Период – по дню заявки в Минске (UTC+3 круглый год), границы включительно. Владелец 14.12.2026:
+   «добавь период выгрузки в CSV… и когда списком стоят заявки, тоже период, за который показывают». */
+export type PeriodKey = 'all' | 'today' | 'yesterday' | 'd7' | 'd30' | 'month' | 'prev' | 'custom';
+export interface Period { key: PeriodKey; from: string; to: string }
+export const PERIOD_TITLE: Record<PeriodKey, string> = {
+  all: 'Всё время', today: 'Сегодня', yesterday: 'Вчера', d7: 'Последние 7 дней', d30: 'Последние 30 дней',
+  month: 'Этот месяц', prev: 'Прошлый месяц', custom: 'Свои даты',
+};
+/** ISO-время → день в Минске «ГГГГ-ММ-ДД». */
+export const minskDay = (s: string | Date) => new Date(s).toLocaleDateString('sv-SE', { timeZone: TZ });
+const shift = (day: string, n: number) => { const d = new Date(day + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+
+/** Пресет → даты от–до. Для «Свои даты» и «Всё время» даты берутся из custom (пустые – без границы). */
+export function periodOf(key: PeriodKey, now: Date = new Date(), custom: { from: string; to: string } = { from: '', to: '' }): Period {
+  const t = minskDay(now);
+  const m1 = t.slice(0, 8) + '01';
+  switch (key) {
+    case 'today': return { key, from: t, to: t };
+    case 'yesterday': return { key, from: shift(t, -1), to: shift(t, -1) };
+    case 'd7': return { key, from: shift(t, -6), to: t };
+    case 'd30': return { key, from: shift(t, -29), to: t };
+    case 'month': return { key, from: m1, to: t };
+    case 'prev': { const end = shift(m1, -1); return { key, from: end.slice(0, 8) + '01', to: end }; }
+    case 'custom': {
+      const [a, b] = [custom.from, custom.to];
+      return a && b && a > b ? { key, from: b, to: a } : { key, from: a, to: b };
+    }
+    default: return { key: 'all', from: '', to: '' };
+  }
+}
+export const inPeriod = (l: Lead, p: Period) => { const d = minskDay(l.createdAt); return (!p.from || d >= p.from) && (!p.to || d <= p.to); };
+const ruDay = (d: string) => d.split('-').reverse().join('.');
+/** «01.12.2026–14.12.2026», «14.12.2026», «с 01.12.2026», «по 14.12.2026», «всё время». */
+export function periodLabel(p: Period): string {
+  if (!p.from && !p.to) return 'всё время';
+  if (p.from && p.to) return p.from === p.to ? ruDay(p.from) : `${ruDay(p.from)}–${ruDay(p.to)}`;
+  return p.from ? `с ${ruDay(p.from)}` : `по ${ruDay(p.to)}`;
+}
+
 /** Выгрузка всех заявок, архив тоже (как у EV export_csv). Собирается в браузере после входа – открытых файлов нет. */
 export function leadsCsv(rows: Lead[]): string {
   const q = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;

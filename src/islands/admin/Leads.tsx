@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import LeadCard from './LeadCard';
-import { type Action, type Lead, type Stage, STAGES, STAGE_TITLE, dtShort, fromServer, goods, leadsCsv, send, sum, usd } from './leads-model';
+import { type Action, type Lead, type PeriodKey, type Stage, PERIOD_TITLE, STAGES, STAGE_TITLE, dtShort, fromServer, goods, inPeriod, leadsCsv, minskDay, periodLabel, periodOf, send, sum, usd } from './leads-model';
 
 /* «Заявки» – перенос раздела EV (admin.py list_page/board_page, admin_bulk.py; в TEYES – seo_admin/ev/leads_view.py)
    на стек кабинета Evolution: остров Preact + public/admin/api/leads.php (данные – leads-lib.php).
@@ -114,6 +114,9 @@ export default function Leads({ sample }: { sample: any[] }) {
   const [{ view, open }, setRoute] = useState<{ view: View; open: string }>({ view: 'board', open: '' });
   const [q, setQ] = useState('');
   const [ch, setCh] = useState('');
+  // Период – на доске, в списке, в архиве и в выгрузке CSV (владелец 14.12.2026).
+  const [pk, setPk] = useState<PeriodKey>('all');
+  const [own, setOwn] = useState({ from: '', to: '' });
   const [sel, setSel] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
@@ -151,8 +154,10 @@ export default function Leads({ sample }: { sample: any[] }) {
 
   if (load === 'loading') return <p class="muted" style="padding:28px">Загружаем заявки…</p>;
 
+  const period = periodOf(pk, new Date(), own);
+  const inP = data.filter((l) => inPeriod(l, period));
   const needle = q.trim().toLowerCase();
-  const match = (l: Lead) => (!ch || l.channel === ch) && (!needle || [l.id, l.name, l.phone, l.form, goods(l), l.channel, l.campaign].join(' ').toLowerCase().includes(needle));
+  const match = (l: Lead) => inPeriod(l, period) && (!ch || l.channel === ch) && (!needle || [l.id, l.name, l.phone, l.form, goods(l), l.channel, l.campaign].join(' ').toLowerCase().includes(needle));
   const active = data.filter((l) => !l.archivedAt);
   const archived = data.filter((l) => l.archivedAt).sort((a, b) => b.archivedAt.localeCompare(a.archivedAt));
   const channels = [...new Set(data.map((l) => l.channel))].sort();
@@ -182,11 +187,28 @@ export default function Leads({ sample }: { sample: any[] }) {
         {!card && <>
           <input type="search" placeholder="Имя, телефон, канал, №" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />
           <select value={ch} onChange={(e) => setCh((e.target as HTMLSelectElement).value)} aria-label="Канал">
-            <option value="">Все каналы</option>{channels.map((c) => <option value={c}>{c} · {data.filter((l) => l.channel === c).length}</option>)}
+            <option value="">Все каналы</option>{channels.map((c) => <option value={c}>{c} · {inP.filter((l) => l.channel === c).length}</option>)}
           </select>
         </>}
-        <a class="btn" href={leadsCsv(leads)} download="Evolution Car – заявки с каналами.csv">⇩ CSV с каналами</a>
+        <select class="lb-period" value={pk} onChange={(e) => {
+          const k = (e.target as HTMLSelectElement).value as PeriodKey;
+          // «Свои даты» открываются с текущего выбора, чтобы не начинать с пустых полей.
+          if (k === 'custom' && !own.from && !own.to) { const p = periodOf(pk === 'all' ? 'd30' : pk); setOwn({ from: p.from, to: p.to }); }
+          setPk(k);
+        }} aria-label="Период">
+          {(Object.keys(PERIOD_TITLE) as PeriodKey[]).map((k) => <option value={k}>{PERIOD_TITLE[k]}</option>)}
+        </select>
+        {pk === 'custom' && <span class="lb-dates">
+          <input type="date" aria-label="С какого дня" value={own.from} max={minskDay(new Date())} onInput={(e) => setOwn({ ...own, from: (e.target as HTMLInputElement).value })} />
+          <span class="muted">–</span>
+          <input type="date" aria-label="По какой день" value={own.to} max={minskDay(new Date())} onInput={(e) => setOwn({ ...own, to: (e.target as HTMLInputElement).value })} />
+        </span>}
+        <a class={'btn' + (load === 'ok' && !leads.filter((l) => inPeriod(l, period)).length ? ' is-off' : '')}
+          href={leadsCsv(leads.filter((l) => inPeriod(l, period)))}
+          download={`Evolution Car – заявки с каналами, ${periodLabel(period)}.csv`}
+          title={`Все заявки за ${periodLabel(period)}, архив тоже, без учёта поиска и канала`}>⇩ CSV за период</a>
       </div>
+      {pk !== 'all' && !card && <p class="lb-hint">За {periodLabel(period)}: {inP.length === 0 ? 'заявок нет' : `заявок ${inP.length} из ${data.length}`}{inP.length > 0 && inP.some((l) => l.archivedAt) ? `, из них в архиве ${inP.filter((l) => l.archivedAt).length}` : ''}. <button class="lb-link" onClick={() => setPk('all')}>Показать за всё время</button></p>}
       {err && <p class="demo-note lb-err">{err}</p>}
 
       {open && !card && <p class="demo-note">Заявка № {open} не найдена – возможно, её удалили. <a href="#view=board">К доске</a></p>}
