@@ -174,3 +174,17 @@
   .mx .ch .delta { grid-row: auto; }
   .mx .ch .h.hd { text-align: right; }
 }
+
+/* Целевые действия (14.12.2026, эталон TEYES #actions): живые цифры, каналы × виды, раскрывающийся разбор */
+.mx .acts { scroll-margin-top: 70px; }
+.mx .acts-live { margin: 0 0 12px; padding: 10px 12px; border-radius: 8px; background: var(--head); font-size: 13.5px; line-height: 1.5; }
+.mx .acts .controls { flex-wrap: wrap; }
+.mx .acts .seg { flex-wrap: wrap; }
+.mx .acts-dates { display: inline-flex; gap: 6px; align-items: center; }
+.mx .acts-dates input { height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 13px; background: #fff; }
+.mx .acts-kpis { margin: 12px 0 8px; }
+.mx .acts-h { margin: 18px 0 8px; font-size: 15px; font-weight: 600; }
+.mx .acts-d { border-top: 1px solid var(--line); padding: 4px 0; }
+.mx .acts-d summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; font-size: 14px; }
+.mx .acts-d .tablewrap { margin: 6px 0 12px; }
+@media (max-width: 600px) { .mx .acts-dates input { font-size: 16px; } }

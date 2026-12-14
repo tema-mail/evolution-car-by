@@ -3,6 +3,7 @@
 // счётчик 98499004 + Search Console), кабинет берёт его с /api/admin/report/metrika тем же входом, что весь кабинет.
 // Весь текст из отчёта выводится через Preact (экранируется), без innerHTML.
 import { useEffect, useState } from 'preact/hooks';
+import Actions from './Actions';
 
 
 const API = '/api/report.php?name=metrika';
@@ -265,6 +266,9 @@ function Report({ d, busy, error, reload }: { d: R; busy: boolean; error: string
       {failed && <p class="warn">Последний сбор {stamp(failed.created_at)} не удался: {failed.error}. Показан отчёт от {stamp(d.saved_at)}.</p>}
       {r.lag_days?.length > 0 && <p class="warn">Метрика ещё досчитывает {r.lag_days.map(dm).join(', ')} – эти дни не берём, период заканчивается раньше.</p>}
 
+      {/* Целевые действия – живые, из базы заявок и своего счётчика, до цифр Метрики (14.12.2026) */}
+      <Actions />
+
       <div class="tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === 'ind'} onClick={() => setTab('ind')}>Показатели</button>
         <button type="button" role="tab" aria-selected={tab === 'cmp'} onClick={() => setTab('cmp')}>Сравнение</button>
@@ -281,7 +285,7 @@ function Report({ d, busy, error, reload }: { d: R; busy: boolean; error: string
           <OldNote at={old(`periods.${per}.summary`)} />
           {P.summary ? <Kpis s={P.summary} /> : <Missing />}
           <Panel title="Каналы: откуда приходят и кто отправляет формы" old={old(`periods.${per}.channels`)}
-            sub={`Визиты и отправки форм по каналам. Заявки – цель Метрики «${r.lead_label}»: её видит только тот, кто согласился на cookie; все заявки сайта – во вкладке «Заявки».`}>
+            sub={`Визиты и отправки форм по каналам. Заявки – цель Метрики «${r.lead_label}»: её видит только тот, кто согласился на cookie; все заявки сайта – в блоке «Целевые действия» выше и во вкладке «Заявки».`}>
             <Legend items={BARS} />
             {P.channels ? <Channels rows={P.channels} /> : <Missing />}
           </Panel>
@@ -381,6 +385,7 @@ export default function Metrika() {
 
   if (data && !data.report) {
     return (
+      <>
       <section class="panel login">
         <h1>Метрика и каналы</h1>
         <p>Отчёт ещё не собран: сервер собирает его раз в сутки.
@@ -390,6 +395,8 @@ export default function Metrika() {
             → «Добавить пользователя», право «Редактирование».</p>
         )}
       </section>
+      <Actions />
+      </>
     );
   }
   if (data) return <Report d={data} busy={busy} error={error} reload={load} />;
