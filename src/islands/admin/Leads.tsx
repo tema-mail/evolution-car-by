@@ -62,7 +62,7 @@ function Rows({ rows, archive, sel, setSel, onOpen }: {
       <div class="ll-row ll-head">
         <span><input type="checkbox" title="Выбрать все" checked={allOn} ref={(el) => { if (el) el.indeterminate = some && !allOn; }}
           onChange={() => setSel(allOn ? new Set() : new Set(rows.map((l) => l.id)))} /></span>
-        <span>Когда</span><span>Имя</span><span>Телефон</span><span>Канал</span><span>Форма</span><span>{archive ? 'В архиве с' : 'Этап'}</span>
+        <span>Когда</span><span>Имя</span><span>Телефон</span><span>Канал</span>{archive ? <><span>Этап</span><span>В архиве с</span></> : <><span>Форма</span><span>Этап</span></>}
       </div>
       {rows.map((l) => (
         <div class="ll-row">
@@ -73,8 +73,9 @@ function Rows({ rows, archive, sel, setSel, onOpen }: {
             <span>{l.name}</span>
             <span class="ll-ph">{l.phone || '–'}</span>
             <span class="ll-ch" title={l.channel}>{l.channel}</span>
-            <span class="ll-form" title={l.form}>{l.form}</span>
-            <span>{archive ? dtShort(l.archivedAt) : <i class={`ll-st${l.stage === 'новая' ? ' ll-st--new' : ''}`}>{STAGE_TITLE[l.stage]}</i>}</span>
+            {archive
+              ? <><span><i class="ll-st">{STAGE_TITLE[l.stage]}</i></span><span>{dtShort(l.archivedAt)}</span></>
+              : <><span class="ll-form" title={l.form}>{l.form}</span><span><i class={`ll-st${l.stage === 'новая' ? ' ll-st--new' : ''}`}>{STAGE_TITLE[l.stage]}</i></span></>}
           </a>
         </div>
       ))}
@@ -184,7 +185,7 @@ export default function Leads({ sample }: { sample: any[] }) {
             <option value="">Все каналы</option>{channels.map((c) => <option value={c}>{c} · {data.filter((l) => l.channel === c).length}</option>)}
           </select>
         </>}
-        <a class="btn" href={leadsCsv(data)} download="Evolution Car – заявки с каналами.csv">⇩ CSV с каналами</a>
+        <a class="btn" href={leadsCsv(leads)} download="Evolution Car – заявки с каналами.csv">⇩ CSV с каналами</a>
       </div>
       {err && <p class="demo-note lb-err">{err}</p>}
 
