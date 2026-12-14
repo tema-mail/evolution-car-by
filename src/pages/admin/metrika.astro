@@ -1,15 +1,27 @@
 ---
-/** Кабинет → «Метрика и каналы». Экран перенесён с gaz-mag (эталон EV SIBIR / TEYES):
-    Яндекс.Метрика (счётчик 98499004) и Google Search Console на одном экране –
-    переключатель периодов, сравнение, каналы, график поиска двумя линиями,
-    страницы входа и поисковые фразы.
-    Цифр в сборке нет: отчёт приходит с сервера (/api/admin/report/metrika) после входа.
-    Стили привязаны к обёртке .mx – замок кабинета подменяет содержимое body. */
+/** Кабинет → «Метрика и каналы» – раздел эталона EV SIBIR (Артём 14.12.2026: «у нас стандарт же есть»).
+    Сверху – «Целевые действия» из базы заявок и своего счётчика (Actions, живые, стили metrika.css в обёртке .mx).
+    Ниже – вкладки EV «Показатели | Сравнение»: разметку раз в сутки рисует код EV (analytics/metrika_ev.py),
+    кабинет берёт её через /api/report.php?name=metrika-ev после входа; стили EV привязаны к .mk, вне .mx,
+    чтобы стили старого экрана их не перебивали. Цвета управления – зелёный кабинета #005653 (правило 14.12.2026). */
 import Admin from '../../layouts/Admin.astro';
+import Actions from '../../islands/admin/Actions';
 import Metrika from '../../islands/admin/Metrika';
 import '../../styles/metrika.css';
 ---
 
 <Admin title="Метрика и каналы" active="metrika">
-  <div class="mx"><div class="mx-main"><Metrika client:load /></div></div>
+  <div class="mx mx--top"><div class="mx-main"><Actions client:load /></div></div>
+  <Metrika client:only="preact" />
 </Admin>
+
+<style is:global>
+  .mx.mx--top { min-height: 0; }
+  .mx.mx--top .mx-main { padding-bottom: 0; }
+  .mk-note { max-width: 1160px; margin: 0 auto 14px; padding: 12px 16px; border: 1px solid #f0d48a; border-radius: 10px; background: #fff8e6; font-size: 14px; color: #6b5a33; }
+  .mk-host { padding: 0 0 60px; }
+  /* кнопки и вкладки EV – зелёным кабинета (Артём 14.12.2026: все админки одного цвета #005653), цифры и графики не трогаем */
+  .mk-host .mk-switch a.on, .mk-host .mk-modes a.on, .mk-host .mk-periods a.on { background: #005653; color: #fff; font-weight: 600; }
+  .mk-host .mk-btn { background: #005653; color: #fff; }
+  .mk-host .mk-btn:hover { background: #003f3d; }
+</style>
