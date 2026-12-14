@@ -119,6 +119,16 @@ DirectoryIndex index.html
   Require all denied
 </FilesMatch>
 
+# Защитные заголовки (14.12.2026, скилл защита-сайта): HSTS – браузер больше не ходит по http;
+# nosniff, Referrer-Policy; встраивать сайт во фрейм можно только себе и Метрике (вебвизор).
+# always – заголовок и на 301/404. Без mod_headers блок пропускается, сайт не падает.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Content-Security-Policy "frame-ancestors 'self' https://metrika.yandex.ru https://*.metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://webvisor.com https://*.webvisor.com"
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
