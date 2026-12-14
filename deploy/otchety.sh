@@ -37,13 +37,19 @@ cd "$HERE"
 echo "везу отчёты на хостинг"
 SSH_CMD="ssh -J claude-vps -i $KEY -o ConnectTimeout=30"
 [[ "${DEPLOY_DIRECT:-}" == "1" ]] && SSH_CMD="ssh -i $KEY -o ConnectTimeout=30"
-eval "$SSH_CMD $SSH_LOGIN@$SSH_HOST 'mkdir -p ~/data/reports'"
-rsync -az -e "$SSH_CMD" --include='*.json' --exclude='months/' --exclude='serp/' \
-  "$HERE/analytics/out/" "$SSH_LOGIN@$SSH_HOST:~/data/reports/"
+# hoster.by через claude-vps иногда не отвечает («timed out during banner exchange», 14.12.2026),
+# а частые соединения подряд его защита (Imunify) считает атакой и закрывает адрес claude-vps целиком –
+# поэтому два соединения на запуск (заливка с mkdir внутри + одна проверка) и повтор через 5 минут.
+for try in 1 2 3; do
+  if rsync -az -e "$SSH_CMD" --rsync-path="mkdir -p ~/data/reports && rsync" \
+       --include='*.json' --exclude='months/' --exclude='serp/' \
+       "$HERE/analytics/out/" "$SSH_LOGIN@$SSH_HOST:~/data/reports/"; then
+    break
+  fi
+  (( try == 3 )) && { echo "не довёз отчёты за 3 попытки" >&2; exit 1; }
+  echo "   попытка $try не прошла, жду 5 минут"; sleep 300
+done
 
 echo "проверяю, что кабинет их видит"
-for name in metrika positions; do
-  code=$(eval "$SSH_CMD $SSH_LOGIN@$SSH_HOST \"test -r ~/data/reports/$name.json && echo есть || echo НЕТ\"")
-  echo "   $name: $code"
-done
+eval "$SSH_CMD $SSH_LOGIN@$SSH_HOST 'for n in metrika positions; do test -r ~/data/reports/\$n.json && echo \"   \$n: есть\" || echo \"   \$n: НЕТ\"; done'"
 echo "готово"
