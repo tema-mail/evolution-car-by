@@ -1,31 +1,29 @@
 ---
-/** Кабинет → «Заявки». Доска по этапам – эталон ALEX KROWN / EV.
-    Заявки живые: приходят с нашего приёмника (server/lead.mjs, GET /api/leads
-    под паролем кабинета). Пока заявок нет, показываем пример с меткой «Пример:»
-    на настоящих формах сайта и моделях каталога – чтобы было видно, как
-    выглядит заполненная доска. */
+/** Кабинет → «Заявки». Раздел перенесён с EV (как в TEYES, 14.12.2026): доска, список, архив, карточка.
+    Заявки живые: GET /api/leads.php под паролем кабинета (public/admin/api/leads.php).
+    Пока заявок нет, показываем пример с меткой «Пример:» в форме строки приёмника –
+    чтобы было видно, как выглядит заполненная доска. */
 import Admin from '../../layouts/Admin.astro';
-import Leads, { type Lead } from '../../islands/admin/Leads';
+import Leads from '../../islands/admin/Leads';
 import { cars } from '../../content/cars';
 
 const pick = (slug: string) => cars.find((c) => c.slug === slug) ?? cars[0];
 const at = new Date().toISOString();
-const make = (n: number, stage: Lead['stage'], form: string, name: string, phone: string, slug: string): Lead => {
+const make = (n: number, stage: string, form: string, name: string, phone: string, slug: string, utm: string) => {
   const car = pick(slug);
   return {
-    id: `EC-ПРИМЕР-${n}`, createdAt: at, name: `Пример: ${name}`, phone, form,
-    page: `/catalog/${car.slug}/`, stage, source: form, category: car.brand,
+    id: `EC-000000-000${n}`, at, form, stage, archived_at: '', history: [], comments: [],
+    fields: { Name: `Пример: ${name}`, Phone: phone, Page: `/catalog/${car.slug}/`, utm },
     items: [{ uid: car.slug, title: car.title, category: car.brand, qty: 1, price: car.priceUsd ?? 0 }],
   };
 };
-const sample: Lead[] = [
-  make(1, 'новая', 'Пример: Заказать автомобиль (карточка)', 'Андрей', '+375 29 000-00-00', 'lynk-co-08'),
-  make(2, 'в работе', 'Пример: Квиз «Подобрать авто»', 'Марина', '+375 33 000-00-00', 'denza-d9'),
-  make(3, 'выполнена', 'Пример: Расчёт стоимости под ключ', 'Сергей', '+375 44 000-00-00', 'lixiang-l9'),
+const sample = [
+  make(1, 'новая', 'Пример: Заказать автомобиль (карточка)', 'Андрей', '+375 29 000-00-00', 'lynk-co-08', 'Google реклама · вход: / · utm_source=google utm_medium=cpc utm_campaign=Пример'),
+  make(2, 'в работе', 'Пример: Квиз «Подобрать авто»', 'Марина', '+375 33 000-00-00', 'denza-d9', 'Google поиск · вход: /catalog/'),
+  make(3, 'выполнена', 'Пример: Расчёт стоимости под ключ', 'Сергей', '+375 44 000-00-00', 'lixiang-l9', 'Яндекс поиск · вход: /'),
 ];
-const cats: Record<string, string> = Object.fromEntries([...new Set(cars.map((c) => c.brand))].map((b) => [b, b]));
 ---
 
 <Admin title="Заявки" active="leads">
-  <Leads client:load sample={sample} cats={cats} />
+  <Leads client:load sample={sample} />
 </Admin>
