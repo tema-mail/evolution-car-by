@@ -238,6 +238,71 @@ function assignedFor(array $lead): int
  * поэтому даже отказ CRM её не теряет: в ответе придёт причина, и её
  * видно в логе.
  */
+/**
+ * Поля UTM лида Битрикс24 (UTM_SOURCE, UTM_MEDIUM, UTM_CAMPAIGN, UTM_CONTENT, UTM_TERM) – просьба
+ * Evolution Car 14.12.2026: менеджеры видят в лиде, с какой рекламы пришёл клиент.
+ * Сайт кладёт вход в поле utm строкой «Google реклама · вход: /europa/ · utm_source=google utm_medium=cpc …»
+ * (src/lib/attribution.ts). Есть метки в ссылке – передаём их как есть. Меток нет – канал всё равно пишем,
+ * по принятому в аналитике правилу: поиск – <поисковик>/organic, прямой заход – (direct)/(none),
+ * переход с сайта – <сайт>/referral; клик рекламы без меток (gclid, yclid) – google|yandex/cpc.
+ */
+function utmFor(array $fields): array
+{
+    $label = '';
+    $marks = [];
+    foreach (explode(' · ', (string) ($fields['utm'] ?? '')) as $part) {
+        $part = trim($part);
+        if ($part === '' || strpos($part, 'вход: ') === 0) {
+            continue;
+        }
+        if ($label === '' && strpos($part, '=') === false) {
+            $label = $part;
+            continue;
+        }
+        foreach (preg_split('/\s+/', $part) as $pair) {
+            $kv = explode('=', $pair, 2);
+            if (count($kv) === 2 && $kv[1] !== '') {
+                $marks[strtolower($kv[0])] = $kv[1];
+            }
+        }
+    }
+    $source = $marks['utm_source'] ?? '';
+    $medium = $marks['utm_medium'] ?? '';
+    if ($source === '') {
+        $host = strtolower((string) parse_url((string) ($fields['Откуда'] ?? ''), PHP_URL_HOST));
+        $host = preg_replace('/^www\./', '', $host);
+        if (isset($marks['gclid']) || isset($marks['gbraid']) || isset($marks['wbraid'])) {
+            [$source, $medium] = ['google', 'cpc'];
+        } elseif (isset($marks['yclid'])) {
+            [$source, $medium] = ['yandex', 'cpc'];
+        } elseif (preg_match('/^Метка: (.+)$/u', $label, $m)) {
+            [$source, $medium] = [$m[1], $medium];
+        } elseif ($label === 'Google поиск' || ($label === '' && preg_match('/^google\./', $host))) {
+            [$source, $medium] = ['google', 'organic'];
+        } elseif ($label === 'Яндекс поиск' || ($label === '' && preg_match('/^(yandex\.|ya\.ru$)/', $host))) {
+            [$source, $medium] = ['yandex', 'organic'];
+        } elseif ($label === 'Яндекс Карты') {
+            [$source, $medium] = ['yandex_maps', 'organic'];
+        } elseif ($label === 'Google Карты') {
+            [$source, $medium] = ['google_maps', 'organic'];
+        } elseif (preg_match('/^(Сайт|Соцсети): (.+)$/u', $label, $m)) {
+            [$source, $medium] = [$m[2], $m[1] === 'Соцсети' ? 'social' : 'referral'];
+        } elseif ($label === 'Прямой заход' || ($label === '' && ($host === '' || $host === 'evolutioncar.by'))) {
+            [$source, $medium] = ['(direct)', '(none)'];
+        } elseif ($label === '' && $host !== '') {
+            [$source, $medium] = [$host, 'referral'];
+        }
+    }
+    $out = [];
+    foreach (['UTM_SOURCE' => $source, 'UTM_MEDIUM' => $medium, 'UTM_CAMPAIGN' => $marks['utm_campaign'] ?? '',
+              'UTM_CONTENT' => $marks['utm_content'] ?? '', 'UTM_TERM' => $marks['utm_term'] ?? ''] as $k => $v) {
+        if ($v !== '') {
+            $out[$k] = mb_substr($v, 0, 250);
+        }
+    }
+    return ['channel' => $label, 'fields' => $out];
+}
+
 function bitrix(array $lead): string
 {
     $hook = rtrim(conf('B24_HOOK'), '/');
@@ -274,6 +339,11 @@ function bitrix(array $lead): string
         // lead.env, меняются без правки кода и без выкладки сайта.
         'ASSIGNED_BY_ID' => assignedFor($lead),
     ];
+    $utm = utmFor($lead['fields']);
+    $fields += $utm['fields'];
+    if ($utm['channel'] !== '') {
+        $fields['SOURCE_DESCRIPTION'] = 'Канал: ' . $utm['channel'] . "\n" . $fields['SOURCE_DESCRIPTION'];
+    }
     if ($phone !== '') {
         $fields['PHONE'] = [['VALUE' => $phone, 'VALUE_TYPE' => 'WORK']];
     }
