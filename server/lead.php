@@ -435,6 +435,11 @@ if (str_ends_with($path, '/ev')) {
         'p' => mb_substr(clean($ev['p'] ?? ''), 0, 300) ?: '/',
         'r' => mb_substr(clean($ev['r'] ?? ''), 0, 200),
     ];
+    // Канал входа – название источника из атрибуции сайта, не данные человека (14.12.2026).
+    $channel = mb_substr(clean($ev['c'] ?? ''), 0, 60);
+    if ($channel !== '') {
+        $row['c'] = $channel;
+    }
     $file = dataDir() . '/events.jsonl';
     $ok = file_put_contents($file, json_encode($row, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
     reply(200, ['ok' => (bool)$ok], $origin);

@@ -52,7 +52,12 @@ export function track(kind: EventKind, page = location.pathname): void {
     }
   }
   try {
-    const body = JSON.stringify({ k: kind, p: page.slice(0, 300), r: document.referrer.slice(0, 200) });
+    // Канал входа (то же название, что в заявке: «Google реклама», «Яндекс поиск»…) – из памяти
+    // атрибуции сайта. Это не человек, а источник: без него у звонков и мессенджеров не видно,
+    // с какого канала они пришли (владелец 14.12.2026: «разбивку по каналам, как в TEYES #actions»).
+    let c = '';
+    try { c = String((JSON.parse(localStorage.getItem('lead_attribution') || 'null') || {}).channel || '').slice(0, 60); } catch { c = ''; }
+    const body = JSON.stringify({ k: kind, p: page.slice(0, 300), r: document.referrer.slice(0, 200), c });
     if (navigator.sendBeacon) {
       navigator.sendBeacon(ENDPOINT, new Blob([body], { type: 'application/json' }));
       return;

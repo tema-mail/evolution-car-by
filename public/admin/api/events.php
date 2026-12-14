@@ -10,6 +10,10 @@
  * Лежит внутри закрытого каталога кабинета – доступ проверяет Apache.
  *
  * GET /api/admin/events?days=30 → {days, total, actions, intents, cr, done, pages:[…], b24:[{at, page}]}
+ * GET …?from=2026-12-01&to=2026-12-14 – период по дню Минска, границы включительно (вместо days);
+ *   в ответе ещё split: {phone|msg|form|b24: {channels:{канал:n}, pages:{путь:n}}} – для блока
+ *   «Целевые действия» раздела «Метрика и каналы» (владелец 14.12.2026, эталон TEYES /metrika/#actions).
+ *   Канал пишет счётчик с 14.12.2026; у событий раньше его нет – «Канал не записан (событие до записи канала)».
  */
 declare(strict_types=1);
 
@@ -36,10 +40,23 @@ if ($days < 1 || $days > 1825) {
     $days = 30;
 }
 $since = (new DateTimeImmutable('now', new DateTimeZone('UTC')))->modify("-{$days} days");
+$until = null;
+// Период датами: день Минска (UTC+3 круглый год), как в разделе «Заявки».
+$minsk = new DateTimeZone('Europe/Minsk');
+$day = static fn(string $v): ?DateTimeImmutable =>
+    preg_match('/^\d{4}-\d{2}-\d{2}$/', $v) ? (DateTimeImmutable::createFromFormat('!Y-m-d', $v, $minsk) ?: null) : null;
+$from = $day((string) ($_GET['from'] ?? ''));
+$to = $day((string) ($_GET['to'] ?? ''));
+if (isset($_GET['from']) || isset($_GET['to'])) {
+    $since = $from ?? new DateTimeImmutable('2000-01-01', $minsk);
+    $until = $to ? $to->modify('+1 day') : null;            // «по 14.12» = до начала 15.12
+    $days = (int) ceil((($until ?? new DateTimeImmutable('now', $minsk))->getTimestamp() - $since->getTimestamp()) / 86400);
+}
 
 $file = home() . '/data/events.jsonl';
 $empty = ['days' => $days, 'total' => array_fill_keys(KINDS, 0), 'actions' => 0,
-          'intents' => 0, 'cr' => 0.0, 'done' => 0, 'pages' => []];
+          'intents' => 0, 'cr' => 0.0, 'done' => 0, 'pages' => [],
+          'split' => array_fill_keys(ACTIONS, ['channels' => [], 'pages' => []])];
 if (!is_readable($file)) {
     echo json_encode($empty + ['note' => 'событий ещё нет'], JSON_UNESCAPED_UNICODE);
     exit;
@@ -51,6 +68,7 @@ $pages = [];
 // Имени и телефона тут нет: они уходят прямо в CRM Битрикса, а наш счётчик
 // знает только время и страницу.
 $b24 = [];
+$split = array_fill_keys(ACTIONS, ['channels' => [], 'pages' => []]);
 $handle = fopen($file, 'rb');
 if ($handle === false) {
     http_response_code(500);
@@ -64,7 +82,8 @@ while (($line = fgets($handle)) !== false) {
     $kind = (string) ($row['k'] ?? '');
     if (!in_array($kind, KINDS, true)) { continue; }
     try {
-        if (new DateTimeImmutable((string) ($row['at'] ?? '')) < $since) { continue; }
+        $at = new DateTimeImmutable((string) ($row['at'] ?? ''));
+        if ($at < $since || ($until !== null && $at >= $until)) { continue; }
     } catch (Exception $e) {
         continue;                                  // строка без даты в счёт не идёт
     }
@@ -80,6 +99,10 @@ while (($line = fgets($handle)) !== false) {
     }
     if (in_array($kind, ACTIONS, true)) {
         $pages[$page]['actions']++;
+        $ch = trim((string) ($row['c'] ?? ''));
+        $ch = $ch !== '' ? mb_substr($ch, 0, 60) : 'Канал не записан (событие до записи канала)';
+        $split[$kind]['channels'][$ch] = ($split[$kind]['channels'][$ch] ?? 0) + 1;
+        $split[$kind]['pages'][$page] = ($split[$kind]['pages'][$page] ?? 0) + 1;
     }
 }
 fclose($handle);
@@ -101,4 +124,9 @@ echo json_encode([
     'done' => $done,
     'pages' => $list,
     'b24' => array_reverse($b24),                  // свежие сверху, не больше 50
+    'split' => array_map(static function (array $x): array {
+        arsort($x['channels']);
+        arsort($x['pages']);
+        return ['channels' => (object) $x['channels'], 'pages' => (object) array_slice($x['pages'], 0, 30, true)];
+    }, $split),
 ], JSON_UNESCAPED_UNICODE);
