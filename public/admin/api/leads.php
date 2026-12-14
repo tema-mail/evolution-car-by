@@ -10,19 +10,23 @@
  * заполнял замок со старого хостинга; замка нет с 03.11.2026, и заголовок
  * уходил пустым – отсюда вечное «Загружаем заявки…» (найдено 08.11.2026).
  *
- * Данные: тот же ~/data/leads.jsonl, куда пишет приёмник server/lead.php.
- * Этапы доски лежат рядом, в stages.json: сами заявки не трогаем, чтобы
- * ничего не потерять при одновременной записи новой заявки.
+ * Данные: тот же ~/data/leads.jsonl, куда пишет приёмник server/lead.php;
+ * этапы, архив, комментарии и история – в lead-meta.json (leads-lib.php).
  *
- * GET   /api/leads.php          – список, свежие сверху
- * PATCH /api/leads.php?id=<id>  – тело {"stage":"новая|в работе|выполнена|отказ"}
+ * GET   /api/leads.php                 – список, свежие сверху
+ * PATCH /api/leads.php?id=<id>         – {"stage":"новая|в работе|выполнена|отказ|archive"} (прежний вид)
+ * POST  /api/leads.php  JSON {"action":…}:
+ *   stage   {id, stage}                – этап одной заявки; stage=archive – в архив
+ *   bulk    {ids:[…], to}              – пачкой: этап, archive или unarchive (удаления пачкой нет)
+ *   comment {id, text}                 – комментарий
+ *   delete  {id}                       – удалить навсегда (кабинет спрашивает окном с архивом)
+ * Пишущие запросы – только JSON и только со своего адреса: чужая страница
+ * не отправит JSON без разрешения CORS, а его здесь нет.
  */
 declare(strict_types=1);
 
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
-
-const STAGES = ['новая', 'в работе', 'выполнена', 'отказ'];
 
 /**
  * Домашний каталог и хранилище – ровно те же, что у приёмника server/lead.php:
@@ -43,56 +47,66 @@ function dataDir(): string
     return home() . '/data';
 }
 
-function stagesFile(): string { return dataDir() . '/stages.json'; }
+require __DIR__ . '/leads-lib.php';
 
-function readStages(): array
+function reply(int $code, array $body): void
 {
-    $raw = @file_get_contents(stagesFile());
-    if ($raw === false) { return []; }
-    $parsed = json_decode($raw, true);
-    return is_array($parsed) ? $parsed : [];
+    http_response_code($code);
+    echo json_encode($body, JSON_UNESCAPED_UNICODE);
+    exit;
 }
 
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+$dir = dataDir();
 
 if ($method === 'PATCH' || $method === 'POST') {
-    $id = (string) ($_GET['id'] ?? '');
+    $origin = (string) ($_SERVER['HTTP_ORIGIN'] ?? '');
+    $ctype = (string) ($_SERVER['CONTENT_TYPE'] ?? '');
+    if (($origin !== '' && $origin !== 'https://admin.evolutioncar.by') || stripos($ctype, 'application/json') !== 0) {
+        reply(403, ['ok' => false, 'error' => 'запрос не из кабинета']);
+    }
     $body = json_decode((string) file_get_contents('php://input'), true);
-    $stage = is_array($body) ? (string) ($body['stage'] ?? '') : '';
-    if ($id === '' || !in_array($stage, STAGES, true)) {
-        http_response_code(400);
-        echo json_encode(['ok' => false, 'error' => 'нужен id и этап из списка'], JSON_UNESCAPED_UNICODE);
-        exit;
+    if (!is_array($body)) {
+        reply(400, ['ok' => false, 'error' => 'нужен JSON']);
     }
-    $all = readStages();
-    $all[$id] = ['stage' => $stage, 'at' => date('c')];
-    $ok = @file_put_contents(stagesFile(), json_encode($all, JSON_UNESCAPED_UNICODE), LOCK_EX);
-    if ($ok === false) {
-        http_response_code(500);
-        echo json_encode(['ok' => false, 'error' => 'не удалось записать этап'], JSON_UNESCAPED_UNICODE);
-        exit;
+    $action = (string) ($body['action'] ?? 'stage');
+    $id = (string) ($body['id'] ?? $_GET['id'] ?? '');
+    try {
+        if ($action === 'stage') {
+            $stage = (string) ($body['stage'] ?? '');
+            if (!lead_id_ok($id) || !in_array($stage, array_merge(LEAD_STAGES, [LEAD_ARCHIVE, LEAD_UNARCHIVE]), true)) {
+                reply(400, ['ok' => false, 'error' => 'нужен номер заявки и этап из списка']);
+            }
+            if (!lead_exists($dir, $id)) {
+                reply(404, ['ok' => false, 'error' => 'заявка не найдена']);
+            }
+            lead_apply($dir, [$id], $stage);
+        } elseif ($action === 'bulk') {
+            $ids = is_array($body['ids'] ?? null) ? array_slice($body['ids'], 0, 500) : [];
+            $n = lead_apply($dir, $ids, (string) ($body['to'] ?? ''));
+            reply(200, ['ok' => true, 'changed' => $n, 'leads' => lead_list($dir)]);
+        } elseif ($action === 'comment') {
+            if (!lead_comment($dir, $id, (string) ($body['text'] ?? ''))) {
+                reply(400, ['ok' => false, 'error' => 'пустой комментарий или нет такой заявки']);
+            }
+        } elseif ($action === 'delete') {
+            if (!lead_delete($dir, $id)) {
+                reply(404, ['ok' => false, 'error' => 'заявка не найдена']);
+            }
+        } else {
+            reply(400, ['ok' => false, 'error' => 'неизвестное действие']);
+        }
+    } catch (InvalidArgumentException $e) {
+        reply(400, ['ok' => false, 'error' => $e->getMessage()]);
+    } catch (Throwable $e) {
+        error_log('[leads] ' . $e->getMessage());
+        reply(500, ['ok' => false, 'error' => 'не удалось записать – попробуйте ещё раз']);
     }
-    echo json_encode(['ok' => true, 'id' => $id, 'stage' => $stage], JSON_UNESCAPED_UNICODE);
-    exit;
+    // В ответе – свежий список: кабинет перерисовывает доску тем, что реально сохранилось.
+    reply(200, ['ok' => true, 'id' => $id, 'leads' => lead_list($dir)]);
 }
 
-$file = dataDir() . '/leads.jsonl';
-if (!is_readable($file)) {
-    echo json_encode(['leads' => [], 'note' => 'файла заявок ещё нет'], JSON_UNESCAPED_UNICODE);
-    exit;
-}
-
-$stages = readStages();
-$leads = [];
-foreach (file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
-    $row = json_decode($line, true);
-    if (!is_array($row)) { continue; }          // битая строка не должна рушить весь список
-    $id = (string) ($row['id'] ?? '');
-    $row['stage'] = $stages[$id]['stage'] ?? 'новая';
-    $leads[] = $row;
-}
-// Свежие сверху: в файле они дописываются в конец.
-$leads = array_reverse($leads);
+$leads = lead_list($dir);
 
 // Заодно отдаём состояние каналов: кабинет на поддомене, и запрос к
 // /api/health основного домена из него упёрся бы в правила браузера о
