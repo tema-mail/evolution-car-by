@@ -150,9 +150,13 @@ import { prignatAvtoIzEvropy } from './blog/prignat-avto-iz-evropy';
 import { geelyGalaxyModeli } from './blog/geely-galaxy-modeli';
 import { teslaModel3VersiiHighland } from './blog/tesla-model-3-versii-highland';
 import { geelyXingyueLIliMonjaro } from './blog/geely-xingyue-l-ili-monjaro';
+import { havalJolionIliGeelyCoolray } from './blog/haval-jolion-ili-geely-coolray';
+import { bydHanLEvIliDm } from './blog/byd-han-l-ev-ili-dm';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  bydHanLEvIliDm,
+  havalJolionIliGeelyCoolray,
   geelyXingyueLIliMonjaro,
   teslaModel3VersiiHighland,
   geelyGalaxyModeli,
