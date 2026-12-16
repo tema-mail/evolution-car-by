@@ -147,9 +147,11 @@ import { prignatAvtoBezMoshennikov } from './blog/prignat-avto-bez-moshennikov';
 import { encarZakazIzMinska } from './blog/encar-zakaz-iz-minska';
 import { dokumentyDlyaUchetaPrignannogoAvto } from './blog/dokumenty-dlya-ucheta-prignannogo-avto';
 import { prignatAvtoIzEvropy } from './blog/prignat-avto-iz-evropy';
+import { geelyGalaxyModeli } from './blog/geely-galaxy-modeli';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  geelyGalaxyModeli,
   prignatAvtoIzEvropy,
   dokumentyDlyaUchetaPrignannogoAvto,
   encarZakazIzMinska,
