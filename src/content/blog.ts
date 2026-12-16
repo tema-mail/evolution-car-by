@@ -148,9 +148,13 @@ import { encarZakazIzMinska } from './blog/encar-zakaz-iz-minska';
 import { dokumentyDlyaUchetaPrignannogoAvto } from './blog/dokumenty-dlya-ucheta-prignannogo-avto';
 import { prignatAvtoIzEvropy } from './blog/prignat-avto-iz-evropy';
 import { geelyGalaxyModeli } from './blog/geely-galaxy-modeli';
+import { teslaModel3VersiiHighland } from './blog/tesla-model-3-versii-highland';
+import { geelyXingyueLIliMonjaro } from './blog/geely-xingyue-l-ili-monjaro';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  geelyXingyueLIliMonjaro,
+  teslaModel3VersiiHighland,
   geelyGalaxyModeli,
   prignatAvtoIzEvropy,
   dokumentyDlyaUchetaPrignannogoAvto,
