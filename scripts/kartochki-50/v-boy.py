@@ -21,7 +21,19 @@ TOP = ['gmc-terrain-2024', 'geely-emgrand', 'chevrolet-equinox-2024',
 # Китай, топ-20 среди поколений 2023+ (сверх тех, что уже в TOP)
 KITAY = ['dongfeng-mage', 'toyota-land-cruiser', 'smart-3', 'nissan-n7', 'zeekr-8x', 'smart-5',
          'voyah-courage', 'jetour-t2', 'byd-seagull']
-V_BOY = TOP + KITAY
+# 18.12.2026, слово Артёма «выкладывай все и сразу в бой» – все отложенные, кроме трёх дублей Geely.
+# Сюда же вошли спорные, о которых он знал: Haval Jolion (раньше исключал), новые поколения Audi Q5,
+# Hyundai Palisade, VW Tiguan, Ford Mustang при прошлых с пробегом на сайте и Geely Atlas Pro
+# (прошлое поколение Atlas, на сайте есть Geely Boyue).
+VSE_18_12 = ['geely-atlas-pro', 'geely-okavango', 'geely-tugella', 'dongfeng-shine', 'haval-jolion', 'haval-m6',
+             'changan-cs75-plus', 'changan-cs55-plus', 'toyota-camry', 'toyota-highlander', 'subaru-forester',
+             'subaru-outback', 'mazda-cx-5', 'lexus-rx', 'hyundai-creta', 'kia-seltos', 'bmw-x6', 'porsche-cayenne',
+             'porsche-macan', 'audi-q8', 'skoda-superb', 'skoda-kodiaq', 'volkswagen-touareg', 'volkswagen-atlas',
+             'mercedes-benz-e-class', 'mercedes-benz-gls', 'tesla-model-s', 'tesla-model-x', 'jeep-grand-cherokee',
+             'jeep-compass', 'ford-bronco-sport', 'ford-edge', 'jeep-cherokee', 'dodge-charger', 'ford-mustang-s650',
+             'audi-q5-2024', 'audi-q3', 'bmw-m5', 'mini-cooper', 'hyundai-palisade-2025', 'volkswagen-tiguan-3',
+             'renault-duster']
+V_BOY = TOP + KITAY + VSE_18_12
 
 # ПРАВИЛО АРТЁМА 11.12.2026: дубли не ставим. Если машина уже есть на сайте (та же машина, та же
 # страна, тоже новая, а не с пробегом) – вторую карточку не делаем; под другое название можно
