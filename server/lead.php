@@ -28,7 +28,7 @@
 
 declare(strict_types=1);
 
-const MAX_BODY = 16 * 1024;
+const MAX_BODY = 48 * 1024;
 const MAX_FIELD = 2000;
 // Не больше 5 заявок с адреса за 10 минут – от ботов и случайных повторов.
 const WINDOW = 600;
@@ -303,6 +303,7 @@ function utmFor(array $fields): array
     return ['channel' => $label, 'fields' => $out];
 }
 
+require_once home().'/ec-delivery/delivery.php';
 function bitrix(array $lead): string
 {
     $hook = rtrim(conf('B24_HOOK'), '/');
@@ -351,25 +352,9 @@ function bitrix(array $lead): string
         $fields['EMAIL'] = [['VALUE' => $email, 'VALUE_TYPE' => 'WORK']];
     }
 
-    $ch = curl_init($hook . '/crm.lead.add.json');
-    curl_setopt_array($ch, [
-        CURLOPT_POST => true,
-        CURLOPT_POSTFIELDS => http_build_query(['fields' => $fields, 'params' => ['REGISTER_SONET_EVENT' => 'Y']]),
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_TIMEOUT => 10,
-    ]);
-    $out = curl_exec($ch);
-    $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
-
-    if ($out === false || $code !== 200) {
-        return 'отказ CRM (код ' . $code . ')';
-    }
-    $data = json_decode((string) $out, true);
-    if (isset($data['result'])) {
-        return 'лид ' . $data['result'];
-    }
-    return 'ошибка CRM: ' . substr((string) ($data['error_description'] ?? $out), 0, 120);
+    $meta = is_array($lead['ec']??null) ? $lead['ec'] : [];
+    $fields = ec_attr($meta,(string)($lead['fields']['utm']??'')) + $fields;
+    return ec_queue('sale',(string)$lead['id'],$fields);
 }
 
 function telegram(string $text): string
@@ -555,12 +540,23 @@ $lead = [
 ];
 
 // Копия на диск – всегда и до Телеграма: даже если он недоступен, заявка не теряется.
+$dup = ec_start('sale',[$fields['Phone'],$lead['form'],$fields['Name']??'', $fields['Page']??'', $items]);
+if ($dup!==null) reply(200,['ok'=>true,'id'=>$dup],$origin);
 $file = dataDir() . '/leads.jsonl';
-file_put_contents($file, json_encode($lead, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+$line = json_encode($lead, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR)."\n";
+if (file_put_contents($file,$line,FILE_APPEND|LOCK_EX)!==strlen($line)) {
+    ec_unlock();
+    reply(503,['ok'=>false,'error'=>'storage'],$origin);
+}
 @chmod($file, 0600);
 
-$status = telegram(message($lead));
-$crm = bitrix($lead);
+ignore_user_abort(true);
+try {
+    $job = bitrix($lead + ['ec'=>$body['ec']??[]]);
+} catch (Throwable $e) { $job=''; error_log('EC_SALE_QUEUE_FAILED'); }
+ec_unlock();
+try { $status = telegram(message($lead)); } catch (Throwable $e) { $status='error'; }
+$crm = str_starts_with($job,'sale-') ? ec_send('sale',rtrim(conf('B24_HOOK'),'/'),$job) : 'требует проверки';
 error_log(sprintf('[lead] %s %s | telegram: %s | crm: %s', $lead['id'], $lead['form'], $status, $crm));
 
 // Статус отправки возвращаем в ответе: по логам хостинга его не видно, а

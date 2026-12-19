@@ -84,8 +84,12 @@ else
 fi
 
 echo "заливаю сайт на $SSH_HOST"
+# /ec-receipts.php – сверка заявок с Битриксом для дашборда аналитика (оба сайта,
+# библиотека ~/ec-delivery/ вне каталога сайта). В сборке его нет, поэтому без
+# исключения --delete сносил его при каждой выкладке (19.12.2026 снесла выкладка
+# калькулятора). Кладётся отдельной командой ниже, из server/ec-receipts.php.
 rsync -az --delete -e "$SSH_CMD" \
-  --exclude='/api/' --exclude='.htaccess' --exclude='.well-known/' \
+  --exclude='/api/' --exclude='/ec-receipts.php' --exclude='.htaccess' --exclude='.well-known/' \
   --exclude='/admin/_astro' --exclude='/admin/favicon-32.png' \
   "$HERE/dist/" "$REMOTE:~/$ROOT/"
 
@@ -113,6 +117,18 @@ eval "$SSH_CMD $REMOTE 'cd ~/$ROOT/admin && ln -sfn ../_astro _astro && ln -sfn 
 if [[ -f "$HERE/server/lead.php" ]]; then
   echo "кладу приёмник заявок"
   rsync -az -e "$SSH_CMD" "$HERE/server/lead.php" "$REMOTE:~/$ROOT/api/lead.php"
+fi
+
+# Приёмник отдаёт заявки в Битрикс через общую очередь аналитика ~/ec-delivery/
+# (delivery.php, receipts.php, ключ проверки подписи, очередь) – она лежит вне
+# сайтов и заливкой не трогается. Без неё новый lead.php не отправит заявку в CRM,
+# поэтому проверяем до заливки сверки.
+if [[ -f "$HERE/server/ec-receipts.php" ]]; then
+  eval "$SSH_CMD $REMOTE 'test -f ~/ec-delivery/delivery.php && test -f ~/ec-delivery/receipts.php'" \
+    || { echo "ВНИМАНИЕ: на хостинге нет ~/ec-delivery/ – заявки не уйдут в Битрикс, звать аналитика" >&2; exit 1; }
+  echo "кладу сверку заявок с Битриксом"
+  rsync -az -e "$SSH_CMD" "$HERE/server/ec-receipts.php" "$REMOTE:~/$ROOT/ec-receipts.php"
+  eval "$SSH_CMD $REMOTE 'chmod 644 ~/$ROOT/ec-receipts.php'"
 fi
 
 echo "готово"

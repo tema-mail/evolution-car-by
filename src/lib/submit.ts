@@ -1,7 +1,7 @@
 import { trackLead } from './analytics';
 
 import { track } from './counter';
-import { sourceLine } from './attribution';
+import { capture, sourceLine } from './attribution';
 
 export interface Lead {
   name: string;
@@ -72,18 +72,33 @@ function reportConversion(source: string): void {
 
 const DEFAULT_LEAD_ENDPOINT = '/api/lead';
 
+function ecFields(marks: Record<string, string>): Record<string, string> {
+  try {
+    const w = window as unknown as { ecLeadCapture?: (m: Record<string, string>) => Record<string, string> };
+    return w.ecLeadCapture?.(marks) || {};
+  } catch {
+    return {};
+  }
+}
+
 export async function submitLead(lead: Lead): Promise<boolean> {
   // Своим счётчиком отправку формы считаем всегда – до и независимо от Метрики.
   if (!lead.company) track('form');
   const configured = import.meta.env.PUBLIC_LEAD_ENDPOINT;
   const endpoint = configured === undefined ? DEFAULT_LEAD_ENDPOINT : configured;
 
+  // Метки берём из того же сохранённого захода, что и строку utm: после перехода
+  // в каталог исходные метки рекламы не теряются.
+  const attr = capture();
   const payload = {
     ...lead,
     car: lead.car || carFromPage(),
     page: location.pathname,
     referrer: document.referrer.slice(0, 200),
-    utm: sourceLine(),
+    utm: sourceLine(attr),
+    // Структурные метки и идентификаторы GA4 и Метрики для Битрикса (public/capture-sales.js,
+    // аналитик 18.12.2026). Счётчик заблокирован или скрипта нет – форма всё равно уходит.
+    ec: ecFields(attr.marks),
     // поле-ловушка: человек его не видит и не заполняет, роботы заполняют
     company: lead.company ?? '',
   };

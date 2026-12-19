@@ -2,7 +2,7 @@
 // Запоминается при заходе на 30 дней и не теряется при переходах по сайту. Подключён в общем шаблоне на всех страницах.
 const KEY = 'lead_attribution';
 const TTL = 30 * 24 * 60 * 60 * 1000;
-const CLICK_IDS = ['yclid', 'gclid', 'gbraid', 'wbraid'];
+const CLICK_IDS = ['yclid', 'gclid', 'gbraid', 'wbraid', 'fbclid'];
 
 export type Attribution = { channel: string; landing: string; referrer: string; marks: Record<string, string>; at: number };
 
@@ -11,7 +11,7 @@ export function marksOf(params: URLSearchParams): Record<string, string> {
   const marks: Record<string, string> = {};
   params.forEach((v, k) => {
     const key = k.toLowerCase();
-    if (v && (key.startsWith('utm_') || CLICK_IDS.includes(key))) marks[key] = v.slice(0, 200);
+    if (v && (key.startsWith('utm_') || CLICK_IDS.includes(key))) marks[key] = Array.from(v).slice(0, 512).join('');
   });
   return marks;
 }
@@ -42,6 +42,8 @@ export function classify(marks: Record<string, string>, referrer: string, host: 
   if (google && paid) return 'Google реклама';
   if (s) return `Метка: ${s}`;
   if (medium && PAID_MEDIUM.test(medium)) return 'Реклама: источник не указан';
+  // fbclid сам по себе не значит платную рекламу Meta – только переход оттуда.
+  if (marks.fbclid) return 'Переход из Meta';
   const other = Object.values(marks)[0];
   if (other) return `Метка: ${other}`;
   const ref = hostOf(referrer);
@@ -87,8 +89,7 @@ export function leadFields(): Record<string, string> {
 }
 
 /** Одной строкой – для приёмников, где под источник одно поле. */
-export function sourceLine(): string {
-  const a = capture();
+export function sourceLine(a: Attribution = capture()): string {
   const marks = Object.entries(a.marks).map(([k, v]) => `${k}=${v}`).join(' ');
   return [a.channel, `вход: ${a.landing}`, marks].filter(Boolean).join(' · ');
 }

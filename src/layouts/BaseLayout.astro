@@ -448,6 +448,9 @@ const b24Url = /^https:\/\/[a-z0-9.-]+\.bitrix24\.[a-z]{2,3}\/[A-Za-z0-9_/.-]+\.
     }
     {/* подключения отдельных страниц (карточки моделей: стили и тема карточки) */}
     <slot name="head" />
+    {/* Метки и идентификаторы GA4 и Метрики для заявок в Битрикс (аналитик, 18.12.2026):
+        window.ecLeadCapture зовёт src/lib/submit.ts. Без сети и новых cookie. */}
+    <script is:inline defer src="/capture-sales.js"></script>
   </head>
   <body>
     {
