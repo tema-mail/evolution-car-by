@@ -1,0 +1,273 @@
+---
+// Калькулятор растаможки – коммерческая страница под «калькулятор растаможки»
+// (3 964/мес по Беларуси, Wordstat 19.12.2026), «таможенный калькулятор» (3 160)
+// и «растаможка авто в беларуси» (3 296: в топе Яндекса по нему одни калькуляторы).
+// Статья /blog/rastamozhka-avto-belarus/ держит «ставки и таблицу», сюда ведёт ссылкой.
+import '../styles/theme-v1.css';
+import '../styles/islands.css';
+import '../styles/customs.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/v1/Header.astro';
+import Footer from '../components/v1/Footer.astro';
+import Breadcrumbs from '../components/v1/Breadcrumbs.astro';
+import ModalHost from '../components/islands/ModalHost';
+import CustomsCalculator from '../components/islands/CustomsCalculator';
+import { breadcrumbsLd, abs } from '../lib/seo';
+import { quiz, finalOffer } from '../content/home';
+import {
+  CC_TIERS_TABLE,
+  NEW_TIERS_TABLE,
+  RATES_CHECKED,
+  UTIL_BYN,
+  FEE_BYN,
+  calcCustoms,
+  convert,
+  parseNbrb,
+  type Rates,
+} from '../lib/customs';
+
+// Курсы НБРБ на день сборки; в браузере калькулятор подтянет свежие сам
+const FALLBACK: Rates = { EUR: 3.2553, USD: 3.0421, CNY: 0.45408, KRW: 0.0022698, JPY: 0.018784 };
+let rates: Rates = FALLBACK;
+let ratesDate = '19.12.2026';
+try {
+  const [d, m] = await Promise.all(
+    ['https://api.nbrb.by/exrates/rates?periodicity=0', 'https://api.nbrb.by/exrates/rates?periodicity=1'].map((u) =>
+      fetch(u, { signal: AbortSignal.timeout(8000) }).then((r) => r.json()),
+    ),
+  );
+  const fresh = { ...parseNbrb(m), ...parseNbrb(d) };
+  if (fresh.EUR && fresh.USD && fresh.CNY && fresh.KRW) {
+    rates = { ...FALLBACK, ...fresh };
+    ratesDate = String(d[0].Date).slice(0, 10).split('-').reverse().join('.');
+  }
+} catch {
+  /* нет сети при сборке – остаются курсы 19.12.2026 */
+}
+
+const fmt = (n: number) => Math.round(n).toLocaleString('ru-RU').replace(/,/g, ' ');
+const byn = (p: ReturnType<typeof calcCustoms>) => p.paymentsEur * rates.EUR + p.utilByn + p.feeByn;
+
+// Примеры считает тот же модуль, что и калькулятор, – цифры не расходятся
+const examples = [
+  { title: 'Новый кроссовер из Китая', car: 'бензин 1 969 см³, выпуск ноябрь 2026', price: 160000, cur: 'CNY', engine: 'petrol' as const, cc: 1969, age: 'upTo3' as const },
+  { title: 'Кроссовер из Кореи, 4 года', car: 'бензин 1 999 см³, выпуск 2022', price: 22000000, cur: 'KRW', engine: 'petrol' as const, cc: 1999, age: '3to5' as const },
+  { title: 'Последовательный гибрид (EREV) из Китая', car: 'как Lixiang или Zeekr 9X, выпуск 2026', price: 300000, cur: 'CNY', engine: 'erev' as const, cc: 1500, age: 'upTo3' as const },
+].map((e) => {
+  const priceEur = convert(e.price, e.cur, 'EUR', rates);
+  const r = calcCustoms({ engine: e.engine, priceEur, cc: e.cc, age: e.age, benefit140: false });
+  return { ...e, priceEur, r, total: byn(r) };
+});
+
+const faq = [
+  {
+    q: 'Как посчитать растаможку авто в Беларуси?',
+    a: `Нужны цена машины, объём двигателя, тип двигателя и дата выпуска. Для машины до 3 лет единый платёж – 48–54 % от стоимости, но не меньше 2,5–20 € за 1 см³. Для машин старше 3 лет – только по объёму: 1,5–3,6 € за 1 см³ (3–5 лет) и 3–5,7 € (старше 5 лет). К платежу добавляются утилизационный сбор ${UTIL_BYN.upTo3.toLocaleString('ru-RU')} или ${UTIL_BYN.over3.toLocaleString('ru-RU')} BYN и таможенный сбор ${FEE_BYN} BYN.`,
+  },
+  {
+    q: 'Как растамаживают последовательный гибрид – Lixiang, Zeekr 9X?',
+    a: 'У последовательного гибрида (EREV) колёса крутит только электромотор, а бензиновый мотор работает как генератор. Такие машины считают не по объёму двигателя, а как товар: пошлина 15 % от стоимости и НДС 20 % на сумму стоимости и пошлины. Обычные гибриды и plug-in (PHEV) считают по объёму, как бензиновые.',
+  },
+  {
+    q: 'Сколько стоит растаможка электромобиля сейчас?',
+    a: 'Беспошлинная квота ЕАЭС на 2026 год для физлиц исчерпана 5 сентября 2026 года. Теперь пошлина – 15 % от стоимости. Электромобиль не старше 5 лет от НДС освобождён, старше – НДС 20 %. Утильсбор и таможенный сбор – как у машин с ДВС.',
+  },
+  {
+    q: 'От какой даты считается возраст машины?',
+    a: 'От даты производства, а не от первой регистрации. До 3 лет включительно – первая группа, больше 3 и до 5 лет – вторая, старше 5 – третья. Если машина на границе групп, разница в платеже бывает в несколько тысяч евро – дату производства проверяем по VIN до покупки.',
+  },
+  {
+    q: 'Кому положена льготная растаможка по указу № 140?',
+    a: 'Гражданам Беларуси из многодетных семей, инвалидам I и II группы, родителям и опекунам детей-инвалидов. Им возвращают 50 % таможенных пошлин и налогов за одну машину. Утилизационный и таможенный сборы платятся полностью.',
+  },
+  {
+    q: 'По какому курсу платится растаможка?',
+    a: 'Платежи считаются в евро, а платятся в белорусских рублях по официальному курсу НБРБ на день регистрации декларации. Калькулятор берёт курс НБРБ на сегодня, поэтому к дню оформления сумма может немного сдвинуться.',
+  },
+];
+
+const crumbs = [
+  { name: 'Главная', href: '/' },
+  { name: 'Калькулятор растаможки', href: '/customs-calculator/' },
+];
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Калькулятор растаможки авто в Беларуси',
+  url: abs('/customs-calculator/'),
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'BYN' },
+  inLanguage: 'ru',
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const ccRanges = ['до 1 000', '1 001–1 500', '1 501–1 800', '1 801–2 300', '2 301–3 000', 'больше 3 000'];
+const priceRanges = ['до 8 500 €', '8 500–16 700 €', '16 700–42 300 €', '42 300–84 500 €', '84 500–169 000 €', 'больше 169 000 €'];
+---
+
+<BaseLayout
+  theme="v1"
+  title="Калькулятор растаможки авто в Беларуси 2026 – таможенный калькулятор онлайн"
+  description="Посчитайте растаможку авто в Беларуси за минуту: единый платёж, НДС, утильсбор и сбор по курсу НБРБ. Цена в юанях, вонах, долларах, гибриды EREV, электромобили, льгота по указу № 140."
+  canonical={abs('/customs-calculator/')}
+  jsonLd={[breadcrumbsLd(crumbs), appLd, faqLd]}
+>
+  <Header />
+  <Breadcrumbs crumbs={crumbs} />
+
+  <main>
+    <section class="section section--top">
+      <div class="container">
+        <p class="kicker">[ Растаможка ]</p>
+        <h1>Калькулятор растаможки авто в Беларуси</h1>
+        <p class="lead">
+          Растаможка легкового авто физлицом в Беларуси – это единый таможенный платёж (у электромобилей и
+          последовательных гибридов – пошлина 15 % и НДС), утилизационный сбор
+          {UTIL_BYN.upTo3.toLocaleString('ru-RU')} или {UTIL_BYN.over3.toLocaleString('ru-RU')} BYN и таможенный сбор {FEE_BYN} BYN.
+          Введите цену в валюте площадки, объём и дату выпуска – калькулятор посчитает по курсу НБРБ на сегодня.
+        </p>
+
+        <div class="calc-wrap">
+          <CustomsCalculator client:load rates={rates} ratesDate={ratesDate} />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <h2 class="block__title">Примеры расчёта</h2>
+        <div class="ex">
+          {examples.map((e) => (
+            <div class="card ex__item">
+              <h3 class="ex__t">{e.title}</h3>
+              <p class="ex__car">{e.car}</p>
+              <p class="ex__line"><span>Цена</span><b>{fmt(e.price)} {e.cur} ≈ {fmt(e.priceEur)} €</b></p>
+              <p class="ex__line"><span>{e.engine === 'erev' ? 'Пошлина 15 % + НДС 20 %' : 'Единый платёж'}</span><b>{fmt(e.r.paymentsEur)} €</b></p>
+              <p class="ex__line"><span>Утильсбор + сбор</span><b>{fmt(e.r.utilByn + e.r.feeByn)} BYN</b></p>
+              <p class="ex__total"><span>Растаможка</span><b>{fmt(e.total)} BYN ≈ {fmt(e.total / rates.USD)} $</b></p>
+            </div>
+          ))}
+        </div>
+        <p class="note">Курс НБРБ на {ratesDate}: 1 € = {rates.EUR.toFixed(4)} BYN. Подробный разбор формулы – в статье <a href="/blog/rastamozhka-avto-belarus/">растаможка авто в Беларуси: ставки и таблица</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <h2 class="block__title">Ставки единого платежа для физлиц</h2>
+        <div class="tables">
+          <div class="tw">
+            <table class="rt">
+              <caption>Машины до 3 лет</caption>
+              <thead><tr><th>Стоимость</th><th>Ставка</th><th>Но не меньше</th></tr></thead>
+              <tbody>
+                {NEW_TIERS_TABLE.map((t, i) => (
+                  <tr><td>{priceRanges[i]}</td><td>{Math.round(t.pct * 100)} %</td><td>{String(t.minPerCc).replace('.', ',')} € за 1 см³</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div class="tw">
+            <table class="rt">
+              <caption>Машины старше 3 лет</caption>
+              <thead><tr><th>Объём, см³</th><th>3–5 лет</th><th>Старше 5 лет</th></tr></thead>
+              <tbody>
+                {CC_TIERS_TABLE.map((t, i) => (
+                  <tr><td>{ccRanges[i]}</td><td>{String(t[1]).replace('.', ',')} €</td><td>{String(t[2]).replace('.', ',')} €</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="note">
+          Ставки сверены {RATES_CHECKED} по данным <a href="https://www.customs.gov.by/" rel="nofollow">Государственного таможенного комитета</a>.
+          Про электромобили – <a href="/blog/rastamozhka-elektromobilya-belarus/">растаможка электромобиля в 2026 году</a>,
+          про сбор – <a href="/blog/utilsbor-belarus/">утилизационный сбор в Беларуси</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <h2 class="block__title">Частые вопросы о растаможке</h2>
+        <div class="faq">
+          {faq.map((item, i) => (
+            <details class="faq__item" name="customs-faq" open={i === 0}>
+              <summary class="faq__q">
+                <span>{item.q}</span>
+                <span class="faq__mark" aria-hidden="true">↗</span>
+              </summary>
+              <p class="faq__a">{item.a}</p>
+            </details>
+          ))}
+        </div>
+        <p class="note">Сроки и маршруты – на странице <a href="/dostavka-i-rastamozhka/">доставка и растаможка под ключ</a>. Машины с ценой – в <a href="/catalog/">каталоге</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+  <ModalHost
+    client:idle
+    quizTitle={quiz.title}
+    quizSteps={quiz.steps}
+    contactQuestion={quiz.contactStep.q}
+    channels={quiz.contactStep.channels}
+    consent={finalOffer.consent}
+    success={finalOffer.success}
+    videoPoster="/img/unsplash/service.jpg"
+    autoPopup={false}
+  />
+</BaseLayout>
+
+<style>
+  .section--top { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+  .section--tight { padding-block: clamp(2rem, 1.2rem + 3vw, 3rem); }
+  .block__title { margin-bottom: clamp(1.25rem, 1rem + 1vw, 2rem); }
+  h1 { margin-top: .875rem; }
+  .lead { color: var(--c-text-2); margin-top: 1.25rem; font-size: 1.0625rem; max-width: 72ch; line-height: 1.6; }
+  .calc-wrap { margin-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+  .note { color: var(--c-text-3); font-size: .875rem; margin-top: 1.25rem; line-height: 1.55; }
+  .note a { color: var(--c-text-2); text-decoration: underline; }
+
+  .ex { display: grid; gap: var(--gap); }
+  @media (min-width: 900px) { .ex { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .ex__item { padding: 1.25rem; display: grid; gap: .5rem; align-content: start; }
+  .ex__t { font-size: 1.125rem; }
+  .ex__car { color: var(--c-text-3); font-size: .875rem; margin-bottom: .25rem; }
+  .ex__line, .ex__total { display: flex; justify-content: space-between; gap: 1rem; font-size: .9375rem; }
+  .ex__line span, .ex__total span { color: var(--c-text-2); }
+  .ex__total { border-top: 1px solid var(--c-line); padding-top: .5rem; margin-top: .25rem; }
+  .ex__total b { color: var(--c-accent); }
+
+  .tables { display: grid; gap: var(--gap); }
+  @media (min-width: 900px) { .tables { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .tw { overflow-x: auto; border: 1px solid var(--c-line); border-radius: var(--r-card); background: var(--c-surface); }
+  .rt { border-collapse: collapse; width: 100%; font-size: .9375rem; }
+  .rt caption { text-align: left; padding: 1rem 1.25rem .25rem; font-weight: 600; }
+  .rt th, .rt td { text-align: left; padding: .75rem 1.25rem; border-bottom: 1px solid var(--c-line); }
+  .rt th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--c-text-3); font-weight: 400; }
+  .rt tbody tr:last-child td { border-bottom: 0; }
+
+  .faq { display: grid; gap: var(--gap); }
+  .faq__item { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card); padding: clamp(1.25rem, 1rem + 1vw, 1.75rem); }
+  .faq__q {
+    display: flex; align-items: start; justify-content: space-between; gap: 1.5rem;
+    cursor: pointer; list-style: none;
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(1rem, .95rem + .4vw, 1.1875rem); line-height: 1.25;
+  }
+  .faq__q::-webkit-details-marker { display: none; }
+  .faq__mark {
+    flex: none; width: 2.5rem; height: 2.5rem; display: grid; place-items: center;
+    border: 1px solid var(--c-line-strong); border-radius: 8px; color: var(--c-text-2);
+    transition: background .25s var(--ease), rotate .25s var(--ease);
+  }
+  .faq__item[open] .faq__mark { background: var(--c-accent); border-color: var(--c-accent); color: #fff; rotate: 90deg; }
+  .faq__a { color: var(--c-text-3); margin-top: 1.25rem; line-height: 1.6; max-width: 80ch; }
+</style>

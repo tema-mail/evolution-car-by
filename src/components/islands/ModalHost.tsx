@@ -21,6 +21,8 @@ interface Props {
   channels: string[];
   success: string;
   videoPoster: string;
+  /** false – без окна по таймеру: на странице калькулятора человек занят расчётом */
+  autoPopup?: boolean;
 }
 
 /** Один диалог на страницу: слушает клики по [data-open] делегированием. */
@@ -31,6 +33,7 @@ export default function ModalHost({
   channels,
   success,
   videoPoster,
+  autoPopup = true,
 }: Props) {
   const [kind, setKind] = useState<Kind>(null);
   // текст нажатой кнопки: заголовок окна и источник заявки в админке
@@ -78,7 +81,7 @@ export default function ModalHost({
     const bf = blackFridayOn();
     const first: Exclude<Kind, null> = bf ? 'bf' : 'hello';
     let timer = 0;
-    if (!seen(first) && !done()) {
+    if (autoPopup && !seen(first) && !done()) {
       timer = window.setTimeout(() => {
         setKind((cur) => (cur ? cur : (markSeen(first), setAction(bf ? blackFriday.title : popups.hello.title), first)));
       }, popups.delaySec * 1000);
