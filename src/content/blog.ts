@@ -173,9 +173,19 @@ import { kupitAvtoSProbegomVBelarusi } from './blog/kupit-avto-s-probegom-v-bela
 import { belorusskieNomeraVRossii } from './blog/belorusskie-nomera-v-rossii';
 import { belgeeVRossii } from './blog/belgee-v-rossii';
 import { vnzhBelarusiDlyaRossiyan } from './blog/vnzh-belarusi-dlya-rossiyan';
+import { lgotnayaRastamozhkaUkaz140 } from './blog/lgotnaya-rastamozhka-ukaz-140';
+import { rastamozhkaAvtoIzEvropy } from './blog/rastamozhka-avto-iz-evropy';
+import { rastamozhkaAvtoIzSsha } from './blog/rastamozhka-avto-iz-ssha';
+import { prohodnoyVozrastAvto } from './blog/prohodnoy-vozrast-avto';
+import { rastamozhkaAvto2027 } from './blog/rastamozhka-avto-2027';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  lgotnayaRastamozhkaUkaz140,
+  rastamozhkaAvtoIzEvropy,
+  rastamozhkaAvtoIzSsha,
+  prohodnoyVozrastAvto,
+  rastamozhkaAvto2027,
   vnzhBelarusiDlyaRossiyan,
   belgeeVRossii,
   belorusskieNomeraVRossii,
