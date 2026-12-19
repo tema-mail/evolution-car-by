@@ -55,3 +55,5 @@
 /* Блок в карточке модели */
 .cc--compact { grid-template-columns: 1fr; }
 @media (min-width: 900px) { .cc--compact { grid-template-columns: 1fr 1fr; } }
+.cc__old { color: var(--c-text-3); font-weight: 400; margin-left: .25rem; }
+.cc__turnkey .cc__promo { display: block; font-size: .8125rem; color: var(--c-accent); }

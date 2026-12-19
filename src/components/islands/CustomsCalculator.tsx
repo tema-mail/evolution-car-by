@@ -6,7 +6,9 @@ import {
   DIRECTIONS,
   ENGINE_LABELS,
   RATES_CHECKED,
+  SELECTION_BYN,
   TURNKEY,
+  customsTotalByn,
   ageGroup,
   calcCustoms,
   convert,
@@ -16,6 +18,7 @@ import {
   type Engine,
   type Rates,
 } from '../../lib/customs';
+import { blackFriday, blackFridayOn } from '../../content/popups';
 
 export interface CalcPreset {
   car?: string;
@@ -84,18 +87,20 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
   const needCc = engine !== 'electric' && engine !== 'erev';
   const ready = priceNum > 0 && (!needCc || ccNum > 0) && months >= 0 && Boolean(rates[currency] || currency === 'BYN');
 
+  const promo = blackFridayOn(now.getTime());
   const res = useMemo(() => {
     if (!ready) return null;
     const priceEur = convert(priceNum, currency, 'EUR', rates);
     const c = calcCustoms({ engine, priceEur, cc: ccNum, age, benefit140: benefit });
     const eurByn = rates.EUR;
-    const customsByn = c.paymentsEur * eurByn + c.utilByn + c.feeByn;
+    const customsByn = customsTotalByn(c, eurByn);
     const carByn = priceEur * eurByn;
-    const delivery = TURNKEY.delivery[direction];
-    const turnkeyUsd = delivery != null && TURNKEY.services != null ? delivery + TURNKEY.services : null;
-    const totalByn = carByn + customsByn + (turnkeyUsd ?? 0) * rates.USD;
-    return { c, priceEur, eurByn, customsByn, carByn, turnkeyUsd, totalByn };
-  }, [ready, priceNum, currency, engine, ccNum, age, benefit, direction, rates]);
+    const selectionByn = promo ? SELECTION_BYN.promo : SELECTION_BYN.base;
+    const turnkeyUsd = TURNKEY.delivery[direction];
+    const subtotalByn = carByn + customsByn + selectionByn;
+    const totalByn = subtotalByn + (turnkeyUsd ?? 0) * rates.USD;
+    return { c, priceEur, eurByn, customsByn, carByn, selectionByn, subtotalByn, turnkeyUsd, totalByn };
+  }, [ready, priceNum, currency, engine, ccNum, age, benefit, direction, rates, promo]);
 
   const usd = (byn: number) => fmt(byn / rates.USD);
   const years = Array.from({ length: 12 }, (_, i) => now.getFullYear() - i);
@@ -240,13 +245,24 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
                 <span>Таможенный сбор</span>
                 <b>{res.c.feeByn} BYN</b>
               </li>
+              <li>
+                <span>Декларант, СВХ, ЭПТС</span>
+                <b>{res.c.clearanceByn} BYN</b>
+              </li>
             </ul>
             <p class="cc__method">Как считали: {res.c.method}. Курс НБРБ на {ratesDate}: 1 € = {res.eurByn.toFixed(4)} BYN.</p>
 
             <div class="cc__turnkey">
               <p>
-                <span>Машина + растаможка</span>
-                <b>{fmt(res.carByn + res.customsByn)} BYN ≈ {usd(res.carByn + res.customsByn)} $</b>
+                <span>Подбор Evolution Car</span>
+                <b>
+                  {res.selectionByn} BYN{promo && <s class="cc__old"> {SELECTION_BYN.base}</s>}
+                </b>
+              </p>
+              {promo && <p class="cc__promo">Акция: подбор за {SELECTION_BYN.promo} BYN при договоре до {blackFriday.to.slice(8, 10)}.{blackFriday.to.slice(5, 7)}</p>}
+              <p>
+                <span>Машина, растаможка и подбор</span>
+                <b>{fmt(res.subtotalByn)} BYN ≈ {usd(res.subtotalByn)} $</b>
               </p>
               {res.turnkeyUsd != null ? (
                 <p class="cc__turnkey-total">
@@ -255,7 +271,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
                 </p>
               ) : (
                 <p class="cc__hint">
-                  Доставку {compact ? '' : `${dir?.from ?? ''} `}и оформление назовём в расчёте – цена под ключ фиксируется в договоре до оплаты.
+                  Доставку {compact ? '' : `${dir?.from ?? ''} `}до Минска назовём в расчёте – цена под ключ фиксируется в договоре до оплаты.
                 </p>
               )}
             </div>

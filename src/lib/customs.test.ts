@@ -4,7 +4,7 @@
 // утильсбор – по ГТК и постановлению № 195 (тот калькулятор их не обновил).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ageGroup, calcCustoms, convert, monthsSince, nearBoundary, parseNbrb, type AgeGroup, type Engine } from './customs.ts';
+import { ageGroup, calcCustoms, convert, customsTotalByn, monthsSince, nearBoundary, parseNbrb, type AgeGroup, type Engine } from './customs.ts';
 
 const AGES: Record<string, AgeGroup> = { 'less-3': 'upTo3', 'between-3-5': '3to5', 'more-5': 'over5' };
 
@@ -60,6 +60,7 @@ test('утильсбор и таможенный сбор', () => {
   const r = calcCustoms({ engine: 'petrol', priceEur: 1, cc: 1, age: 'over5', benefit140: true });
   assert.equal(r.utilByn, 1282.02);
   assert.equal(r.feeByn, 120);
+  assert.equal(r.clearanceByn, 980);
 });
 
 test('границы стоимости и объёма включительно', () => {
@@ -87,4 +88,15 @@ test('курсы НБРБ с учётом масштаба и пересчёт',
   assert.equal(rates.CNY, 0.45408);
   assert.ok(Math.abs(convert(100000, 'CNY', 'EUR', rates) - 13948.95) < 0.01);
   assert.ok(Math.abs(convert(30_000_000, 'KRW', 'EUR', rates) - 20917.89) < 0.01);
+});
+
+test('пример VoltMotors 19.12: Zeekr 8X PHEV 2.0, 2026 – пошлина 37 179 BYN сходится только с льготой 140', () => {
+  // Обратный счёт: 37 179 BYN / 3,2553 = 11 421 € = 24 % от ~47 588 € (≈ 47 600 $)
+  const eur = 3.2553;
+  const withBenefit = calcCustoms({ engine: 'hybrid', priceEur: 47588, cc: 1991, age: 'upTo3', benefit140: true });
+  assert.ok(Math.abs(withBenefit.paymentsEur * eur - 37179) < 5);
+  const noBenefit = calcCustoms({ engine: 'hybrid', priceEur: 47588, cc: 1991, age: 'upTo3', benefit140: false });
+  assert.ok(Math.abs(noBenefit.paymentsEur * eur - 74358) < 10);
+  // итог растаможки: платёж + 624,92 + 120 + 980
+  assert.ok(Math.abs(customsTotalByn(withBenefit, eur) - (37179 + 624.92 + 120 + 980)) < 5);
 });

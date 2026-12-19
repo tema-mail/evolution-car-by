@@ -20,7 +20,9 @@ import {
   RATES_CHECKED,
   UTIL_BYN,
   FEE_BYN,
+  CLEARANCE_BYN,
   calcCustoms,
+  customsTotalByn,
   convert,
   parseNbrb,
   type Rates,
@@ -46,7 +48,7 @@ try {
 }
 
 const fmt = (n: number) => Math.round(n).toLocaleString('ru-RU').replace(/,/g, ' ');
-const byn = (p: ReturnType<typeof calcCustoms>) => p.paymentsEur * rates.EUR + p.utilByn + p.feeByn;
+const byn = (p: ReturnType<typeof calcCustoms>) => customsTotalByn(p, rates.EUR);
 
 // Примеры считает тот же модуль, что и калькулятор, – цифры не расходятся
 const examples = [
@@ -62,7 +64,7 @@ const examples = [
 const faq = [
   {
     q: 'Как посчитать растаможку авто в Беларуси?',
-    a: `Нужны цена машины, объём двигателя, тип двигателя и дата выпуска. Для машины до 3 лет единый платёж – 48–54 % от стоимости, но не меньше 2,5–20 € за 1 см³. Для машин старше 3 лет – только по объёму: 1,5–3,6 € за 1 см³ (3–5 лет) и 3–5,7 € (старше 5 лет). К платежу добавляются утилизационный сбор ${UTIL_BYN.upTo3.toLocaleString('ru-RU')} или ${UTIL_BYN.over3.toLocaleString('ru-RU')} BYN и таможенный сбор ${FEE_BYN} BYN.`,
+    a: `Нужны цена машины, объём двигателя, тип двигателя и дата выпуска. Для машины до 3 лет единый платёж – 48–54 % от стоимости, но не меньше 2,5–20 € за 1 см³. Для машин старше 3 лет – только по объёму: 1,5–3,6 € за 1 см³ (3–5 лет) и 3–5,7 € (старше 5 лет). К платежу добавляются утилизационный сбор ${UTIL_BYN.upTo3.toLocaleString('ru-RU')} или ${UTIL_BYN.over3.toLocaleString('ru-RU')} BYN и таможенный сбор ${FEE_BYN} BYN. Оформление – декларант, СВХ и ЭПТС – в Evolution Car стоит фиксированно ${CLEARANCE_BYN} BYN, калькулятор включает его в итог.`,
   },
   {
     q: 'Как растамаживают последовательный гибрид – Lixiang, Zeekr 9X?',
@@ -129,6 +131,7 @@ const priceRanges = ['до 8 500 €', '8 500–16 700 €', '16 700–42 300 �
           Растаможка легкового авто физлицом в Беларуси – это единый таможенный платёж (у электромобилей и
           последовательных гибридов – пошлина 15 % и НДС), утилизационный сбор{' '}
           {UTIL_BYN.upTo3.toLocaleString('ru-RU')} или {UTIL_BYN.over3.toLocaleString('ru-RU')} BYN и таможенный сбор {FEE_BYN} BYN.
+          Плюс оформление: декларант, СВХ и ЭПТС – фиксированно {CLEARANCE_BYN} BYN.
           Введите цену в валюте площадки, объём и дату выпуска – калькулятор посчитает по курсу НБРБ на сегодня.
         </p>
 
@@ -148,7 +151,7 @@ const priceRanges = ['до 8 500 €', '8 500–16 700 €', '16 700–42 300 �
               <p class="ex__car">{e.car}</p>
               <p class="ex__line"><span>Цена</span><b>{fmt(e.price)} {e.cur} ≈ {fmt(e.priceEur)} €</b></p>
               <p class="ex__line"><span>{e.engine === 'erev' ? 'Пошлина 15 % + НДС 20 %' : 'Единый платёж'}</span><b>{fmt(e.r.paymentsEur)} €</b></p>
-              <p class="ex__line"><span>Утильсбор + сбор</span><b>{fmt(e.r.utilByn + e.r.feeByn)} BYN</b></p>
+              <p class="ex__line"><span>Сборы и оформление</span><b>{fmt(e.r.utilByn + e.r.feeByn + e.r.clearanceByn)} BYN</b></p>
               <p class="ex__total"><span>Растаможка</span><b>{fmt(e.total)} BYN ≈ {fmt(e.total / rates.USD)} $</b></p>
             </div>
           ))}
