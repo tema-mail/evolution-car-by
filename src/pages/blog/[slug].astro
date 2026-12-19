@@ -11,7 +11,7 @@ import Header from '../../components/v1/Header.astro';
 import Footer from '../../components/v1/Footer.astro';
 import Breadcrumbs from '../../components/v1/Breadcrumbs.astro';
 import ModalHost from '../../components/islands/ModalHost';
-import { articles, readingTime, type BlogArticle } from '../../content/blog';
+import { articles, readingTime, type BlogArticle, type Block } from '../../content/blog';
 import { site } from '../../content/site';
 import { abs } from '../../lib/seo';
 
@@ -32,6 +32,11 @@ const crumbs = [
 const dateRu = (iso: string) =>
   new Date(iso).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
 
+// Картинки статьи: первая – обложка для соцсетей и мессенджеров, все – в разметку Article
+// (без image Google не показывает статью с картинкой в выдаче и Discover). 19.12.2026
+const imgs = a.sections.flatMap((s) => s.blocks).filter((b) => b.t === 'img') as Extract<Block, { t: 'img' }>[];
+const cover = imgs[0];
+
 const articleLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -40,8 +45,19 @@ const articleLd = {
   datePublished: a.published,
   dateModified: a.updated ?? a.published,
   inLanguage: 'ru-BY',
+  keywords: a.keywords ?? a.query,
+  articleSection: 'Блог',
+  ...(imgs.length ? { image: imgs.map((i) => abs(i.src)) } : {}),
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-  author: { '@type': 'Organization', name: site.brand, url: abs('/') },
+  // EEAT: кто отвечает за текст – компания с адресом салона; ответ на главный вопрос
+  // помечен speakable – его зачитывают голосовые помощники и цитируют ИИ-ответы
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.art__answer'] },
+  author: {
+    '@type': 'Organization',
+    name: site.brand,
+    url: abs('/about/'),
+    address: { '@type': 'PostalAddress', addressLocality: site.city, addressCountry: 'BY', streetAddress: site.showroom },
+  },
   publisher: {
     '@type': 'Organization',
     name: site.brand,
@@ -77,6 +93,10 @@ const crumbsLd = {
   title={a.title}
   description={a.description}
   canonical={url}
+  keywords={a.keywords ?? a.query}
+  ogImage={cover?.src}
+  ogImageAlt={cover?.alt}
+  ogImageSize={cover ? [cover.w, cover.h] : undefined}
   jsonLd={[articleLd, faqLd, crumbsLd]}
 >
   <Header />
@@ -91,6 +111,7 @@ const crumbsLd = {
             {dateRu(a.published)}
             {a.updated && <> · обновлено {dateRu(a.updated)}</>}
             {' · '}{mins} мин чтения
+            {' · '}<a href="/about/">{site.brand}, {site.city}</a>
           </p>
 
           {/* Ответ на главный вопрос – сразу, до всего остального */}
@@ -262,6 +283,7 @@ const crumbsLd = {
   .art__body { min-width: 0; }
   .art__body h1 { font-size: clamp(26px, 4vw, 42px); line-height: 1.15; margin: 8px 0 12px; }
   .art__meta { color: var(--muted, #8b8f98); font-size: 14px; margin: 0 0 20px; }
+  .art__meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
   /* Ответ на главный вопрос: его читает и человек, и ИИ-ответ */
   .art__answer {
