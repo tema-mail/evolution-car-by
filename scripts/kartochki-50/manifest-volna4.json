@@ -1,0 +1,7 @@
+{
+  "_": "Источники фото и характеристик карточек волны 4 (сбор 19.12.2026). Официальные сайты BYD, Deepal, Leapmotor, GAC с нашего адреса (NL) не открываются – по слову Артёма 19.12 характеристики взяты со справочных и продающих сайтов и сверены между собой. Фото – официальный сайт GAC Мексика и Wikimedia Commons (CC0). Исходники – ~/Documents/evcar-50-foto/volna4/. На сайт источники не выводятся.",
+  "byd-e2": {"harakteristiki": ["myfin.by", "auto-data.net", "autocango.com"], "foto": "https://commons.wikimedia.org/wiki/File:BYD_e2_facelift_003.jpg (CC0)", "nomer": "закрыт размытием"},
+  "deepal-g318": {"harakteristiki": ["carnewschina.com", "cnevpost.com", "auto.ru"], "foto": "https://commons.wikimedia.org/wiki/File:Deepal_G318_005.jpg (CC0)", "nomer": "закрыт размытием"},
+  "leapmotor-c16": {"harakteristiki": ["cnevpost.com", "carnewschina.com", "auto.mail.ru"], "foto": "https://commons.wikimedia.org/wiki/File:Leapmotor_C16_IMG001.jpg (CC0)", "nomer": "нет"},
+  "gac-gs8": {"harakteristiki": ["gacgroup.com/es-mx/gs8 (официальный, Мексика)", "bitauto.com", "auto.ru"], "foto": "https://sitios-web-images.s3.us-east-1.amazonaws.com/gac/modelos/gs8/2025/section_exterior/exterior-banner-d.jpg (официальный сайт GAC Мексика)", "nomer": "нет, табличка «GS8»"}
+}

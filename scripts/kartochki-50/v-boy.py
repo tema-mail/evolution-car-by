@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from dannye import D as D1
 from dannye2 import D as D2
 from dannye3 import D as D3
+from dannye4 import D as D4
 
 # Топ-20 спроса Минска без Haval Jolion и без дублей (16)
 TOP = ['gmc-terrain-2024', 'geely-emgrand', 'chevrolet-equinox-2024',
@@ -34,7 +35,9 @@ VSE_18_12 = ['geely-atlas-pro', 'geely-okavango', 'geely-tugella', 'dongfeng-shi
              'audi-q5-2024', 'audi-q3', 'bmw-m5', 'mini-cooper', 'hyundai-palisade-2025', 'volkswagen-tiguan-3',
              'renault-duster']
 # 18.12.2026, Артём: «все, кроме Шкоды, можно» – Skoda Superb и Kodiaq сняты с сайта, лежат в ozhidayut.json.
-V_BOY = TOP + KITAY + VSE_18_12
+# 19.12.2026, Артём: «дорабатывай, выкладывай эти модели» – четыре из списка 50 по спросу, которых не было.
+VOLNA4_19_12 = ['byd-e2', 'deepal-g318', 'leapmotor-c16', 'gac-gs8']
+V_BOY = TOP + KITAY + VSE_18_12 + VOLNA4_19_12
 
 # ПРАВИЛО АРТЁМА 11.12.2026: дубли не ставим. Если машина уже есть на сайте (та же машина, та же
 # страна, тоже новая, а не с пробегом) – вторую карточку не делаем; под другое название можно
@@ -52,7 +55,7 @@ if zapret:
 HERE = os.path.dirname(__file__)
 CARS = os.path.join(HERE, '..', '..', 'src/content/cars.json')
 ZHDUT = os.path.join(HERE, 'ozhidayut.json')
-novye = set(D1) | set(D2) | set(D3)
+novye = set(D1) | set(D2) | set(D3) | set(D4)
 assert set(V_BOY) <= novye, set(V_BOY) - novye
 
 cars = json.load(open(CARS))

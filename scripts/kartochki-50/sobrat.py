@@ -5,7 +5,7 @@
 сведены руками из manifest-*.json: только официальные сайты марок).
 Повторный запуск заменяет карточки с теми же slug, остальное не трогает.
 Запуск из корня репо: python3 scripts/kartochki-50/sobrat.py
-Волны 2 и 3 (dannye2.py, dannye3.py): python3 scripts/kartochki-50/sobrat.py volna2 | volna3
+Волны 2–4 (dannye2.py … dannye4.py): python3 scripts/kartochki-50/sobrat.py volna2 | volna3 | volna4
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -14,7 +14,8 @@ from dannye import D, STRANY, KATEGORII, DRUGOE
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
 CARS = os.path.join(ROOT, 'src/content/cars.json')
 # Волны: имя → (модуль с D, файл характеристик). Без аргумента – первые 46 карточек.
-VOLNY = {'volna2': ('dannye2', 'harakteristiki2.json'), 'volna3': ('dannye3', 'harakteristiki3.json')}
+VOLNY = {'volna2': ('dannye2', 'harakteristiki2.json'), 'volna3': ('dannye3', 'harakteristiki3.json'),
+         'volna4': ('dannye4', 'harakteristiki4.json')}
 VOLNA = sys.argv[1] if len(sys.argv) > 1 else ''
 HAR_FILE = 'harakteristiki.json'
 if VOLNA:
