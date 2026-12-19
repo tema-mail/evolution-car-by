@@ -169,7 +169,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
         {needCc && (
           <label class="cc__field">
             <span class="cc__label">Объём двигателя, см³</span>
-            <input class="cc__input" inputMode="numeric" placeholder="например, 1998" value={cc} onInput={(e) => setCc((e.target as HTMLInputElement).value.replace(/\D/g, ''))} />
+            <input class="cc__input" inputMode="numeric" placeholder="например, 1998" value={cc} onInput={(e) => setCc((e.target as HTMLInputElement).value.replace(/\D/g, '').slice(0, 5))} />
           </label>
         )}
 
@@ -244,6 +244,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
                 <span>Машина + растаможка</span>
                 <b>{fmt(res.carByn + res.customsByn)} BYN ≈ {usd(res.carByn + res.customsByn)} $</b>
               </p>
+              <p class="cc__hint">Без доставки и услуг – их назовём в расчёте под ключ.</p>
             </div>
 
             {engine === 'electric' && (
@@ -257,7 +258,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
             ) : (
               <div class="cc__lead">
                 <p class="cc__lead-title">Пришлём смету по строкам в мессенджер</p>
-                <LeadForm namePlaceholder="Ваше имя" phonePlaceholder="Телефон" cta="Отправить расчёт" success="Расчёт у менеджера – свяжемся в рабочее время." source={source} car={summary} brand={preset.brand} />
+                <LeadForm namePlaceholder="Ваше имя" phonePlaceholder="Телефон" cta="Отправить расчёт" success="Расчёт у менеджера – свяжемся в рабочее время." source={source} car={summary} brand={preset.brand || 'Растаможка'} />
               </div>
             )}
           </>
