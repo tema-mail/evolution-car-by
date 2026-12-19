@@ -102,13 +102,15 @@ const carsLd = {
     </section>
 
     <section class="section section--tight">
-      <div class="container prose">
-        <h2 class="block__title">{t.canTitle}</h2>
-        {t.canText.map((p) => <p>{p}</p>)}
-        <ul class="list list--in">
-          {t.canFactors.map((f) => <li>{f}</li>)}
-        </ul>
-        <p>{t.canOutro}</p>
+      <div class="container">
+        <div class="prose">
+          <h2 class="block__title">{t.canTitle}</h2>
+          {t.canText.map((p) => <p>{p}</p>)}
+          <ul class="list list--in">
+            {t.canFactors.map((f) => <li>{f}</li>)}
+          </ul>
+          <p>{t.canOutro}</p>
+        </div>
       </div>
     </section>
 
@@ -217,7 +219,7 @@ const carsLd = {
             <h2 class="request__title">{t.requestTitle}</h2>
             <p class="request__text">{t.requestText}</p>
             <p class="request__text">
-              Или напишите в <a href={site.telegram} target="_blank" rel="noopener">Telegram</a>, позвоните в салон:
+              Или напишите в <a href={site.telegram} target="_blank" rel="noopener">Telegram</a>, позвоните в салон:{' '}
               <a href={site.phoneHref}>{site.phone}</a>.
             </p>
           </div>
@@ -294,6 +296,15 @@ const carsLd = {
   .routes th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--c-text-3); font-weight: 400; }
   .routes tbody tr:last-child td { border-bottom: 0; }
   .routes__from { font-weight: 600; }
+  /* телефон: строка таблицы – карточка «что проверить → почему», без горизонтальной прокрутки */
+  @media (max-width: 639px) {
+    .routes { min-width: 0; }
+    .routes thead { display: none; }
+    .routes tr { display: block; padding: .875rem 1.25rem; border-bottom: 1px solid var(--c-line); }
+    .routes tbody tr:last-child { border-bottom: 0; }
+    .routes td { display: block; padding: 0; border: 0; }
+    .routes td + td { color: var(--c-text-3); margin-top: .25rem; font-size: .875rem; }
+  }
 
   .split { display: grid; gap: var(--gap); }
   @media (min-width: 900px) { .split { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
