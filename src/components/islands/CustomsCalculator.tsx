@@ -5,7 +5,6 @@ import {
   CURRENCIES,
   DIRECTIONS,
   ENGINE_LABELS,
-  RATES_CHECKED,
   customsTotalByn,
   ageGroup,
   calcCustoms,
@@ -263,7 +262,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
             )}
           </>
         )}
-        <p class="cc__disclaimer">Ставки сверены {RATES_CHECKED}. Точную сумму назначает таможня при оформлении.</p>
+        <p class="cc__disclaimer">Точную сумму назначает таможня при оформлении.</p>
       </div>
     </div>
   );
