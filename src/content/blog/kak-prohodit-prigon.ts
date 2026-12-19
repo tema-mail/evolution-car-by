@@ -277,6 +277,7 @@ export const kakProhoditPrigon: BlogArticle = {
       href: '/about/',
       note: 'кто мы и где находимся',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'сколько стоит таможенный этап' },
   ],
 
   cta: {

@@ -334,6 +334,7 @@ export const geelyAtlasIliMonjaro: BlogArticle = {
     { label: 'Доставка и растаможка', href: '/dostavka-i-rastamozhka/', note: 'из чего складывается цена' },
     { label: 'Geely Boyue L: комплектации', href: '/blog/geely-boyue-l-komplektacii/', note: 'какую версию Atlas везти' },
     { label: 'Geely Monjaro: обзор', href: '/blog/geely-monjaro-review/', note: 'рестайлинг, гибрид, размеры' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка Atlas и Monjaro по объёму' },
   ],
 
   cta: {

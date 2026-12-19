@@ -528,6 +528,7 @@ export const zeekrXVersiiIZapasHoda: BlogArticle = {
     { label: 'Zeekr 7X из Китая', href: '/blog/zeekr-7x-iz-kitaya/', note: 'старший кроссовер и блок TCAM' },
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'правила 2026 года' },
     { label: 'Электромобиль зимой в Минске', href: '/blog/elektromobil-zimoy-v-minske/', note: 'сколько остаётся запаса хода' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'пошлина 15 % и НДС 0 % для электромобиля' },
   ],
 
   cta: {

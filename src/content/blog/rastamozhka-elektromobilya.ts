@@ -134,6 +134,13 @@ export const rastamozhkaElektromobilya: BlogArticle = {
           caption:
             "Итоговая сумма складывается из нескольких строк, и каждую стоит посчитать заранее.",
         },
+        {
+          t: 'cta',
+          title: 'Посчитайте растаможку электромобиля',
+          text: 'Укажите цену и дату выпуска – калькулятор посчитает пошлину 15 %, НДС и утильсбор.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
       ],
     },
     {
@@ -314,6 +321,8 @@ export const rastamozhkaElektromobilya: BlogArticle = {
       href: '/portfolio/',
       note: 'машины, которые мы уже привезли',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'пошлина 15 % и НДС для вашей машины' },
+    { label: 'Растаможка авто в 2027 году', href: '/blog/rastamozhka-avto-2027/', note: 'квота на электромобили и НДС' },
   ],
 
   cta: {

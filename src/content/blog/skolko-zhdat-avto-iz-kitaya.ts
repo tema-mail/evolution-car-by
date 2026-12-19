@@ -695,6 +695,7 @@ export const skolkoZhdatAvtoIzKitaya: BlogArticle = {
       href: '/blog/rastamozhka-elektromobilya-belarus/',
       note: 'платежи после исчерпания квоты',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'таможенная часть цены машины из Китая' },
   ],
 
   cta: {

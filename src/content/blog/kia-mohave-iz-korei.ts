@@ -444,6 +444,7 @@ export const kiaMohaveIzKorei: BlogArticle = {
     { label: 'Kia Sorento дизель: 2.2 или 2.5', href: '/blog/kia-sorento-dizel/', note: 'дизельная альтернатива поменьше' },
     { label: 'Растаможка авто в Беларуси: ставки и примеры', href: '/blog/rastamozhka-avto-belarus/' },
     { label: 'Первое ТО пригнанной машины', href: '/blog/pervoe-to-prignannoy-mashiny/' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка дизеля 3.0 по возрасту' },
   ],
 
   cta: {

@@ -523,6 +523,7 @@ export const kiaCarnivalPokoleniya: BlogArticle = {
     { label: 'Как проходит привоз автомобиля', href: '/blog/kak-prohodit-prigon-avto/', note: 'от заявки до номеров' },
     { label: 'Утилизационный сбор в Беларуси', href: '/blog/utilsbor-belarus/', note: 'ставки 2026 года' },
     { label: 'Сервис в Минске', href: '/servis/', note: 'обслуживание после покупки' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка Carnival из Кореи' },
   ],
 
   cta: {

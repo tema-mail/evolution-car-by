@@ -302,6 +302,7 @@ export const deepalS05IliS07: BlogArticle = {
     { label: 'Доставка и растаможка', href: '/dostavka-i-rastamozhka/', note: 'из чего складывается цена' },
     { label: 'Deepal S07: версии и цена', href: '/blog/deepal-s07-versii-i-cena/', note: 'EV, EREV и растаможка по строкам' },
     { label: 'Последовательный гибрид', href: '/blog/posledovatelnyy-gibrid/', note: 'как устроен EREV' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электро и EREV считаются по-разному' },
   ],
 
   cta: {

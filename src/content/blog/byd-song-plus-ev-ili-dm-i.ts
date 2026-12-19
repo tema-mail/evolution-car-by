@@ -521,6 +521,7 @@ export const bydSongPlusEvIliDmI: BlogArticle = {
     { label: 'Растаможка электромобиля в 2026 году', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и НДС' },
     { label: 'Растаможка авто в Беларуси', href: '/blog/rastamozhka-avto-belarus/', note: 'ставки для гибридов и ДВС' },
     { label: 'Электромобиль зимой', href: '/blog/elektromobil-zimoy-v-minske/', note: 'сколько хода остаётся в мороз' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'EV – пошлина 15 %, DM-i – по объёму' },
   ],
 
   cta: {

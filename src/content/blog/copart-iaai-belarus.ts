@@ -146,6 +146,13 @@ export const copartIaaiBelarus: BlogArticle = {
           caption: 'Единый таможенный платёж для физлица по ставкам ГТК, без утильсбора и сбора 120 BYN.',
         },
         {
+          t: 'cta',
+          title: 'Посчитайте растаможку лота до ставки',
+          text: 'Введите цену в долларах, объём и год – калькулятор покажет платёж до того, как вы сделаете ставку.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
+        {
           t: 'p',
           text:
             'Если машине на аукционе 4 года и 10 месяцев, к декларации ей может исполниться пять лет. ' +
@@ -285,6 +292,8 @@ export const copartIaaiBelarus: BlogArticle = {
     { label: 'Растаможка авто в Беларуси', href: '/blog/rastamozhka-avto-belarus/' },
     { label: 'Утильсбор в Беларуси', href: '/blog/utilsbor-belarus/' },
     { label: 'О компании Evolution Car', href: '/about/' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка лота до ставки' },
+    { label: 'Растаможка авто из США по шагам', href: '/blog/rastamozhka-avto-iz-ssha/', note: 'почему битая машина не дешевле на таможне' },
   ],
 
   cta: {

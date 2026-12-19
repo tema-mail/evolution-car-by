@@ -486,6 +486,7 @@ export const kiaSorentoDizel: BlogArticle = {
     { label: 'Kia Carnival: поколения, дизель 2.2 и отзывы', href: '/blog/kia-carnival-pokoleniya/', note: 'тот же класс дизелей у минивэна' },
     { label: 'Утилизационный сбор в Беларуси', href: '/blog/utilsbor-belarus/', note: 'ставки 2026 года' },
     { label: 'Сервис в Минске', href: '/servis/', note: 'обслуживание после покупки' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'единый платёж для дизеля 2.2 и 2.5' },
   ],
 
   cta: {

@@ -513,6 +513,7 @@ export const zeekr009VsDenzaD9: BlogArticle = {
     { label: 'Растаможка электромобиля в Беларуси', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'как считается после квоты' },
     { label: 'Электромобиль зимой в Минске', href: '/blog/elektromobil-zimoy-v-minske/', note: 'запас хода в мороз' },
     { label: 'Сервис в Минске', href: '/servis/', note: 'обслуживание после покупки' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электромобиль и гибрид считаются по-разному' },
   ],
 
   cta: {

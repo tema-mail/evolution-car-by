@@ -562,6 +562,7 @@ export const zeekr001RestaylingIKomplektacii: BlogArticle = {
     { label: 'Zeekr 7X из Китая', href: '/blog/zeekr-7x-iz-kitaya/', note: 'что делать с блоком TCAM' },
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'правила 2026 года' },
     { label: 'Батарея электромобиля', href: '/blog/batareya-elektromobilya/', note: 'как проверить и беречь' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'пошлина 15 % и НДС 0 % для электромобиля' },
   ],
 
   cta: {

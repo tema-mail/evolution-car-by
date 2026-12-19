@@ -489,6 +489,7 @@ export const hyundaiPalisadePokoleniya: BlogArticle = {
     { label: 'Растаможка авто в Беларуси: ставки и примеры', href: '/blog/rastamozhka-avto-belarus/' },
     { label: 'Утилизационный сбор в Беларуси', href: '/blog/utilsbor-belarus/', note: 'ставки 2026 года' },
     { label: 'Kia Sorento дизель: 2.2 или 2.5', href: '/blog/kia-sorento-dizel/', note: 'тот же класс дизелей' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'дизель 2.2 и бензин по объёму и возрасту' },
   ],
 
   cta: {

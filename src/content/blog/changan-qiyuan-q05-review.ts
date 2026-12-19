@@ -493,6 +493,7 @@ export const changanQiyuanQ05Review: BlogArticle = {
     { label: 'Электромобиль зимой в Минске', href: '/blog/elektromobil-zimoy-v-minske/', note: 'почему падает запас хода' },
     { label: 'Растаможка электромобиля в Беларуси', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 %, НДС, утильсбор' },
     { label: 'Обзор Changan UNI-V', href: '/blog/changan-uni-v-review/', note: 'другая модель марки' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электро и EREV считаются по-разному' },
   ],
 
   cta: {

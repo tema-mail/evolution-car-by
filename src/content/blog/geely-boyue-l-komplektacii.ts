@@ -481,6 +481,7 @@ export const geelyBoyueLKomplektacii: BlogArticle = {
     { label: 'Масло для Geely', href: '/blog/maslo-geely/', note: 'что лить в мотор и коробку' },
     { label: 'Geely Monjaro: обзор', href: '/blog/geely-monjaro-review/', note: 'крупнее и с полным приводом' },
     { label: 'Сколько ждать авто из Китая', href: '/blog/skolko-zhdat-avto-iz-kitaya/', note: 'сроки по этапам' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка Boyue L по объёму и возрасту' },
   ],
 
   cta: {

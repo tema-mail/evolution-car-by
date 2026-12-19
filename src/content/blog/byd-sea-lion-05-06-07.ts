@@ -497,6 +497,7 @@ export const bydSeaLion050607: BlogArticle = {
     { label: 'BYD Song Plus: EV или DM-i', href: '/blog/byd-song-plus-ev-ili-dm-i/', note: 'предшественник Sea Lion 06' },
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и НДС' },
     { label: 'Батарея электромобиля', href: '/blog/batareya-elektromobilya/', note: 'как проверить перед покупкой' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'EV – пошлина 15 %, DM-i – по объёму' },
   ],
 
   cta: {

@@ -527,6 +527,7 @@ export const bydSongLDmIIliEv: BlogArticle = {
     { label: 'BYD Song Plus: EV или DM-i', href: '/blog/byd-song-plus-ev-ili-dm-i/', note: 'годы, версии и таможня Song Plus' },
     { label: 'Растаможка электромобиля в 2026 году', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и НДС' },
     { label: 'Растаможка авто в Беларуси', href: '/blog/rastamozhka-avto-belarus/', note: 'ставки для гибридов и ДВС' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'EV – пошлина 15 %, DM-i – по объёму' },
   ],
 
   cta: {

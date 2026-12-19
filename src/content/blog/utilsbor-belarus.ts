@@ -94,6 +94,13 @@ export const utilsborBelarus: BlogArticle = {
           ],
           caption: 'Для легковых автомобилей, которые ввозят физические лица. Данные на дату публикации.',
         },
+        {
+          t: 'cta',
+          title: 'Утильсбор – только часть растаможки',
+          text: 'Калькулятор покажет итог целиком: единый платёж, утильсбор и таможенный сбор 120 BYN.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
       ],
     },
     {
@@ -246,6 +253,7 @@ export const utilsborBelarus: BlogArticle = {
       href: '/contact/',
       note: 'адрес автосалона в Минске',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'утильсбор вместе с единым платежом' },
   ],
 
   cta: {

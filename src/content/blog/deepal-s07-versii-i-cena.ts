@@ -483,6 +483,7 @@ export const deepalS07VersiiICena: BlogArticle = {
     { label: 'Последовательный гибрид', href: '/blog/posledovatelnyy-gibrid/', note: 'как устроен EREV' },
     { label: 'Растаможка электромобиля в 2026 году', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и НДС' },
     { label: 'Электромобиль зимой', href: '/blog/elektromobil-zimoy-v-minske/', note: 'сколько хода остаётся в мороз' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электро и EREV считаются по-разному' },
   ],
 
   cta: {

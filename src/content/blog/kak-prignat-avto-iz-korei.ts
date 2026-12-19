@@ -350,6 +350,13 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
           ],
         },
         {
+          t: 'cta',
+          title: 'Посчитайте растаможку машины из Кореи',
+          text: 'Цену можно ввести в вонах – калькулятор переведёт её по курсу Нацбанка и определит возрастную группу.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
+        {
           t: 'h3',
           text: 'Пошлина: почему из Кореи везут машины 3–5 лет',
         },
@@ -702,6 +709,8 @@ export const kakPrignatAvtoIzKorei: BlogArticle = {
       note: 'если смотрите Kia EV3 или EV9',
     },
     { label: 'Отзывы клиентов', href: '/rew/', note: 'в том числе о машинах из Кореи' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'цену можно ввести в вонах' },
+    { label: 'Проходной возраст авто в Беларуси', href: '/blog/prohodnoy-vozrast-avto/', note: 'до 3, 3–5 или старше 5 лет' },
   ],
 
   cta: {

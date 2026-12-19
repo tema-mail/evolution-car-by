@@ -252,6 +252,7 @@ export const dokumentyDlyaUchetaPrignannogoAvto: BlogArticle = {
     { label: 'Авто из США', href: '/usa/' },
     { label: 'Авто из Кореи', href: '/korea/' },
     { label: 'О компании Evolution Car', href: '/about/' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'сколько платить на таможне до учёта' },
   ],
 
   cta: {

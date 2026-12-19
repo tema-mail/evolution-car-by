@@ -437,6 +437,7 @@ export const jetourDashing15Ili16: BlogArticle = {
     { label: 'Сколько стоит привезти авто из Китая', href: '/blog/skolko-stoit-privezti-avto-iz-kitaya/', note: 'цена по строкам' },
     { label: 'Утильсбор в Беларуси', href: '/blog/utilsbor-belarus/', note: 'сколько и когда платить' },
     { label: 'Сколько ждать авто из Китая', href: '/blog/skolko-zhdat-avto-iz-kitaya/', note: 'сроки по этапам' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка моторов 1.5 и 1.6' },
   ],
 
   cta: {

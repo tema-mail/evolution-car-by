@@ -169,6 +169,13 @@ export const rastamozhkaAvtoBelarus: BlogArticle = {
           ],
           caption: 'Без утильсбора и таможенного сбора. Объём 1 598 см³.',
         },
+        {
+          t: 'cta',
+          title: 'Посчитайте растаможку по этой таблице за минуту',
+          text: 'Калькулятор сам определит возрастную группу, применит ставку и добавит утильсбор и таможенный сбор 120 BYN.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
       ],
     },
     {
@@ -714,6 +721,9 @@ export const rastamozhkaAvtoBelarus: BlogArticle = {
       href: '/blog/skolko-stoit-privezti-avto-iz-kitaya/',
       note: 'полная смета по строкам',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'все ставки этой статьи в одном расчёте' },
+    { label: 'Льготная растаможка по указу № 140', href: '/blog/lgotnaya-rastamozhka-ukaz-140/', note: 'кому положена и сколько экономит' },
+    { label: 'Растаможка авто в 2027 году', href: '/blog/rastamozhka-avto-2027/', note: 'что меняется с 1 января' },
   ],
 
   cta: {

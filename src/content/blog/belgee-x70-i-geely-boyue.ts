@@ -340,6 +340,7 @@ export const belgeeX70IGeelyBoyue: BlogArticle = {
     { label: 'Belgee X50 и Geely Coolray', href: '/blog/belgee-x50-i-geely-coolray/', note: 'такое же сравнение для младшей модели' },
     { label: 'Растаможка авто в Беларуси', href: '/blog/rastamozhka-avto-belarus/', note: 'ставки и примеры' },
     { label: 'Доставка и растаможка', href: '/dostavka-i-rastamozhka/', note: 'из чего складывается цена' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'сколько таможня возьмёт за Geely из Китая' },
   ],
 
   cta: {

@@ -484,6 +484,7 @@ export const zeekr9xVersiiICena: BlogArticle = {
     { label: 'Последовательный гибрид', href: '/blog/posledovatelnyy-gibrid/', note: 'как устроена схема 9X' },
     { label: 'Zeekr 7X из Китая', href: '/blog/zeekr-7x-iz-kitaya/', note: 'связь, язык и блок TCAM' },
     { label: 'Сколько стоит привезти авто из Китая', href: '/blog/skolko-stoit-privezti-avto-iz-kitaya/', note: 'расчёт по строкам' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка Zeekr 9X под вашу версию' },
   ],
 
   cta: {

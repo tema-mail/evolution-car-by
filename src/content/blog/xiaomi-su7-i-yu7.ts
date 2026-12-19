@@ -553,6 +553,7 @@ export const xiaomiSu7IYu7: BlogArticle = {
     { label: 'Растаможка электромобиля в 2026 году', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и льгота по НДС' },
     { label: 'Электромобиль зимой в Минске', href: '/blog/elektromobil-zimoy-v-minske/', note: 'почему падает запас хода' },
     { label: 'Сколько стоит привезти авто из Китая', href: '/blog/skolko-stoit-privezti-avto-iz-kitaya/', note: 'расчёт по строкам' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'пошлина 15 % и НДС 0 % для электромобиля' },
   ],
 
   cta: {

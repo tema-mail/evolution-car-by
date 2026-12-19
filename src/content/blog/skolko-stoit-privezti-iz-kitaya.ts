@@ -119,6 +119,13 @@ export const skolkoStoitPrivezti: BlogArticle = {
           caption:
             "Цена машины в Китае – только первая строка расчёта.",
         },
+        {
+          t: 'cta',
+          title: 'Посчитайте таможенную часть цены',
+          text: 'Цену можно ввести в юанях – калькулятор переведёт её по курсу Нацбанка и покажет растаможку в рублях.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
       ],
     },
     {
@@ -304,6 +311,7 @@ export const skolkoStoitPrivezti: BlogArticle = {
       href: '/blog/utilsbor-belarus/',
       note: 'ставки и кто платит',
     },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'таможенная часть цены, можно в юанях' },
   ],
 
   cta: {

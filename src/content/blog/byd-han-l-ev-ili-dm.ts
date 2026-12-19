@@ -320,6 +320,7 @@ export const bydHanLEvIliDm: BlogArticle = {
     { label: 'Гибриды в каталоге', href: '/catalog/gibridy/', note: 'если нужен двигатель' },
     { label: 'BYD Han или Tesla Model 3', href: '/blog/byd-han-vs-tesla-model-3/', note: 'два электроседана бок о бок' },
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'пошлина 15 % и НДС' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'EV – пошлина 15 %, DM – по объёму' },
   ],
 
   cta: {

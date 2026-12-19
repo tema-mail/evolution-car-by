@@ -118,6 +118,13 @@ export const prignatAvtoIzEvropy: BlogArticle = {
           caption: 'Единый таможенный платёж для физлица по ставкам ГТК, без утильсбора и сбора 120 BYN.',
         },
         {
+          t: 'cta',
+          title: 'Посчитайте растаможку машины из Европы',
+          text: 'Введите цену в евро, объём и дату выпуска – итог в рублях по курсу Нацбанка.',
+          button: 'Посчитать растаможку',
+          href: '/customs-calculator/',
+        },
+        {
           t: 'p',
           text:
             'Утильсбор – 624,92 BYN для машины до 3 лет и 1 282,02 BYN для машины старше. ' +
@@ -241,6 +248,8 @@ export const prignatAvtoIzEvropy: BlogArticle = {
     { label: 'Утильсбор в Беларуси', href: '/blog/utilsbor-belarus/' },
     { label: 'Авто из США', href: '/usa/' },
     { label: 'Авто из Кореи', href: '/korea/' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'цена в евро – итог в рублях' },
+    { label: 'Растаможка авто из Европы на примерах', href: '/blog/rastamozhka-avto-iz-evropy/', note: 'Германия, Польша, Литва' },
   ],
 
   cta: {

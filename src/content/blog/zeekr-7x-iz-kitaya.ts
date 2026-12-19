@@ -502,6 +502,7 @@ export const zeekr7xIzKitaya: BlogArticle = {
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'правила 2026 года' },
     { label: 'Сколько ждать авто из Китая', href: '/blog/skolko-zhdat-avto-iz-kitaya/', note: 'сроки по этапам' },
     { label: 'Zeekr 009 или Denza D9', href: '/blog/zeekr-009-vs-denza-d9/', note: 'старший Zeekr для большой семьи' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'пошлина 15 % и НДС 0 % для электромобиля' },
   ],
 
   cta: {

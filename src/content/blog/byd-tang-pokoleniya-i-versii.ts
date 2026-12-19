@@ -504,6 +504,7 @@ export const bydTangPokoleniyaIVersii: BlogArticle = {
     { label: 'BYD Song Plus: EV или DM-i', href: '/blog/byd-song-plus-ev-ili-dm-i/', note: 'тот же выбор на модели поменьше' },
     { label: 'Батарея электромобиля', href: '/blog/batareya-elektromobilya/', note: 'как проверить и сколько служит' },
     { label: 'Электромобиль зимой', href: '/blog/elektromobil-zimoy-v-minske/', note: 'сколько хода остаётся в мороз' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электро и гибрид считаются по-разному' },
   ],
 
   cta: {

@@ -248,6 +248,7 @@ export const encarZakazIzMinska: BlogArticle = {
     { label: 'Доставка и растаможка под ключ', href: '/dostavka-i-rastamozhka/' },
     { label: 'Растаможка авто в Беларуси', href: '/blog/rastamozhka-avto-belarus/' },
     { label: 'Откуда выгоднее пригнать авто', href: '/blog/otkuda-vygodnee-prignat-avto/' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'растаможка машины с Encar, можно в вонах' },
   ],
 
   cta: {

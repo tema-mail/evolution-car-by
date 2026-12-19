@@ -490,6 +490,7 @@ export const leapmotorC11Review: BlogArticle = {
     { label: 'Последовательный гибрид', href: '/blog/posledovatelnyy-gibrid/', note: 'как устроен EREV' },
     { label: 'Запчасти для китайских авто', href: '/blog/chinese-car-parts/', note: 'где брать и сколько ждать' },
     { label: 'Растаможка электромобиля', href: '/blog/rastamozhka-elektromobilya-belarus/', note: 'льготы и расчёт' },
+    { label: 'Калькулятор растаможки авто в Беларуси', href: '/customs-calculator/', note: 'электро и EREV считаются по-разному' },
   ],
 
   cta: {
