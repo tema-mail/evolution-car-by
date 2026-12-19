@@ -33,14 +33,6 @@ export const RATES_CHECKED = '19.12.2026';
 export const UTIL_BYN = { upTo3: 624.92, over3: 1282.02 };
 /** Таможенный сбор за оформление, BYN */
 export const FEE_BYN = 120;
-/**
- * Декларант, СВХ и ЭПТС одной суммой, BYN. Фиксированная цена Evolution Car,
- * её назвал Артём 19.12.2026. Не госплатёж, но человек платит её вместе
- * с таможней, поэтому входит в итог растаможки – как у конкурентов.
- */
-export const CLEARANCE_BYN = 980;
-/** Подбор автомобиля Evolution Car, BYN: обычная цена и по акции (сроки – blackFriday в content/popups.ts) */
-export const SELECTION_BYN = { base: 1500, promo: 10 };
 /** Пошлина и НДС для электромобилей и последовательных гибридов */
 export const EV_DUTY = 0.15;
 export const VAT = 0.2;
@@ -121,8 +113,6 @@ export interface CustomsResult {
   paymentsEur: number;
   utilByn: number;
   feeByn: number;
-  /** Декларант, СВХ, ЭПТС, BYN */
-  clearanceByn: number;
 }
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
@@ -166,7 +156,6 @@ export function calcCustoms(i: CustomsInput): CustomsResult {
     paymentsEur: round2(gross + benefitEur),
     utilByn: i.age === 'upTo3' ? UTIL_BYN.upTo3 : UTIL_BYN.over3,
     feeByn: FEE_BYN,
-    clearanceByn: CLEARANCE_BYN,
   };
 }
 
@@ -202,17 +191,12 @@ export function parseNbrb(list: Array<{ Cur_Abbreviation: string; Cur_Scale: num
 }
 
 /**
- * Стоимость доставки до Минска по направлениям, $. Пока заказчик не дал
- * цифры, тут null – и калькулятор показывает машину, таможню и подбор,
- * а доставку обещает назвать в расчёте менеджера.
+ * Растаможка к оплате, BYN: только госплатежи – платежи по курсу €,
+ * утильсбор и таможенный сбор. Цены Evolution Car (оформление, подбор,
+ * доставка) сюда не входят: они в src/lib/privoz.ts, для калькулятора привоза.
  */
-export const TURNKEY: { delivery: Record<string, number | null> } = {
-  delivery: { china: null, korea: null, usa: null, europa: null, japan: null },
-};
-
-/** Растаможка к оплате, BYN: платежи по курсу € + утильсбор + таможенный сбор + декларант/СВХ/ЭПТС */
 export function customsTotalByn(c: CustomsResult, eurByn: number): number {
-  return c.paymentsEur * eurByn + c.utilByn + c.feeByn + c.clearanceByn;
+  return c.paymentsEur * eurByn + c.utilByn + c.feeByn;
 }
 
 export const DIRECTIONS: Array<{ code: string; label: string; from: string; currency: string }> = [

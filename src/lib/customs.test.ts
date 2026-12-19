@@ -60,7 +60,6 @@ test('утильсбор и таможенный сбор', () => {
   const r = calcCustoms({ engine: 'petrol', priceEur: 1, cc: 1, age: 'over5', benefit140: true });
   assert.equal(r.utilByn, 1282.02);
   assert.equal(r.feeByn, 120);
-  assert.equal(r.clearanceByn, 980);
 });
 
 test('границы стоимости и объёма включительно', () => {
@@ -97,6 +96,6 @@ test('пример VoltMotors 19.12: Zeekr 8X PHEV 2.0, 2026 – пошлина 
   assert.ok(Math.abs(withBenefit.paymentsEur * eur - 37179) < 5);
   const noBenefit = calcCustoms({ engine: 'hybrid', priceEur: 47588, cc: 1991, age: 'upTo3', benefit140: false });
   assert.ok(Math.abs(noBenefit.paymentsEur * eur - 74358) < 10);
-  // итог растаможки: платёж + 624,92 + 120 + 980
-  assert.ok(Math.abs(customsTotalByn(withBenefit, eur) - (37179 + 624.92 + 120 + 980)) < 5);
+  // итог растаможки – только госплатежи: платёж + 624,92 + 120
+  assert.ok(Math.abs(customsTotalByn(withBenefit, eur) - (37179 + 624.92 + 120)) < 5);
 });
