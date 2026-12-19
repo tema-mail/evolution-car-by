@@ -91,7 +91,7 @@ export const havalJolionIliGeelyCoolray: BlogArticle = {
             ['Бак', '55 л, АИ-92 и выше', 'зависит от версии'],
           ],
           caption:
-            'Jolion – сайт производителя для рынка РФ, модельный год 2026. Coolray – geely.com ' +
+            'Jolion – сайт производителя для рынка РФ, модельный год 2026. Coolray – сайт производителя ' +
             '(экспортный New Coolray) и сайт Geely в РФ (Coolray 2026). Ориентир – наш каталог.',
         },
         {

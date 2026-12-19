@@ -135,7 +135,7 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
         {
           t: 'p',
           text:
-            'Карта зарядных станций Маланки открыта без регистрации на customer.malankabn.by/map ' +
+            'Карта зарядных станций Маланки открыта без регистрации на сайте сети ' +
             'и в приложении. 11 ноября 2026 года мы выгрузили её целиком: 733 точки. В это число ' +
             'входят станции самой Маланки и её партнёров – forEVo, областных ' +
             'нефтепродуктовых предприятий, отелей и торговых центров. На одной точке часто ' +
@@ -363,10 +363,10 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
         {
           t: 'p',
           text:
-            'На официальном сайте сети malankabn.by стоят ссылки на Google Play и Huawei ' +
-            'AppGallery, ссылки на App Store там нет. По данным Myfin на май 2026 года, на ' +
+            'На официальном сайте сети стоят ссылки на Google Play и Huawei ' +
+            'AppGallery, ссылки на App Store там нет. На май 2026 года на ' +
             'iPhone MALANKA NEW в App Store не найти, владельцы айфонов пользуются веб-версией ' +
-            'в браузере. Карта станций без входа открывается на customer.malankabn.by/map.',
+            'в браузере. Карта станций без входа открывается на сайте сети.',
         },
         {
           t: 'h3',
@@ -637,9 +637,9 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
     {
       q: 'Как скачать приложение Маланка на айфон?',
       a:
-        'На сайте malankabn.by приложение MALANKA NEW выложено для Google Play и Huawei ' +
+        'На сайте Маланки приложение MALANKA NEW выложено для Google Play и Huawei ' +
         'AppGallery, ссылки на App Store нет. На iPhone пользуются веб-версией в браузере, ' +
-        'карта станций открывается на customer.malankabn.by/map.',
+        'карта станций открывается на сайте сети.',
     },
     {
       q: 'Как оплатить зарядку электромобиля на Маланке?',
@@ -650,7 +650,7 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
     {
       q: 'Где посмотреть карту зарядных станций в Беларуси?',
       a:
-        'Карта Маланки открыта без регистрации на customer.malankabn.by/map: 11.11.2026 на ней ' +
+        'Карта Маланки открыта без регистрации на сайте сети: 11.11.2026 на ней ' +
         '733 точки вместе со станциями партнёров, включая forEVo. У BatteryFly, Evika! и ' +
         'Zaryadka – свои карты в приложениях.',
     },

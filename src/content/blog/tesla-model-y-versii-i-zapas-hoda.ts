@@ -32,7 +32,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
     'Tesla Model Y – электрический кроссовер длиной 4 797 мм: в Китае он продаётся в пяти версиях, ' +
     'от RWD с батареей 62,5 кВт·ч и 593 км по CLTC до Long Range RWD с 821 км и Performance с ' +
     'разгоном до 100 км/ч за 3,5 с, в США – Standard, Premium и Performance с запасом хода около ' +
-    '490–575 км по EPA. Зимой при −10 °C с обогревом Model Y Long Range, по оценке EV Database, ' +
+    '490–575 км по EPA. Зимой при −10 °C с обогревом Model Y Long Range, по независимой оценке, ' +
     'проезжает 380–395 км в смешанном цикле и 325–340 км по трассе. Ориентир у нас – Model Y 2025 ' +
     'Long Range AWD с пробегом от 38 000 $.',
   published: '2026-12-04',
@@ -57,7 +57,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Китай', 'RWD, Long Range RWD, Long Range AWD, Performance, шестиместная Model Y L'],
             ['США', 'Standard RWD и AWD, Premium RWD и AWD, Performance, Model Y L Premium'],
           ],
-          caption: 'По данным CarNewsChina, CnEVPost, InsideEVs и TheChargePort, проверено 04.12.2026.',
+          caption: 'Проверено 04.12.2026.',
         },
         {
           t: 'list',
@@ -99,7 +99,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Model Y L, 6 мест', '82 кВт·ч, NCM', '751 км', '340 кВт', '4,5 с', '339 000 юаней'],
           ],
           caption:
-            'Данные производителя по базе CarNewsChina и CnEVPost, цены – официальные в Китае на ' +
+            'Данные производителя, цены – официальные в Китае на ' +
             'конец 2026 года. CLTC – китайский цикл, он заметно оптимистичнее реальной езды.',
         },
         {
@@ -161,7 +161,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Performance', '306 миль, около 492 км', '3,3 с', '57 990 $'],
           ],
           caption:
-            'По данным InsideEVs и TheChargePort, проверено 04.12.2026. EPA ближе к реальности, чем ' +
+            'Проверено 04.12.2026. EPA ближе к реальности, чем ' +
             'CLTC, поэтому цифры напрямую с китайскими не сравнивают.',
         },
         {
@@ -183,7 +183,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Версии', 'RWD, Long Range RWD и AWD, Performance, Y L', 'Standard, Premium, Performance, Y L'],
           ],
           caption:
-            'Стандарты разъёмов – по Wikipedia (NACS, GB/T), станции – по нашей статье о зарядке в ' +
+            'Стандарты разъёмов – NACS и GB/T, станции – по нашей статье о зарядке в ' +
             'Беларуси.',
         },
         {
@@ -214,7 +214,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
           t: 'p',
           text:
             'Паспортные 750 или 821 км – это CLTC, и зимой в Минске их не будет. Честнее смотреть на ' +
-            'оценки европейской базы EV Database: она считает расход для двух крайних случаев – ' +
+            'независимые европейские оценки: они считают расход для двух крайних случаев – ' +
             '+23 °C без кондиционера и −10 °C с включённым обогревом. Европейские версии по батарее ' +
             'близки к китайским, хотя ёмкость у отдельных партий отличается.',
         },
@@ -228,7 +228,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Performance, 79 кВт·ч', '580 км', '530 км', '445 км', '330 км', '385 км'],
           ],
           caption:
-            'EV Database, оценки для европейских версий 2025–2026 годов, полезная ёмкость батареи. ' +
+            'Независимые оценки для европейских версий 2025–2026 годов, полезная ёмкость батареи. ' +
             'Трасса – постоянные 110 км/ч. Проверено 04.12.2026.',
         },
         {
@@ -243,16 +243,16 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
         {
           t: 'p',
           text:
-            'Тепловой насос стоит на Model Y с запуска модели в 2020 году. По данным американской ' +
-            'компании Recurrent, собранным с реальных машин, Model Y при 0 °C и ниже сохраняет около ' +
+            'Тепловой насос стоит на Model Y с запуска модели в 2020 году. По данным ' +
+            'исследования реальных машин в США, Model Y при 0 °C и ниже сохраняет около ' +
             '86 % своего реального летнего запаса хода. В среднем по выборке из 20 моделей – около 80 %.',
         },
         {
           t: 'facts',
           items: [
-            { value: '86 %', label: 'запаса хода остаётся у Model Y при 0 °C и ниже, Recurrent' },
+            { value: '86 %', label: 'запаса хода остаётся у Model Y при 0 °C и ниже' },
             { value: '≈ 80 %', label: 'в среднем у электромобилей в той же выборке' },
-            { value: '325–340 км', label: 'Long Range по трассе при −10 °C, EV Database' },
+            { value: '325–340 км', label: 'Long Range по трассе при −10 °C' },
           ],
         },
         { t: 'h3', text: 'Как сохранить запас хода тесла зимой' },
@@ -305,7 +305,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Всего, с передним багажником', 'до 2 138 л'],
           ],
           caption:
-            'По руководству Tesla для обновлённой Model Y, базе CarNewsChina и EV Database. У ' +
+            'По руководству Tesla для обновлённой Model Y и независимым оценкам. У ' +
             'версий Standard и Premium цифры немного отличаются.',
         },
         {
@@ -354,7 +354,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
             ['Январь 2026', 'в Китае центральный экран 16 дюймов вместо 15,4'],
             ['Сентябрь 2026', 'в Китае начали продавать Model Y Performance'],
           ],
-          caption: 'По данным CnEVPost, CarNewsChina, InsideEVs и AutoBuzz.',
+          caption: 'Справочные данные на дату проверки.',
         },
         {
           t: 'p',
@@ -477,7 +477,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
     {
       q: 'Какой реальный запас хода у Tesla Model Y зимой?',
       a:
-        'По оценке EV Database при −10 °C с обогревом Model Y Long Range проезжает 380–395 км в ' +
+        'По независимой оценке при −10 °C с обогревом Model Y Long Range проезжает 380–395 км в ' +
         'смешанном цикле и 325–340 км по трассе на 110 км/ч. Версия RWD с батареей 60 кВт·ч – около ' +
         '315 и 270 км.',
     },
@@ -515,7 +515,7 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
     {
       q: 'Есть ли у Tesla Model Y тепловой насос?',
       a:
-        'Да, с запуска модели в 2020 году. По данным Recurrent, Model Y при 0 °C и ниже сохраняет ' +
+        'Да, с запуска модели в 2020 году. По данным исследования реальных машин, Model Y при 0 °C и ниже сохраняет ' +
         'около 86 % реального летнего запаса хода.',
     },
     {

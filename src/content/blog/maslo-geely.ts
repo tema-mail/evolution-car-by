@@ -132,7 +132,7 @@ export const masloGeely: BlogArticle = {
             ['EX5, EX2', 'электромотор', 'моторного масла нет', '–', '–'],
           ],
           caption:
-            'Источники: geely-motors.com (масла и жидкости), руководства Coolray, Monjaro, Tugella, ' +
+            'Источники: руководства Coolray, Monjaro, Tugella, ' +
             'Atlas Pro, регламенты ТО Geely Россия. Проверено 11.11.2026.',
         },
         {
@@ -323,7 +323,7 @@ export const masloGeely: BlogArticle = {
             ['EX5', 'редуктор электропривода', 'Shell E-Fluids E6 iDHTF', '0,85 л', 'уточняйте по VIN'],
           ],
           caption:
-            'Жидкости и объёмы – geely-motors.com и руководства Monjaro и Tugella, сроки – ' +
+            'Жидкости и объёмы – руководства Monjaro и Tugella, сроки – ' +
             'регламенты Geely Россия. «Не обслуживается» – жидкость рассчитана на весь ' +
             'срок службы узла.',
         },
@@ -453,7 +453,7 @@ export const masloGeely: BlogArticle = {
             ['Shell Helix Ultra Professional AS-L', '0W-20', 'заводская заливка, руководство Atlas Pro'],
             ['Shell Helix Ultra (SN, A3/B4)', '5W-40', 'запасной вариант для Atlas Pro выше –10 °C'],
           ],
-          caption: 'geely-motors.com и руководство Atlas Pro, проверено 11.11.2026.',
+          caption: 'Руководство Atlas Pro, проверено 11.11.2026.',
         },
         { t: 'h3', text: 'Масло Lopal 0W-20 для Geely: что брать' },
         {
