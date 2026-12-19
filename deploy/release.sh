@@ -67,6 +67,8 @@ grep -q "<loc>$PUBLIC_SITE_URL/" dist/sitemap.xml \
   || fail "нет deploy/htaccess – собрать: node scripts/gen-redirects.mjs htaccess > deploy/htaccess"
 pages=$(find dist -name index.html | wc -l | tr -d ' ')
 [[ "$pages" -gt 400 ]] || fail "страниц всего $pages – похоже на неполную сборку"
+python3 scripts/ssylki-razresheny.py dist \
+  || fail "на сайте чужие ссылки – можно только госисточники (правило Артёма 18.12.2026)"
 echo "   страниц: $pages, кабинет в сборке есть, домен в карте сайта свой"
 
 echo "3/4 заливка"

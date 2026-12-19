@@ -374,11 +374,6 @@ export const teslaModel3VersiiHighland: BlogArticle = {
   },
 
   sources: [
-    { label: 'Tesla China: Model 3 – запас хода CLTC, разгон, Performance', href: 'https://www.tesla.cn/model3', checked: '2026-12-16' },
-    { label: 'Tesla: Model 3 Performance – мощность и разгон', href: 'https://www.tesla.com/en_au/model3', checked: '2026-12-16' },
-    { label: 'Tesla: руководство Model 3 2024+ – размеры и объём багажника', href: 'https://www.tesla.com/ownersmanual/model3/en_cn/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html', checked: '2026-12-16' },
-    { label: 'Tesla: руководство Model 3 2017–2023 – размеры', href: 'https://www.tesla.com/ownersmanual/2017_2023_model3/en_cn/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html', checked: '2026-12-16' },
-    { label: 'Tesla: руководство Model 3 – высоковольтная батарея и зарядка', href: 'https://www.tesla.com/ownersmanual/model3/en_nl/GUID-7FE78D73-0A17-47C4-B21B-54F641FFAEF4.html', checked: '2026-12-16' },
     { label: 'EPA, fueleconomy.gov: Model 3 2019 – запас хода', href: 'https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2019&year2=2019&make=Tesla&baseModel=Model+3&srchtyp=ymm', checked: '2026-12-16' },
     { label: 'EPA, fueleconomy.gov: Model 3 2025–2026 – запас хода', href: 'https://www.fueleconomy.gov/feg/PowerSearch.do?action=PowerSearch&year1=2025&year2=2026&cbmkTesla=Tesla&cbvtelectric=Electric&rowLimit=50', checked: '2026-12-16' },
   ],

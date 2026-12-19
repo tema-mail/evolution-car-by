@@ -513,6 +513,5 @@ export const zeekr7xIzKitaya: BlogArticle = {
   },
 
   sources: [
-    { label: 'Zeekr Europe: документы соответствия – модуль TCAM в антенне на крыше 7X', href: 'https://www.zeekr.eu/en-se/compliance', checked: '2026-11-13' },
   ],
 };

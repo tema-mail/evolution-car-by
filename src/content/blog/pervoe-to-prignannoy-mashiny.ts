@@ -644,16 +644,6 @@ export const pervoeToPrignannoyMashiny: BlogArticle = {
 
   sources: [
     {
-      label: 'Kia Sportage (NQ5) – руководство владельца: плановое техобслуживание',
-      href: 'https://ownersmanual.kia.com/full_webhelp/NQ5/2022/ru_RU/topics/chapter8_4.html',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Tesla Model Y – руководство владельца для Китая: интервалы обслуживания',
-      href: 'https://www.tesla.cn/ownersmanual/modely/en_cn/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html',
-      checked: '2026-11-11',
-    },
-    {
       label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)',
       href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/',
       checked: '2026-11-11',

@@ -568,9 +568,5 @@ export const rekuperaciyaVElektromobile: BlogArticle = {
     { label: 'fueleconomy.gov: гибриды – рекуперация, выигрыш в городе и почти нулевой на трассе', href: 'https://www.fueleconomy.gov/feg/atv-hev.shtml', checked: '2026-12-04' },
     { label: 'Минэнерго США, FOTW #1360, 16.09.2024: КПД электромобиля 87–91 % против около 30 % у бензиновой машины', href: 'https://www.energy.gov/cmei/vehicles/articles/fotw-1360-sept-16-2024-typical-ev-87-91-efficient-compared-30-conventional', checked: '2026-12-04' },
     { label: 'fueleconomy.gov: Toyota RAV4 Hybrid AWD 2023 – 41 миля на галлон в городе, 38 на трассе', href: 'https://www.fueleconomy.gov/feg/noframes/46078.shtml', checked: '2026-12-04' },
-    { label: 'Toyota UK Magazine: как работает гибрид Toyota – зарядка от двигателя и рекуперации', href: 'https://mag.toyota.co.uk/how-does-toyota-hybrid-work/', checked: '2026-12-04' },
-    { label: 'Nissan USA, 19.07.2017: e-Pedal – 90 % поездок одной педалью', href: 'https://usa.nissannews.com/en-US/releases/simple-things-can-be-amazing', checked: '2026-12-04' },
-    { label: 'Руководство Hyundai Ioniq 5: уровни рекуперации 0–3 и i-PEDAL', href: 'https://ownersmanual.hyundai.com/full_webhelp/NE1a/2025/en_US/topic_zdn_2w2_mvb.html', checked: '2026-12-04' },
-    { label: 'Руководство Tesla Model Y: ограничение рекуперации на холодной батарее, прогрев, зимние шины, снег и лёд', href: 'https://www.tesla.com/ownersmanual/modely/en_us/GUID-F907200E-A619-4A95-A0CF-94E0D03BEBEF.html', checked: '2026-12-04' },
   ],
 };

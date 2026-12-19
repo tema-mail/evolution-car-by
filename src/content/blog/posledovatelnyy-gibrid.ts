@@ -513,7 +513,6 @@ export const posledovatelnyyGibrid: BlogArticle = {
   },
 
   sources: [
-    { label: 'BYD Japan: Super Hybrid – режимы EHS, прямой привод через сцепление, КПД 43,04 %', href: 'https://www.byd.com/jp/super-hybrid', checked: '2026-11-13' },
     { label: 'Постановление Совета Министров от 25.02.2026 № 93 – тарифы на электроэнергию для населения', href: 'https://etalonline.by/document/?regnum=C22600093', checked: '2026-11-13' },
   ],
 };

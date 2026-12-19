@@ -299,8 +299,5 @@ export const havalJolionIliGeelyCoolray: BlogArticle = {
   },
 
   sources: [
-    { label: 'Haval Jolion 2026: технические характеристики – сайт производителя', href: 'https://haval.ru/models/haval-jolion/', checked: '2026-12-16' },
-    { label: 'Geely New Coolray: мотор, коробка, размеры – geely.com', href: 'https://www.geely.com/en/models/new-coolray', checked: '2026-12-16' },
-    { label: 'Geely Coolray 2026: мотор и расход – сайт Geely в РФ', href: 'https://www.geely-motors.com/model/coolray-2026/', checked: '2026-12-16' },
   ],
 };

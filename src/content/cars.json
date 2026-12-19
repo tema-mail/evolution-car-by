@@ -151,10 +151,6 @@
       {
         "label": "Тип привода",
         "value": "4WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -603,10 +599,6 @@
       {
         "label": "Тип привода",
         "value": "4WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car?search=현대%20아이오닉5"
       }
     ],
     "countries": [
@@ -1749,10 +1741,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -1795,10 +1783,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -1841,10 +1825,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -1887,10 +1867,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -1979,10 +1955,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2025,10 +1997,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2071,10 +2039,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2117,10 +2081,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2163,10 +2123,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car?search=기아%20셀토스"
       }
     ],
     "countries": [
@@ -2255,10 +2211,6 @@
       {
         "label": "Тип привода",
         "value": "4WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2301,10 +2253,6 @@
       {
         "label": "Тип привода",
         "value": "AWD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car"
       }
     ],
     "countries": [
@@ -2347,10 +2295,6 @@
       {
         "label": "Тип привода",
         "value": "AWD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car?search=제네시스%20GV70"
       }
     ],
     "countries": [
@@ -2393,10 +2337,6 @@
       {
         "label": "Тип привода",
         "value": "AWD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car?search=제네시스%20GV80"
       }
     ],
     "countries": [
@@ -2439,10 +2379,6 @@
       {
         "label": "Тип привода",
         "value": "2WD"
-      },
-      {
-        "label": "Данные Encar",
-        "value": "https://car.encar.com/list/car?search=현대%20아이오닉6"
       }
     ],
     "countries": [
@@ -2833,7 +2769,7 @@
     "priceByn": 208332,
     "photo": "/img/cars/zeekr-001.jpg",
     "description": "2026 · Ultra+ · Электро · Постоянный полный · запас хода 730 км",
-    "note": "Поколение: I · 3-й рестайлинг Модификация: 103.0 kWh AWD (925 л.с.) Кузов: Лифтбек Количество мест: 5 Статус: В наличии Источник: https://salon.av.by/zeekr_001_14173",
+    "note": "Поколение: I · 3-й рестайлинг Модификация: 103.0 kWh AWD (925 л.с.) Кузов: Лифтбек Количество мест: 5 Статус: В наличии",
     "specs": [
       {
         "label": "Год выпуска",
@@ -3167,7 +3103,7 @@
     "priceByn": 118565,
     "photo": "/img/cars/li-auto-l6.jpg",
     "description": "2025 · pro · Бензин (гибрид) · Постоянный полный · запас хода 1 315 км",
-    "note": "Поколение: I Модификация: 1,5 SSR (408 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ Источник: https://salon.av.by/li-auto_l6_4126",
+    "note": "Поколение: I Модификация: 1,5 SSR (408 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ",
     "specs": [
       {
         "label": "Год выпуска",
@@ -3554,7 +3490,7 @@
     "priceByn": 56985,
     "photo": "/img/cars/byd-qin-plus-ev.jpg",
     "description": "2025 · Leading · Электро · Передний · запас хода 510 км",
-    "note": "Поколение: I Модификация: 57,6 kWh (136 л.с.) Кузов: Седан Количество мест: 5 Статус: Под заказ Источник: https://salon.av.by/byd_qin-plus-ev_4243",
+    "note": "Поколение: I Модификация: 57,6 kWh (136 л.с.) Кузов: Седан Количество мест: 5 Статус: Под заказ",
     "specs": [
       {
         "label": "Год выпуска",
@@ -3725,7 +3661,7 @@
     "priceByn": 87315,
     "photo": "/img/cars/byd-song-plus-ev.jpg",
     "description": "2025 · smart driving · Электро · Передний · запас хода 605 км",
-    "note": "Поколение: I · 3-й рестайлинг Модификация: 87,04 kWh (218 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ Источник: https://salon.av.by/byd_song-plus-ev_4129",
+    "note": "Поколение: I · 3-й рестайлинг Модификация: 87,04 kWh (218 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ",
     "specs": [
       {
         "label": "Год выпуска",
@@ -5084,7 +5020,7 @@
     "priceByn": 110293,
     "photo": "/img/cars/byd-sea-lion-07.jpg",
     "description": "2025 · Smart Air Edition 4WD · Электро · Постоянный полный · запас хода 550 км",
-    "note": "Поколение: I Модификация: 80,64 kWh 4WD (530 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ Источник: https://salon.av.by/byd_sea-lion-07_4241",
+    "note": "Поколение: I Модификация: 80,64 kWh 4WD (530 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Статус: Под заказ",
     "specs": [
       {
         "label": "Год выпуска",
@@ -5148,7 +5084,7 @@
     "priceByn": 101102,
     "photo": "/img/cars/geely-xingyue-l.jpg",
     "description": "2026 · Flagship · Бензин · Подключаемый полный",
-    "note": "Поколение: I · 2-й рестайлинг Модификация: 2.0 AT AWD (272 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Средний расход: 8,6 л Статус: Под заказ Источник: https://salon.av.by/geely_xingyue-l_12177",
+    "note": "Поколение: I · 2-й рестайлинг Модификация: 2.0 AT AWD (272 л.с.) Кузов: Внедорожник, 5 дверей Количество мест: 5 Средний расход: 8,6 л Статус: Под заказ",
     "specs": [
       {
         "label": "Год выпуска",
@@ -10061,86 +9997,6 @@
     "countries": [
       "europe",
       "usa"
-    ]
-  },
-  {
-    "slug": "skoda-superb",
-    "brand": "Skoda",
-    "title": "Skoda Superb",
-    "country": "europe",
-    "categories": [
-      "Автомобили из Европы"
-    ],
-    "availability": "on-order",
-    "powertrain": "petrol",
-    "year": "",
-    "priceUsd": null,
-    "priceByn": null,
-    "photo": "/img/cars/skoda-superb.webp",
-    "description": "Новое поколение Superb: огромный задний ряд и багажник, кузова лифтбек и универсал. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
-    "note": "",
-    "specs": [
-      {
-        "label": "Класс",
-        "value": "Лифтбек и универсал D-класса"
-      },
-      {
-        "label": "Кузов",
-        "value": "Лифтбек / универсал"
-      },
-      {
-        "label": "Тип двигателя",
-        "value": "Бензин или подключаемый гибрид iV"
-      },
-      {
-        "label": "Запас хода",
-        "value": "больше 120 км на электричестве (Superb iV)"
-      }
-    ],
-    "countries": [
-      "europe"
-    ]
-  },
-  {
-    "slug": "skoda-kodiaq",
-    "brand": "Skoda",
-    "title": "Skoda Kodiaq",
-    "country": "europe",
-    "categories": [
-      "Автомобили из Европы"
-    ],
-    "availability": "on-order",
-    "powertrain": "petrol",
-    "year": "",
-    "priceUsd": null,
-    "priceByn": null,
-    "photo": "/img/cars/skoda-kodiaq.webp",
-    "description": "Новое поколение Kodiaq: просторный семейный кроссовер с большим багажником. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
-    "note": "",
-    "specs": [
-      {
-        "label": "Класс",
-        "value": "Среднеразмерный кроссовер, 5–7 мест"
-      },
-      {
-        "label": "Кузов",
-        "value": "Кроссовер"
-      },
-      {
-        "label": "Тип двигателя",
-        "value": "Бензин или подключаемый гибрид iV"
-      },
-      {
-        "label": "Запас хода",
-        "value": "до 100 км на электричестве (Kodiaq iV)"
-      },
-      {
-        "label": "Мест",
-        "value": "5 или 7"
-      }
-    ],
-    "countries": [
-      "europe"
     ]
   },
   {

@@ -553,6 +553,5 @@ export const belgeeX50IGeelyCoolray: BlogArticle = {
   },
 
   sources: [
-    { label: 'Geely New Coolray: размеры, мотор, коробка – geely.com', href: 'https://www.geely.com/en/models/new-coolray', checked: '2026-11-11' },
   ],
 };

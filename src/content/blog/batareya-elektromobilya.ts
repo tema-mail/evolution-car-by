@@ -636,20 +636,5 @@ export const batareyaElektromobilya: BlogArticle = {
       href: 'https://www.energy.gov/cmei/vehicles/articles/fotw-1339-april-22-2024-plug-electric-vehicle-battery-replacements-due',
       checked: '2026-11-11',
     },
-    {
-      label: 'IEA Global EV Outlook 2025: Electric vehicle batteries (LFP и NMC)',
-      href: 'https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Zeekr Europe: гарантия на автомобиль и основную батарею',
-      href: 'https://www.zeekr.eu/en-se/contact',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Tesla: Vehicle Warranty – гарантия на батарею и привод',
-      href: 'https://www.tesla.com/en_EU/support/vehicle-warranty',
-      checked: '2026-11-11',
-    },
   ],
 };

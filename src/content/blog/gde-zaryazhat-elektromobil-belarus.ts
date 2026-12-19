@@ -742,16 +742,6 @@ export const gdeZaryazhatElektromobilBelarus: BlogArticle = {
 
   sources: [
     {
-      label: 'Malanka: официальный сайт сети и приложение MALANKA NEW (оплата, QR-код, пополнение баланса)',
-      href: 'https://malankabn.by/',
-      checked: '2026-11-11',
-    },
-    {
-      label: 'Malanka: карта зарядных станций (733 точки, 27 на М1 – выгрузка 11.11.2026)',
-      href: 'https://customer.malankabn.by/map',
-      checked: '2026-11-11',
-    },
-    {
       label: 'БЕЛТА, 09.03.2026: тарифы на зарядку электромобилей изменятся с 10 марта',
       href: 'https://belta.by/economics/view/tarify-na-uslugi-po-zarjadke-elektromobilej-izmenjatsja-s-10-marta-768450-2026/',
       checked: '2026-11-11',

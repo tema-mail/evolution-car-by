@@ -534,7 +534,6 @@ export const kiaCarnivalPokoleniya: BlogArticle = {
   },
 
   sources: [
-    { label: 'Kia Indonesia: характеристики Carnival (2 151 см³, 194 л.с., гибрид 245 л.с.)', href: 'https://www.kia.com/id/en/showroom/carnival/specification.html', checked: '2026-11-11' },
     { label: 'Минтранс Кореи: отзыв Carnival YP, сдвижные двери (24.05.2018)', href: 'https://m.korea.kr/briefing/pressReleaseView.do?newsId=156271115', checked: '2026-11-11' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-11-11' },
     { label: 'Pravo.by: новые ставки утилизационного сбора (постановление № 195)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-11-11' },

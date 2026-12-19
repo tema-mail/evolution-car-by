@@ -706,10 +706,5 @@ export const skolkoZhdatAvtoIzKitaya: BlogArticle = {
   },
 
   sources: [
-    {
-      label: 'Maersk: поправка 42-24 к кодексу IMDG – перевозка машин с батареями (06.01.2026)',
-      href: 'https://www.maersk.com/news/articles/2026/01/06/imdg-code-42-24-battery-vehicles-regulatory-changes',
-      checked: '2026-11-11',
-    },
   ],
 };

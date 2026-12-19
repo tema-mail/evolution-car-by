@@ -524,7 +524,6 @@ export const datchikDavleniyaVShinah: BlogArticle = {
     { label: 'EUR-Lex: Регламент ЕС 661/2009 – обязательная TPMS для легковых', href: 'https://eur-lex.europa.eu/eli/reg/2009/661/2019-04-24/eng', checked: '2026-12-04' },
     { label: 'EUR-Lex: Правила ООН № 141 (TPMS) – 20 % или 150 кПа, 10 минут', href: 'https://eur-lex.europa.eu/eli/reg/2018/1593/oj/eng', checked: '2026-12-04' },
     { label: 'Минтранс Кореи (MOLIT): обязательная TPMS – новые модели с 2013, остальные с 2015', href: 'https://www.molit.go.kr/USR/policyTarget/dtl.jsp?idx=492', checked: '2026-12-04' },
-    { label: 'Руководство Hyundai: TPMS – мигание лампы, запаска, герметик, радиопомехи', href: 'https://ownersmanual.hyundai.com/full_webhelp/CE1N/2025/ko_KR/id23C5E0QD0YK.html', checked: '2026-12-04' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-04' },
   ],
 };

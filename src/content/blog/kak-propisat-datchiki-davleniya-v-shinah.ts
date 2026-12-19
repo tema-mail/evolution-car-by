@@ -517,7 +517,6 @@ export const kakPropisatDatchikiDavleniyaVShinah: BlogArticle = {
 
   sources: [
     { label: 'EUR-Lex: Правила ООН № 141 (TPMS) – 20 % или 150 кПа, 10 минут', href: 'https://eur-lex.europa.eu/eli/reg/2018/1593/oj/eng', checked: '2026-12-06' },
-    { label: 'BYD: руководство владельца Atto 3 (2022), официальный PDF', href: "https://www.byd.com/material/BYD%20ATTO3%202022%20Owner's%20Manual-20251004-EN.pdf", checked: '2026-12-06' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-06' },
   ],
 };

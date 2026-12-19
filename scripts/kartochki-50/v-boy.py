@@ -28,11 +28,12 @@ KITAY = ['dongfeng-mage', 'toyota-land-cruiser', 'smart-3', 'nissan-n7', 'zeekr-
 VSE_18_12 = ['geely-atlas-pro', 'geely-okavango', 'geely-tugella', 'dongfeng-shine', 'haval-jolion', 'haval-m6',
              'changan-cs75-plus', 'changan-cs55-plus', 'toyota-camry', 'toyota-highlander', 'subaru-forester',
              'subaru-outback', 'mazda-cx-5', 'lexus-rx', 'hyundai-creta', 'kia-seltos', 'bmw-x6', 'porsche-cayenne',
-             'porsche-macan', 'audi-q8', 'skoda-superb', 'skoda-kodiaq', 'volkswagen-touareg', 'volkswagen-atlas',
+             'porsche-macan', 'audi-q8', 'volkswagen-touareg', 'volkswagen-atlas',
              'mercedes-benz-e-class', 'mercedes-benz-gls', 'tesla-model-s', 'tesla-model-x', 'jeep-grand-cherokee',
              'jeep-compass', 'ford-bronco-sport', 'ford-edge', 'jeep-cherokee', 'dodge-charger', 'ford-mustang-s650',
              'audi-q5-2024', 'audi-q3', 'bmw-m5', 'mini-cooper', 'hyundai-palisade-2025', 'volkswagen-tiguan-3',
              'renault-duster']
+# 18.12.2026, Артём: «все, кроме Шкоды, можно» – Skoda Superb и Kodiaq сняты с сайта, лежат в ozhidayut.json.
 V_BOY = TOP + KITAY + VSE_18_12
 
 # ПРАВИЛО АРТЁМА 11.12.2026: дубли не ставим. Если машина уже есть на сайте (та же машина, та же

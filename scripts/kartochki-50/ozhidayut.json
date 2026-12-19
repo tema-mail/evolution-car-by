@@ -140,5 +140,85 @@
     "countries": [
       "china"
     ]
+  },
+  {
+    "slug": "skoda-superb",
+    "brand": "Skoda",
+    "title": "Skoda Superb",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/skoda-superb.webp",
+    "description": "Новое поколение Superb: огромный задний ряд и багажник, кузова лифтбек и универсал. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Лифтбек и универсал D-класса"
+      },
+      {
+        "label": "Кузов",
+        "value": "Лифтбек / универсал"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или подключаемый гибрид iV"
+      },
+      {
+        "label": "Запас хода",
+        "value": "больше 120 км на электричестве (Superb iV)"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
+  },
+  {
+    "slug": "skoda-kodiaq",
+    "brand": "Skoda",
+    "title": "Skoda Kodiaq",
+    "country": "europe",
+    "categories": [
+      "Автомобили из Европы"
+    ],
+    "availability": "on-order",
+    "powertrain": "petrol",
+    "year": "",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/skoda-kodiaq.webp",
+    "description": "Новое поколение Kodiaq: просторный семейный кроссовер с большим багажником. Evolution Car возит автомобили из Европы и привезёт ту машину, которую хотите, – оставьте заявку.",
+    "note": "",
+    "specs": [
+      {
+        "label": "Класс",
+        "value": "Среднеразмерный кроссовер, 5–7 мест"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер"
+      },
+      {
+        "label": "Тип двигателя",
+        "value": "Бензин или подключаемый гибрид iV"
+      },
+      {
+        "label": "Запас хода",
+        "value": "до 100 км на электричестве (Kodiaq iV)"
+      },
+      {
+        "label": "Мест",
+        "value": "5 или 7"
+      }
+    ],
+    "countries": [
+      "europe"
+    ]
   }
 ]

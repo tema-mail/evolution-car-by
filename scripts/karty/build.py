@@ -261,6 +261,9 @@ def build_model(rs, html_src, tpl, cars, links):
     t_head, T, t_order, t_tail = tpl
     car_json = one(r'<script>window\.CAR=(\{.*?\});?</script>', tail, 'window.CAR').group(1)
     C = json.loads(car_json)
+    if 'sources' in C:  # правило Артёма 18.12.2026: на сайте только госисточники, источники конфигуратора не выводим
+        C.pop('sources')
+        tail = tail.replace(car_json, json.dumps(C, ensure_ascii=False), 1)
     N = C['name']
     short = N.split(' ', 1)[1] if ' ' in N else N
     hyb = C['type'] != 'bev'

@@ -322,6 +322,5 @@ export const geelyGalaxyModeli: BlogArticle = {
   },
 
   sources: [
-    { label: 'Geely: официальный конфигуратор Galaxy Starship 7 EV – версии и цены', href: 'https://matrix.geely.com/mall-design/overview/2063915996356849666', checked: '2026-12-07' },
   ],
 };

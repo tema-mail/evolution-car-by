@@ -477,10 +477,6 @@ export const datchikiDavleniyaShinChevroletEquinox: BlogArticle = {
 
   sources: [
     { label: 'NHTSA: бюллетень GM 16-NA-043 – частота датчиков 315 МГц (XL7) и 433 МГц (XL8)', href: 'https://static.nhtsa.gov/odi/tsbs/2016/SB-10082277-5448.pdf', checked: '2026-12-04' },
-    { label: 'GM Parts: Tire Pressure Monitor (XL7 – 314.9 MHz), 13540604', href: 'https://parts.gmc.com/product/gm-genuine-parts-tire-pressure-monitor-(xl7-3149mhz)-13540604', checked: '2026-12-04' },
-    { label: 'Chevrolet Accessories: Tire Pressure Monitor Sensor (XL8 – 433 MHz)', href: 'https://accessories.chevrolet.com/product/tire-pressure-monitor-sensor-(xl8-433-mhz)-84961888', checked: '2026-12-04' },
-    { label: 'Chevrolet Accessories: датчик давления 13556202 для Equinox 2025–2026', href: 'https://accessories.chevrolet.com/product/gm-genuine-parts-tire-pressure-indicator-sensor-13556202', checked: '2026-12-04' },
-    { label: 'GM TechLink: Unable to Learn Tire Pressure Monitor Sensors – Equinox 2025–2026 (31.07.2026)', href: 'https://gm-techlink.com/?p=21468', checked: '2026-12-04' },
     { label: 'БЕЛТА: какие шины считаются зимними по новым ПДД, рассказали в ГАИ (20.10.2025)', href: 'https://belta.by/society/view/kakie-shiny-schitajutsja-zimnimi-po-novym-pdd-rasskazali-v-gai-744096-2025/', checked: '2026-12-04' },
   ],
 };

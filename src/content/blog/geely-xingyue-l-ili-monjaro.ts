@@ -328,11 +328,6 @@ export const geelyXingyueLIliMonjaro: BlogArticle = {
   },
 
   sources: [
-    { label: 'Geely Monjaro: размеры, коробка, привод – geely.com', href: 'https://www.geely.com/en/models/monjaro', checked: '2026-12-16' },
-    { label: 'Geely Monjaro: мощность, момент, расход – сайт Geely в РФ', href: 'https://www.geely-motors.com/model/monjaro/', checked: '2026-12-16' },
-    { label: 'Geely: таблица характеристик Xingyue L 2025 (PDF)', href: 'https://www.geely.com/-/media/project/web-portal/parallel-car/xingyuel-01/geely-xingyue-l-dongfangyao-specification-table.pdf', checked: '2026-12-16' },
-    { label: 'Geely Xingyue L: версии, моторы и цены – официальный сайт', href: 'https://xingyue.geely.com/', checked: '2026-12-16' },
-    { label: 'Geely Xingyue L PLUS – официальный сайт', href: 'https://xingyue.geely.com/xingyuelplus', checked: '2026-12-16' },
     { label: 'ГТК: ставки таможенных платежей на легковые авто для физлиц', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-16' },
   ],
 };

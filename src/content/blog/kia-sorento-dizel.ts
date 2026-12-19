@@ -497,7 +497,6 @@ export const kiaSorentoDizel: BlogArticle = {
   },
 
   sources: [
-    { label: 'Hyundai Motor Group: Sorento 4 – Smartstream 2.2, 202 л.с., 8DCT, 14,3 км/л (17.03.2020)', href: 'https://www.hyundaimotorgroup.com/amp/CONT0000000000000907', checked: '2026-12-03' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-03' },
     { label: 'Pravo.by: ставки утилизационного сбора, постановление № 195', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-03' },
   ],

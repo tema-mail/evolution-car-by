@@ -503,6 +503,5 @@ export const teplovoyNasosVElektromobile: BlogArticle = {
   },
 
   sources: [
-    { label: 'Volkswagen Ireland: опциональный тепловой насос ID.3, ID.4, ID.5 на хладагенте R744', href: 'https://www.volkswagen.ie/en/electric-cars/software-and-technology/id-technology/heat-pump.html', checked: '2026-12-04' },
   ],
 };

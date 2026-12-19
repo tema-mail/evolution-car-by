@@ -316,6 +316,5 @@ export const bydYuanUpVersiiIZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'BYD UK: Atto 2 – багажник 400 и 1 340 л', href: 'https://byd.com/uk/electric-cars/atto-2', checked: '2026-12-07' },
   ],
 };

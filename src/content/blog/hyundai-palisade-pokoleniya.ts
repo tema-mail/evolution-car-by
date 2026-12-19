@@ -500,8 +500,6 @@ export const hyundaiPalisadePokoleniya: BlogArticle = {
   },
 
   sources: [
-    { label: 'Hyundai Korea: технические характеристики Palisade (LX2) – 2 199 и 3 778 см³, мощность, расход, масса', href: 'https://www.hyundai.com/kr/ko/vehicles/palisade/18lc/specifications.html', checked: '2026-12-04' },
-    { label: 'Hyundai Motor Group: старт продаж The All New Palisade – 2.5 турбо 281 л.с., гибрид 334 л.с., 9,7 км/л, цены (15.01.2025)', href: 'https://www.hyundaimotorgroup.com/ko/news/CONT0000000000167851', checked: '2026-12-04' },
     { label: 'ГТК: ввоз товаров для личного пользования с уплатой таможенных платежей', href: 'https://www.customs.gov.by/fizicheskim-litsam/vvoz-tovarov-dlya-lichnogo-polzovaniya-s-uplatoy-tamozhennykh-platezhey/', checked: '2026-12-04' },
     { label: 'Pravo.by: новые ставки утилизационного сбора (23.04.2026)', href: 'https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/april/93202/', checked: '2026-12-04' },
   ],

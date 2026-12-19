@@ -629,8 +629,5 @@ export const masloGeely: BlogArticle = {
   },
 
   sources: [
-    { label: 'Geely Россия: масла и технические жидкости по моделям (двигатель, спецификация, объём)', href: 'https://www.geely-motors.com/for-owners/liquid-oil/', checked: '2026-11-11' },
-    { label: 'Geely Россия: какое масло заливать в Geely Monjaro (интервалы, уровень масла)', href: 'https://www.geely-motors.com/blog/kakoe-maslo-zalivat-v-geely-monjaro/', checked: '2026-11-11' },
-    { label: 'Geely Россия: ТО-0 – 3 000 км или 3 месяца, замена масла после обкатки', href: 'https://www.geely-motors.com/for-owners/maintain-and-repair/to-0/', checked: '2026-11-11' },
   ],
 };

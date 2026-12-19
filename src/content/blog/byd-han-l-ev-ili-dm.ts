@@ -331,11 +331,6 @@ export const bydHanLEvIliDm: BlogArticle = {
   },
 
   sources: [
-    { label: 'BYD Europe: спецификация BYD HAN (PDF)', href: 'https://www.byd.com/material/byd-site/eu/product/han/han.pdf', checked: '2026-12-16' },
-    { label: 'BYD: платформа Super e, зарядка 1 000 кВт, предпродажа Han L', href: 'https://www.byd.com/en/news-list/BYD-Unveils-Super-e-Platform-Megawatt-Flash-Charging-Electric-Vehicles-Matching-Refueling-Speeds.html', checked: '2026-12-16' },
-    { label: 'BYD: страница Han L EV', href: 'https://www.byd.com/cn/dynasty-home/models/han/han-l-ev', checked: '2026-12-16' },
-    { label: 'BYD: страница Da Han EV', href: 'https://www.byd.com/cn/dynasty-home/models/han/da-han-ev', checked: '2026-12-16' },
-    { label: 'BYD: предпродажа Da Han, 21.08.2026', href: 'https://www.byd.com/cn/livedetail156', checked: '2026-12-16' },
     { label: 'BelTA: квота по беспошлинному ввозу электромобилей исчерпана', href: 'https://belta.by/society/view/kvota-po-besposhlinnomu-vvozu-fizlitsami-elektromobilej-ischerpana-gtk-799565-2026/', checked: '2026-12-16' },
   ],
 };

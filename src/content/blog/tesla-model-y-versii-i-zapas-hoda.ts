@@ -553,7 +553,5 @@ export const teslaModelYVersiiIZapasHoda: BlogArticle = {
   },
 
   sources: [
-    { label: 'Tesla: руководство Model Y – размеры и объём багажника', href: 'https://www.tesla.com/ownersmanual/modely/en_gb/GUID-1E76B638-7B12-4D9A-8767-94B7F1E92A0E.html', checked: '2026-12-04' },
-    { label: 'Tesla Model Y – руководство владельца для Китая: интервалы обслуживания', href: 'https://www.tesla.cn/ownersmanual/modely/en_cn/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html', checked: '2026-12-04' },
   ],
 };
