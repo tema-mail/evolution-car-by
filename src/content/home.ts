@@ -188,6 +188,7 @@ export const footer = {
       { label: 'Подобрать автомобиль', href: '/#final' },
       { label: 'Доставка и растаможка', href: '/dostavka-i-rastamozhka/' },
       { label: 'Калькулятор растаможки', href: '/customs-calculator/' },
+      { label: 'Авто из Беларуси в Россию', href: '/russia/' },
       { label: 'Сервис и гарантия', href: '/servis/' },
       { label: 'Для бизнеса', href: '/dlya-biznesa/' },
       { label: 'Для таксопарков', href: '/dlya-taksoparkov/' },

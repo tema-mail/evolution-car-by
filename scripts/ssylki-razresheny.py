@@ -19,7 +19,9 @@ import os, re, sys
 
 GOS = [r'(^|\.)gov(\.[a-z]{2})?$', r'(^|\.)gov\.by$', r'(^|\.)go\.kr$', r'(^|\.)korea\.kr$', r'(^|\.)government\.by$',
        r'(^|\.)pravo\.by$', r'(^|\.)etalonline\.by$', r'(^|\.)nbrb\.by$', r'(^|\.)belta\.by$', r'(^|\.)europa\.eu$',
-       r'(^|\.)president\.gov\.by$']
+       r'(^|\.)president\.gov\.by$',
+       # серия «из Беларуси в Россию» (19.12.2026): Правительство России и Евразийская экономическая комиссия
+       r'^government\.ru$', r'(^|\.)eec\.eaeunion\.org$', r'^eaeunion\.org$']
 SVOI = [r'(^|\.)evolutioncar\.by$', r'^t\.me$', r'(^|\.)instagram\.com$', r'(^|\.)tiktok\.com$', r'(^|\.)youtube\.com$',
         r'^wa\.me$', r'^viber\.click$', r'(^|\.)yandex\.(by|ru)$', r'(^|\.)deford-studio\.ru$', r'(^|\.)max\.ru$']
 SLUZH = [r'(^|\.)schema\.org$', r'(^|\.)w3\.org$', r'(^|\.)google\.com$']  # google.com – политика Метрики/GA в /policy/

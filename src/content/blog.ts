@@ -55,6 +55,8 @@ export interface BlogArticle {
   description: string;
   /** главный запрос статьи – один, чтобы не драться с услугами и каталогом */
   query: string;
+  /** соседние запросы кластера (Wordstat) – в meta keywords и keywords разметки; нет – берётся query */
+  keywords?: string;
   /** замеренный спрос: откуда и когда, либо «не замерен» – не выдумываем */
   demand: string;
   /** ответ на главный вопрос, 2–3 предложения: его забирают ИИ-ответы */
@@ -152,9 +154,47 @@ import { teslaModel3VersiiHighland } from './blog/tesla-model-3-versii-highland'
 import { geelyXingyueLIliMonjaro } from './blog/geely-xingyue-l-ili-monjaro';
 import { havalJolionIliGeelyCoolray } from './blog/haval-jolion-ili-geely-coolray';
 import { bydHanLEvIliDm } from './blog/byd-han-l-ev-ili-dm';
+import { elektromobilIzBelarusi } from './blog/elektromobil-iz-belarusi';
+import { avtoIzEvropyCherezBelarus } from './blog/avto-iz-evropy-cherez-belarus';
+import { tamozhennyyBrokerAvtoIzBelarusi } from './blog/tamozhennyy-broker-avto-iz-belarusi';
+import { rastamozhennayaMashinaVBelarusi } from './blog/rastamozhennaya-mashina-v-belarusi';
+import { nadoLiRastamozhivatAvtoIzBelarusi } from './blog/nado-li-rastamozhivat-avto-iz-belarusi';
+import { lgotnyyUtilsbor } from './blog/lgotnyy-utilsbor';
+import { postanovkaNaUchetAvtoIzBelarusi } from './blog/postanovka-na-uchet-avto-iz-belarusi';
+import { utilsborNaAvtoIzBelarusi } from './blog/utilsbor-na-avto-iz-belarusi';
+import { prignatMashinuIzBelarusi } from './blog/prignat-mashinu-iz-belarusi';
+import { avtoIzKirgiziiIKazahstana } from './blog/avto-iz-kirgizii-i-kazahstana';
+import { skolkoStoitMashinaIzBelarusi } from './blog/skolko-stoit-mashina-iz-belarusi';
+import { kupitNovuyuMashinuVBelarusi } from './blog/kupit-novuyu-mashinu-v-belarusi';
+import { kupitMashinuVBelarusiDlyaRossii } from './blog/kupit-mashinu-v-belarusi-dlya-rossii';
+import { sbktsIEptsAvtoIzBelarusi } from './blog/sbkts-i-epts-avto-iz-belarusi';
+import { rastamozhkaAvtoIzBelarusiVRossiyu } from './blog/rastamozhka-avto-iz-belarusi-v-rossiyu';
+import { kupitAvtoSProbegomVBelarusi } from './blog/kupit-avto-s-probegom-v-belarusi';
+import { belorusskieNomeraVRossii } from './blog/belorusskie-nomera-v-rossii';
+import { belgeeVRossii } from './blog/belgee-v-rossii';
+import { vnzhBelarusiDlyaRossiyan } from './blog/vnzh-belarusi-dlya-rossiyan';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  vnzhBelarusiDlyaRossiyan,
+  belgeeVRossii,
+  belorusskieNomeraVRossii,
+  kupitAvtoSProbegomVBelarusi,
+  rastamozhkaAvtoIzBelarusiVRossiyu,
+  sbktsIEptsAvtoIzBelarusi,
+  kupitMashinuVBelarusiDlyaRossii,
+  kupitNovuyuMashinuVBelarusi,
+  skolkoStoitMashinaIzBelarusi,
+  avtoIzKirgiziiIKazahstana,
+  prignatMashinuIzBelarusi,
+  utilsborNaAvtoIzBelarusi,
+  postanovkaNaUchetAvtoIzBelarusi,
+  lgotnyyUtilsbor,
+  nadoLiRastamozhivatAvtoIzBelarusi,
+  rastamozhennayaMashinaVBelarusi,
+  tamozhennyyBrokerAvtoIzBelarusi,
+  avtoIzEvropyCherezBelarus,
+  elektromobilIzBelarusi,
   bydHanLEvIliDm,
   havalJolionIliGeelyCoolray,
   geelyXingyueLIliMonjaro,

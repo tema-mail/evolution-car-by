@@ -21,6 +21,8 @@ interface Props {
   /** Марка машины – в кабинете это категория заявки */
   car?: string;
   brand?: string;
+  /** Страна телефона по умолчанию: BY, на странице для россиян (/russia/) – RU */
+  defaultCountry?: 'BY' | 'RU';
 }
 
 export default function LeadForm({
@@ -32,10 +34,11 @@ export default function LeadForm({
   success,
   layout = 'compact',
   source,
+  defaultCountry = 'BY',
 }: Props) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [country, setCountry] = useState('BY');
+  const [country, setCountry] = useState<string>(defaultCountry);
   const [company, setCompany] = useState(''); // ловушка для роботов, человек её не видит
   const [agreed, setAgreed] = useState(false);
   const [status, setStatus] = useState<Status>('idle');
