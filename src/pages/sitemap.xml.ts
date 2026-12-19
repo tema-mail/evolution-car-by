@@ -17,6 +17,7 @@ const paths = [
   '/partneram/',
   ...directions.map((d) => `/${d.slug}/`),
   '/dostavka-i-rastamozhka/',
+  '/customs-calculator/',
   '/servis/',
   '/faq/',
   '/faq/usa/',

@@ -187,6 +187,7 @@ export const footer = {
       { label: 'Рассчитать стоимость', href: '/#cost' },
       { label: 'Подобрать автомобиль', href: '/#final' },
       { label: 'Доставка и растаможка', href: '/dostavka-i-rastamozhka/' },
+      { label: 'Калькулятор растаможки', href: '/customs-calculator/' },
       { label: 'Сервис и гарантия', href: '/servis/' },
       { label: 'Для бизнеса', href: '/dlya-biznesa/' },
       { label: 'Для таксопарков', href: '/dlya-taksoparkov/' },

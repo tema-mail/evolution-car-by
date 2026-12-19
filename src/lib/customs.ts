@@ -123,12 +123,12 @@ export function etp(priceEur: number, cc: number, age: AgeGroup): { eur: number;
     const byPct = priceEur * t.pct;
     const byCc = cc * t.minPerCc;
     return byCc > byPct
-      ? { eur: byCc, method: `${t.minPerCc} € за 1 см³ (минимум выше ${Math.round(t.pct * 100)} % от стоимости)` }
+      ? { eur: byCc, method: `${String(t.minPerCc).replace('.', ',')} € за 1 см³ (минимум выше ${Math.round(t.pct * 100)} % от стоимости)` }
       : { eur: byPct, method: `${Math.round(t.pct * 100)} % от стоимости` };
   }
   const row = CC_TIERS.find((x) => cc <= x[0])!;
   const perCc = age === '3to5' ? row[1] : row[2];
-  return { eur: cc * perCc, method: `${perCc} € за 1 см³` };
+  return { eur: cc * perCc, method: `${String(perCc).replace('.', ',')} € за 1 см³` };
 }
 
 export function calcCustoms(i: CustomsInput): CustomsResult {
@@ -204,10 +204,10 @@ export const TURNKEY: {
   services: null,
 };
 
-export const DIRECTIONS: Array<{ code: string; label: string; currency: string }> = [
-  { code: 'china', label: 'Китай', currency: 'CNY' },
-  { code: 'korea', label: 'Корея', currency: 'KRW' },
-  { code: 'usa', label: 'США', currency: 'USD' },
-  { code: 'europa', label: 'Европа', currency: 'EUR' },
-  { code: 'japan', label: 'Япония', currency: 'JPY' },
+export const DIRECTIONS: Array<{ code: string; label: string; from: string; currency: string }> = [
+  { code: 'china', label: 'Китай', from: 'из Китая', currency: 'CNY' },
+  { code: 'korea', label: 'Корея', from: 'из Кореи', currency: 'KRW' },
+  { code: 'usa', label: 'США', from: 'из США', currency: 'USD' },
+  { code: 'europa', label: 'Европа', from: 'из Европы', currency: 'EUR' },
+  { code: 'japan', label: 'Япония', from: 'из Японии', currency: 'JPY' },
 ];

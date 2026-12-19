@@ -48,7 +48,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
   const [ratesDate, setRatesDate] = useState(initDate);
   const [direction, setDirection] = useState(preset.direction ?? 'china');
   const [currency, setCurrency] = useState(preset.currency ?? DIRECTIONS.find((d) => d.code === (preset.direction ?? 'china'))!.currency);
-  const [price, setPrice] = useState(preset.price ? String(preset.price) : '');
+  const [price, setPrice] = useState(preset.price ? preset.price.toLocaleString('ru-RU').replace(/\s/g, ' ') : '');
   const [engine, setEngine] = useState<Engine>(preset.engine ?? 'petrol');
   const [cc, setCc] = useState(preset.cc ? String(preset.cc) : '');
   const [year, setYear] = useState(preset.year ?? now.getFullYear());
@@ -99,7 +99,8 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
 
   const usd = (byn: number) => fmt(byn / rates.USD);
   const years = Array.from({ length: 12 }, (_, i) => now.getFullYear() - i);
-  const dirLabel = DIRECTIONS.find((d) => d.code === direction)?.label ?? '';
+  const dir = DIRECTIONS.find((d) => d.code === direction);
+  const dirLabel = dir?.label ?? '';
 
   const summary = res
     ? [
@@ -140,7 +141,13 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
               inputMode="decimal"
               placeholder="например, 150 000"
               value={price}
-              onInput={(e) => setPrice((e.target as HTMLInputElement).value)}
+              onInput={(e) => {
+                const el = e.target as HTMLInputElement;
+                const digits = el.value.replace(/[^\d]/g, '').slice(0, 12);
+                const pretty = digits ? Number(digits).toLocaleString('ru-RU').replace(/\s/g, ' ') : '';
+                el.value = pretty;
+                setPrice(pretty);
+              }}
             />
             <select class="cc__select cc__select--cur" aria-label="Валюта" value={currency} onChange={(e) => setCurrency((e.target as HTMLSelectElement).value)}>
               {CURRENCIES.map((c) => (
@@ -248,7 +255,7 @@ export default function CustomsCalculator({ rates: initRates, ratesDate: initDat
                 </p>
               ) : (
                 <p class="cc__hint">
-                  Доставку {dirLabel ? `из направления «${dirLabel}»` : ''} и оформление назовём в расчёте – цена под ключ фиксируется в договоре до оплаты.
+                  Доставку {compact ? '' : `${dir?.from ?? ''} `}и оформление назовём в расчёте – цена под ключ фиксируется в договоре до оплаты.
                 </p>
               )}
             </div>
