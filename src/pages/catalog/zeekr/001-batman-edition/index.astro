@@ -15,6 +15,11 @@ import { breadcrumbsLd, carKeywords } from '../../../../lib/seo';
 import '../../../../styles/theme-v1.css';
 import html from '../../../../content/osobye/zeekr-001-batman-edition.html?raw';
 import data from '../../../../content/osobye/zeekr-001-batman-edition.json';
+import cssText from '../../../../../public/kartochki/zeekr-001-batman-edition/bme.css?raw';
+import { createHash } from 'node:crypto';
+
+// версия стилей по содержимому: хостинг держит css сутки, без неё после правки видна старая вёрстка
+const CSS_V = createHash('md5').update(cssText).digest('hex').slice(0, 8);
 
 const car = cars.find((c) => c.slug === data.slug);
 if (!car) throw new Error(`Нет машины ${data.slug} в cars.json`);
@@ -43,7 +48,7 @@ const FONT = '/kartochki/zeekr-001-batman-edition/fonts/';
   <Fragment slot="head">
     <link rel="preload" as="image" href={data.preload[0]} media="(min-width:761px)" />
     <link rel="preload" as="image" href={data.preload[1]} media="(max-width:760px)" />
-    <link rel="stylesheet" href="/kartochki/zeekr-001-batman-edition/bme.css" />
+    <link rel="stylesheet" href={`/kartochki/zeekr-001-batman-edition/bme.css?v=${CSS_V}`} />
   </Fragment>
   <Header />
   <Breadcrumbs crumbs={crumbs} />
