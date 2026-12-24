@@ -1,0 +1,187 @@
+{
+ "slug": "zeekr-001-batman-edition",
+ "url": "/catalog/zeekr/001-batman-edition/",
+ "title": "ZEEKR 001 Batman Edition 2027 – купить в Минске под заказ из Китая | Evolution Car",
+ "description": "Купить ZEEKR 001 Batman Edition 2027 в Минске под заказ из Китая: заводская серия с DC, карбон, Brembo, бэт-сигнал. Цена под ключ, утильсбор и растаможка – расчёт за 1 день.",
+ "ogImage": "/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-og.jpg",
+ "preload": [
+  "/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-szadi-2400.webp",
+  "/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-szadi-1200.webp"
+ ],
+ "jsonLd": [
+  {
+   "@type": "Car",
+   "@id": "https://evolutioncar.by/catalog/zeekr/001-batman-edition/#car",
+   "name": "ZEEKR 001 Batman Edition 2027",
+   "alternateName": [
+    "Zeekr 001 Бэтмен",
+    "Зикр 001 Batman Edition",
+    "极氪001 蝙蝠侠限量套装"
+   ],
+   "brand": {
+    "@type": "Brand",
+    "name": "Zeekr"
+   },
+   "manufacturer": {
+    "@type": "Organization",
+    "name": "Zeekr"
+   },
+   "model": "001",
+   "vehicleModelDate": "2027",
+   "bodyType": "Лифтбек (шутинг-брейк)",
+   "itemCondition": "https://schema.org/NewCondition",
+   "fuelType": "Электричество",
+   "vehicleSeatingCapacity": 5,
+   "numberOfDoors": 5,
+   "color": [
+    "Чёрный «Полярная ночь»",
+    "Матовый серый «Скала»"
+   ],
+   "vehicleEngine": {
+    "@type": "EngineSpecification",
+    "enginePower": {
+     "@type": "QuantitativeValue",
+     "value": 370,
+     "unitCode": "KWT"
+    }
+   },
+   "wheelbase": {
+    "@type": "QuantitativeValue",
+    "value": 3005,
+    "unitCode": "MMT"
+   },
+   "width": {
+    "@type": "QuantitativeValue",
+    "value": 1999,
+    "unitCode": "MMT"
+   },
+   "image": [
+    "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-speredi-2400.webp",
+    "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-szadi-2400.webp",
+    "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/img/zeekr-001-batman-edition-salon-1000.webp"
+   ],
+   "description": "Заводская ограниченная серия ZEEKR 001 2027 модельного года, сделанная вместе с DC: аэродинамический обвес, крыло и корпуса зеркал из кованого карбона, жёлтые суппорты Brembo, диски 21 или 22 дюйма, салон с жёлтыми ремнями и отделкой Dinamica, проекция бэт-сигнала и тема Бэтмена на всех экранах.",
+   "offers": {
+    "@type": "Offer",
+    "url": "https://evolutioncar.by/catalog/zeekr/001-batman-edition/",
+    "availability": "https://schema.org/PreOrder",
+    "seller": {
+     "@type": "AutoDealer",
+     "name": "Evolution Car",
+     "url": "https://evolutioncar.by/"
+    }
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "ZEEKR 001 Batman Edition – тизер «Готэм»",
+   "description": "Официальный тизер Zeekr и DC: ночной Готэм и анонс ZEEKR 001 Batman Edition 2027.",
+   "thumbnailUrl": "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/video/poster-gotham.webp",
+   "uploadDate": "2026-12-23",
+   "duration": "PT1M9S",
+   "contentUrl": "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/video/zeekr-001-batman-edition-teaser-gotham.mp4"
+  },
+  {
+   "@type": "VideoObject",
+   "name": "ZEEKR 001 Batman Edition – проекция бэт-сигнала",
+   "description": "Подсветка из наружных зеркал рисует на земле знак Бэтмена, когда владелец подходит к машине.",
+   "thumbnailUrl": "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/video/poster-proekciya.webp",
+   "uploadDate": "2026-12-23",
+   "duration": "PT30S",
+   "contentUrl": "https://evolutioncar.by/kartochki/zeekr-001-batman-edition/video/zeekr-001-batman-edition-teaser-proekciya.mp4"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Сколько стоит ZEEKR 001 Batman Edition?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официальную цену пакета Batman Edition Zeekr пока не объявил: предзаказ в Китае открыт 24 декабря 2026 года без цены, выход – 8 января 2027 года. Цену под ключ в Минске Evolution Car считает в день запроса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько стоит ZEEKR 001 Batman Edition в Беларуси?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Цена ZEEKR 001 Batman Edition в Беларуси складывается из цены машины в Китае, доставки до Минска, таможенных платежей и оформления. Для нового электромобиля это пошлина 15 %, НДС 0 %, утилизационный сбор 624,92 BYN и таможенный сбор 120 BYN – ставки на декабрь 2026 года. Льгота по указу № 140 уменьшает пошлину и налоги наполовину. Итог одной суммой в BYN и USD Evolution Car называет в день запроса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где купить ZEEKR 001 Batman Edition в Минске?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Купить ZEEKR 001 Batman Edition в Минске можно под заказ в автосалоне Evolution Car: проспект Машерова, 15/4, ежедневно с 09:00 до 18:00. В наличии в Беларуси серии пока нет – выдачи в Китае начинаются 8 января 2027 года, машину привозим под конкретного покупателя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как заказать ZEEKR 001 Batman Edition?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы заказать ZEEKR 001 Batman Edition, оставьте заявку на сайте или позвоните по номеру +375 (29) 135-88-88. Менеджер согласует цвет, колёса и комплектацию, назовёт цену под ключ и срок. После договора Evolution Car бронирует машину в Китае, выкупает её, привозит в Минск и растамаживает."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда ZEEKR 001 Batman Edition можно будет получить в Минске?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Официальный выход и первые выдачи в Китае – 8 января 2027 года. От подтверждения заказа до выдачи в Минске из Китая проходит 4–7 недель, срок прописываем в договоре."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой утильсбор на ZEEKR 001 Batman Edition в Беларуси?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Утилизационный сбор на новый ZEEKR 001 Batman Edition при ввозе в Беларусь физическим лицом – 624,92 BYN. Это ставка для автомобилей не старше 3 лет по постановлению Совмина № 195 от 23.04.2026, она не зависит от мощности и цены машины. В расчёт Evolution Car под ключ утильсбор уже включён."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой утильсбор на ZEEKR 001 Batman Edition в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В России утильсбор зависит от мощности и возраста машины. У ZEEKR 001 2027 года мощность от 370 кВт (около 503 л.с.), поэтому под льготный расчёт для частных лиц он не проходит – сбор считают по общей шкале для мощных электромобилей. Ставки меняются вместе с редакцией постановления, поэтому точную сумму на день ввоза Evolution Car считает по документам машины при заявке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем Batman Edition отличается от обычного ZEEKR 001?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Техника та же, что у ZEEKR 001 2027 года. Отличаются более 70 деталей: обвес с жёлтыми полосами, крыло и корпуса зеркал из кованого карбона, жёлтые суппорты Brembo, затемнённые диски 21 или 22 дюйма, салон с отделкой Dinamica и жёлтыми ремнями, проекция бэт-сигнала из зеркал, тема Бэтмена на четырёх экранах и подарочный набор владельца."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько машин ZEEKR 001 Batman Edition выпустят?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zeekr называет серию глобально ограниченной, точный тираж обещал объявить на старте продаж. В китайских СМИ звучит цифра 1000 машин, официально она пока не подтверждена."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой запас хода и зарядка у ZEEKR 001 Batman Edition?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Все версии ZEEKR 001 2027 года получили 900-вольтовую платформу: на мегаваттной станции Zeekr заряд с 10 до 80 % занимает около 5,5 минуты. Запас хода по циклу CLTC Zeekr опубликует в таблице комплектаций к 8 января 2027 года."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли заказать Batman Edition в матовом сером цвете?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Пакет предлагают в двух цветах кузова: чёрном «Полярная ночь» и матовом сером «Скала»."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -138,6 +138,7 @@ import { bydSongLDmIIliEv } from './blog/byd-song-l-dm-i-ili-ev';
 import { zeekr9xVersiiICena } from './blog/zeekr-9x-versii-i-cena';
 import { avatr07IliAvatr11 } from './blog/avatr-07-ili-avatr-11';
 import { zeekrXVersiiIZapasHoda } from './blog/zeekr-x-versii-i-zapas-hoda';
+import { zeekr001BatmanEditionObzor } from './blog/zeekr-001-batman-edition-obzor';
 import { kakPropisatDatchikiDavleniyaVShinah } from './blog/kak-propisat-datchiki-davleniya-v-shinah';
 import { leapmotorC11Review } from './blog/leapmotor-c11-review';
 import { geelyAtlasIliMonjaro } from './blog/geely-atlas-ili-monjaro';
@@ -181,6 +182,7 @@ import { rastamozhkaAvto2027 } from './blog/rastamozhka-avto-2027';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  zeekr001BatmanEditionObzor,
   lgotnayaRastamozhkaUkaz140,
   rastamozhkaAvtoIzEvropy,
   rastamozhkaAvtoIzSsha,

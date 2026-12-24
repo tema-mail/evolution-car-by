@@ -1,0 +1,138 @@
+---
+/**
+ * ZEEKR 001 Batman Edition 2027 – карточка со своим оформлением (Артём 24.12.2026: «ставим этот вариант»,
+ * тест tema-mail.github.io/razbory/zeekr-001-batman-882b21cd/v2/). Цена – «по запросу», пока Zeekr её не объявил.
+ * Разметка блоков – src/content/osobye/zeekr-001-batman-edition.html, мета и schema.org – .json рядом,
+ * стили (всё под .bme, классы с приставкой b-) и файлы – public/kartochki/zeekr-001-batman-edition/.
+ * Шапка, подвал, крошки, аналитика и согласие на cookie – общие с сайтом.
+ */
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Header from '../../../../components/v1/Header.astro';
+import Footer from '../../../../components/v1/Footer.astro';
+import Breadcrumbs from '../../../../components/v1/Breadcrumbs.astro';
+import { cars, carPath, brandPath } from '../../../../content/cars';
+import { breadcrumbsLd, carKeywords } from '../../../../lib/seo';
+import '../../../../styles/theme-v1.css';
+import html from '../../../../content/osobye/zeekr-001-batman-edition.html?raw';
+import data from '../../../../content/osobye/zeekr-001-batman-edition.json';
+
+const car = cars.find((c) => c.slug === data.slug);
+if (!car) throw new Error(`Нет машины ${data.slug} в cars.json`);
+const crumbs = [
+  { name: 'Главная', href: '/' },
+  { name: 'Каталог автомобилей', href: '/catalog/' },
+  { name: car.brand, href: brandPath(car.brand) },
+  { name: car.title, href: carPath(car) },
+];
+const jsonLd = [breadcrumbsLd(crumbs), { '@context': 'https://schema.org', '@graph': data.jsonLd }];
+const keywords = [carKeywords(car), 'Зикр 001 Бэтмен', 'Zeekr Batman', 'ZEEKR 001 Batman Edition купить', 'ZEEKR 001 Batman Edition цена'].join(', ');
+const FONT = '/kartochki/zeekr-001-batman-edition/fonts/';
+---
+
+<BaseLayout
+  theme="v1"
+  title={data.title}
+  description={data.description}
+  canonical={new URL(data.url, Astro.site).href}
+  ogImage={data.ogImage}
+  ogImageAlt="ZEEKR 001 Batman Edition 2027 – чёрный лифтбек на жёлтом фоне"
+  ogImageSize={[1200, 630]}
+  keywords={keywords}
+  jsonLd={jsonLd}
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={data.preload[0]} media="(min-width:761px)" />
+    <link rel="preload" as="image" href={data.preload[1]} media="(max-width:760px)" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href={FONT + 'unbounded-cyrillic-0.woff2'} />
+    <link rel="stylesheet" href="/kartochki/zeekr-001-batman-edition/bme.css" />
+  </Fragment>
+  <Header />
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="bme" data-brand={car.brand} set:html={html} />
+  <Footer />
+</BaseLayout>
+
+<script>
+  import { submitLead, goToThanks } from '../../../../lib/submit';
+  import { detectCountry, parsePhoneInput, fullPhone, nationalFilled } from '../../../../lib/phone';
+
+  const root = document.querySelector('.bme') as HTMLElement;
+  const $ = <T extends Element>(sel: string) => root.querySelector(sel) as T;
+
+  // появление блоков при прокрутке
+  const io = new IntersectionObserver((list) => list.forEach((x) => {
+    if (x.isIntersecting) { x.target.classList.add('b-in'); io.unobserve(x.target); }
+  }), { threshold: 0.12 });
+  root.querySelectorAll('.b-rv').forEach((el) => io.observe(el));
+
+  // фото крупно – попапом с крестиком
+  const lb = $<HTMLElement>('#lb');
+  const lbImg = lb.querySelector('img') as HTMLImageElement;
+  root.querySelectorAll<HTMLElement>('[data-full]').forEach((f) => {
+    f.addEventListener('click', () => {
+      lbImg.src = f.dataset.full || '';
+      lbImg.alt = f.querySelector('img')?.alt || '';
+      lb.classList.add('b-on');
+    });
+  });
+  lb.addEventListener('click', (e) => { if ((e.target as HTMLElement).tagName !== 'IMG') lb.classList.remove('b-on'); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('b-on'); });
+
+  // видео грузится только по нажатию
+  root.querySelectorAll<HTMLButtonElement>('[data-play]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const v = b.parentElement?.querySelector('video');
+      b.remove();
+      v?.play();
+    });
+  });
+
+  // заявка – в приёмник сайта, как у всех карточек
+  const form = $<HTMLFormElement>('#bme-form');
+  const name = $<HTMLInputElement>('#n');
+  const phone = $<HTMLInputElement>('#p');
+  const code = $<HTMLSelectElement>('#pc');
+  const agree = $<HTMLInputElement>('#ag');
+  const btn = $<HTMLButtonElement>('#sb');
+  const err = $<HTMLElement>('#er');
+  const ok = $<HTMLElement>('#ok');
+  let iso = detectCountry();
+  code.value = iso;
+  code.addEventListener('change', () => { iso = code.value; phone.value = parsePhoneInput(phone.value.replace(/^\+\d*\s?/, ''), iso).national; });
+  phone.addEventListener('input', () => {
+    const r = parsePhoneInput(phone.value, iso);
+    iso = r.iso; code.value = iso; phone.value = r.national;
+  });
+  agree.addEventListener('change', () => { btn.disabled = !agree.checked; });
+  const fail = (t: string) => { err.textContent = t; err.style.display = 'block'; };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.style.display = 'none';
+    if (!name.value.trim()) return fail('Напишите, как к вам обращаться');
+    if (!nationalFilled(phone.value, iso)) return fail('Укажите номер телефона полностью');
+    if (!agree.checked) return fail('Отметьте согласие на обработку данных');
+    const color = ($<HTMLSelectElement>('#c')).value;
+    const goal = ($<HTMLSelectElement>('#g')).value;
+    btn.disabled = true;
+    btn.textContent = 'Отправляем…';
+    const sent = await submitLead({
+      name: name.value.trim(),
+      phone: fullPhone(phone.value, iso),
+      source: `Карточка ZEEKR 001 Batman Edition: ${goal.toLowerCase()} – цвет ${color}`,
+      consent: true,
+      car: 'ZEEKR 001 Batman Edition',
+      brand: root.dataset.brand || 'Zeekr',
+      company: ($<HTMLInputElement>('#hp')).value,
+    });
+    if (sent) {
+      try { sessionStorage.setItem('ec-lead-sent', '1'); } catch { /* приватный режим */ }
+      ok.style.display = 'block';
+      goToThanks();
+    } else {
+      btn.disabled = false;
+      btn.textContent = 'Заказать расчёт';
+      fail('Не удалось отправить. Позвоните: +375 (29) 135-88-88 или напишите в Telegram.');
+    }
+  });
+</script>

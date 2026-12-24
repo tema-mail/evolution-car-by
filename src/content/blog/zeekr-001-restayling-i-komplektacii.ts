@@ -33,6 +33,7 @@ export const zeekr001RestaylingIKomplektacii: BlogArticle = {
     'до 810 км по CLTC при той же внешности и стартовой цене в Китае 269 800 юаней. Новый 001 2026 ' +
     'Ultra+ у нас в наличии – ориентир 68 000 $ (208 332 BYN), остальные годы посчитаем под ваш случай.',
   published: '2026-12-04',
+  updated: '2026-12-24',
 
   sections: [
     {
@@ -547,14 +548,16 @@ export const zeekr001RestaylingIKomplektacii: BlogArticle = {
     {
       q: 'Будет ли Zeekr 001 2027?',
       a:
-        'Zeekr планирует обновление в первом квартале 2027 года с тем же кузовом и 900 В. Цены и состав ' +
-        'версий пока не объявлены.',
+        'Да: предзаказ на ZEEKR 001 2027 года в Китае открыт 24 декабря 2026 года, выход – 8 января 2027-го. ' +
+        'Кузов прежний, 900 В во всех версиях, цены пока не объявлены. Вместе с ним вышла серия ZEEKR 001 ' +
+        'Batman Edition с DC.',
     },
   ],
 
   links: [
     { label: 'Zeekr 001 в каталоге', href: '/catalog/zeekr/001/', note: 'Ultra+ 2026 в наличии' },
     { label: 'Zeekr 001 FR', href: '/catalog/zeekr/001-fr/', note: 'спортивная версия' },
+    { label: 'ZEEKR 001 Batman Edition', href: '/blog/zeekr-001-batman-edition-obzor/', note: 'серия с DC: что изменилось' },
     { label: 'Все модели Zeekr', href: '/catalog/zeekr/', note: '001, 007, 7X, 9X, X и 009' },
     { label: 'Электромобили в каталоге', href: '/catalog/elektromobili/', note: 'что можем привезти' },
     { label: 'Автомобили из Китая', href: '/china/', note: 'как привозим и проверяем' },

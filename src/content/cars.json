@@ -7084,6 +7084,64 @@
     ]
   },
   {
+    "slug": "zeekr-001-batman-edition",
+    "brand": "Zeekr",
+    "title": "Zeekr 001 Batman Edition",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "ev",
+    "year": "2027",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/zeekr-001-batman-edition.webp",
+    "description": "Ограниченная серия Zeekr × DC · лифтбек · 900 В, 10–80 % за 5,5 мин · предзаказ",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2027"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Электро"
+      },
+      {
+        "label": "Кузов",
+        "value": "Лифтбек"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Мощность",
+        "value": "370 кВт, задний привод (новая версия)"
+      },
+      {
+        "label": "Зарядка",
+        "value": "900 В, 10–80 % около 5,5 мин"
+      },
+      {
+        "label": "Колёса",
+        "value": "22″ + Brembo 6 поршней или 21″ + Brembo 4 поршня"
+      },
+      {
+        "label": "Выход",
+        "value": "08.01.2027"
+      }
+    ]
+  },
+  {
     "slug": "zeekr-007-gt",
     "brand": "Zeekr",
     "title": "Zeekr 007 GT",
