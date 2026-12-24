@@ -89,18 +89,20 @@
 .bme .b-btn-o{background:#ffd400;color:#0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
 .bme .b-btn-o:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 #0a0a0a}
 .bme .b-t-dark .b-btn-y{background:#ffd400;color:#0a0a0a;border-color:#ffd400;box-shadow:6px 6px 0 #f3eee2}
-.bme .b-hero{min-height:clamp(500px,calc(100svh - 200px),820px);padding:0;overflow:hidden;background:linear-gradient(#ad6a01,#dc9d06 45%,#f5c734);color:#0a0a0a;display:flex;flex-direction:column;justify-content:space-between}
+.bme .b-hero{min-height:min(880px,calc(100svh - 120px));padding:0;overflow:hidden;background:linear-gradient(#ad6a01,#dc9d06 45%,#f5c734);color:#0a0a0a;display:flex;flex-direction:column;justify-content:space-between}
 .bme .b-hero .b-bg{position:absolute;inset:0 -15% 0 15%;mask-image:linear-gradient(90deg,transparent,#000 22%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%)}
+/* общие стили сайта делают picture блочным – фото теряет высоту блока и уезжает; как в тесте v2 */
+.bme picture{display:contents}
 .bme .b-hero .b-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 .bme .b-hero .b-wrap{position:relative;z-index:2;width:100%}
-.bme .b-hero .b-top{padding-top:40px}
+.bme .b-hero .b-top{padding-top:56px}
 .bme .crumbs{font-size:13px;font-weight:600;margin-bottom:22px;opacity:.75}
 .bme .crumbs a{text-decoration:none}
 .bme .crumbs a:hover{text-decoration:underline}
-.bme .b-hero h1{font-size:clamp(38px,6vw,96px);color:#0a0a0a}
+.bme .b-hero h1{font-size:clamp(38px,6.6vw,104px);color:#0a0a0a}
 .bme .b-hero h1 .b-y{display:inline-block;background:#0a0a0a;color:#ffd400;padding:.06em .22em .1em;margin:.12em 0 0 -.06em;transform:rotate(-1.5deg);font-size:.62em}
 .bme .b-hero .b-sub{display:block;font:700 clamp(15px,1.5vw,19px)/1.4 Manrope;text-transform:none;letter-spacing:0;margin-top:22px;max-width:400px}
-.bme .b-hero .b-bot{padding-bottom:36px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.bme .b-hero .b-bot{padding-bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .bme .b-chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}
 .bme .b-chip{background:#0a0a0a;color:#f3eee2;padding:9px 14px;font-size:13px;font-weight:700}
 .bme .b-chip b{color:#ffd400}
