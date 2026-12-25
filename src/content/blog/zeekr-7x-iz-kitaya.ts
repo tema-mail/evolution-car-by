@@ -334,8 +334,8 @@ export const zeekr7xIzKitaya: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-7x-iz-kitaya-1.webp',
-          alt: 'Мастер в сервисе подключил ноутбук к электрокроссоверу и проверяет электронику',
+          src: '/img/blog/zeekr-7x-iz-kitaya-1-v2.webp',
+          alt: 'Мастер с ноутбуком проверяет электронику Zeekr 7X в сервисе',
           w: 1536,
           h: 864,
           caption: 'Связь, аккаунт и прошивку проверяют до покупки – после выдачи вариантов меньше.',
@@ -417,8 +417,8 @@ export const zeekr7xIzKitaya: BlogArticle = {
       blocks: [
         {
           t: 'img',
-          src: '/img/blog/zeekr-7x-iz-kitaya-2.webp',
-          alt: 'Электрокроссовер заряжается во дворе многоэтажки зимним утром',
+          src: '/img/blog/zeekr-7x-iz-kitaya-2-v2.webp',
+          alt: 'Zeekr 7X заряжается во дворе многоэтажки зимним утром',
           w: 1536,
           h: 864,
           caption: 'Домашняя зарядка решает большую часть вопросов с запасом хода зимой.',

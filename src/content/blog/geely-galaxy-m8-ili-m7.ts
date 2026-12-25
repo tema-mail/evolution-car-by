@@ -338,11 +338,11 @@ export const geelyGalaxyM8IliM7: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/geely-galaxy-m8-ili-m7-2.webp',
-          alt: 'Новые кроссоверы стоят на приёмочной площадке под Минском, менеджер осматривает кузов',
+          src: '/img/blog/geely-galaxy-m8-ili-m7-2-v2.webp',
+          alt: 'Покупатель рассматривает Geely Galaxy M7 в зале',
           w: 1536,
           h: 864,
-          caption: 'Перед выдачей машину осматривают и проверяют документы для учёта.',
+          caption: 'Между M7 и M8 выбирают по размеру и бюджету.',
         },
         {
           t: 'p',

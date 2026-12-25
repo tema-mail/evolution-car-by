@@ -384,11 +384,11 @@ export const voyahTaishanGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-2.webp',
-          alt: 'Большой кроссовер заряжается у частного дома в пригороде Минска зимним вечером',
+          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-2-v2.webp',
+          alt: 'Мастер с ноутбуком проверяет Voyah Taishan в сервисе',
           w: 1536,
           h: 864,
-          caption: 'С электрическим Taishan удобнее всего, когда зарядка стоит дома.',
+          caption: 'Перед выдачей машину проверяют в сервисе: электронику, связь и прошивку.',
         },
         {
           t: 'p',
