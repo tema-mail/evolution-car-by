@@ -237,7 +237,7 @@ export const lynkCo900Ili900l: BlogArticle = {
       blocks: [
         {
           t: 'img',
-          src: '/img/blog/lynk-co-900-ili-900l-1-v2.webp',
+          src: '/img/blog/lynk-co-900-ili-900l-1-v3.webp',
           alt: 'Менеджер рассказывает семье о Lynk & Co 900 в зале',
           w: 1536,
           h: 864,
@@ -341,7 +341,7 @@ export const lynkCo900Ili900l: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/lynk-co-900-ili-900l-2-v2.webp',
+          src: '/img/blog/lynk-co-900-ili-900l-2-v3.webp',
           alt: 'Мастер проверяет Lynk & Co 900 планшетом в сервисе',
           w: 1536,
           h: 864,

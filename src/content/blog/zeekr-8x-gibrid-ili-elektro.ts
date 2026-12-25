@@ -259,7 +259,7 @@ export const zeekr8xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1-v2.webp',
+          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1-v3.webp',
           alt: 'Zeekr 8X в зале, пара осматривает машину',
           w: 1536,
           h: 864,
@@ -338,7 +338,7 @@ export const zeekr8xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-2-v2.webp',
+          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-2-v3.webp',
           alt: 'Мастер осматривает Zeekr 8X в сервисной зоне',
           w: 1536,
           h: 864,

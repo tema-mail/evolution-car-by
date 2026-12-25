@@ -71,7 +71,7 @@ export const avtosalonGuanchzhou2026: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/avtosalon-guanchzhou-2026-1-v2.webp',
+          src: '/img/blog/avtosalon-guanchzhou-2026-1-v3.webp',
           alt: 'Voyah Taishan в выставочном зале, покупатели слушают менеджера',
           w: 1536,
           h: 864,
@@ -263,7 +263,7 @@ export const avtosalonGuanchzhou2026: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/avtosalon-guanchzhou-2026-2-v2.webp',
+          src: '/img/blog/avtosalon-guanchzhou-2026-2-v3.webp',
           alt: 'Zeekr 8X у кирпичного здания салона зимним днём',
           w: 1536,
           h: 864,

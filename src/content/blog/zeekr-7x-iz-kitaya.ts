@@ -334,7 +334,7 @@ export const zeekr7xIzKitaya: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-7x-iz-kitaya-1-v2.webp',
+          src: '/img/blog/zeekr-7x-iz-kitaya-1-v3.webp',
           alt: 'Мастер с ноутбуком проверяет электронику Zeekr 7X в сервисе',
           w: 1536,
           h: 864,
@@ -417,7 +417,7 @@ export const zeekr7xIzKitaya: BlogArticle = {
       blocks: [
         {
           t: 'img',
-          src: '/img/blog/zeekr-7x-iz-kitaya-2-v2.webp',
+          src: '/img/blog/zeekr-7x-iz-kitaya-2-v3.webp',
           alt: 'Zeekr 7X заряжается во дворе многоэтажки зимним утром',
           w: 1536,
           h: 864,

@@ -286,7 +286,7 @@ export const zeekr009VersiiGrandGlory: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-009-versii-grand-glory-1-v2.webp',
+          src: '/img/blog/zeekr-009-versii-grand-glory-1-v3.webp',
           alt: 'Семья получает Zeekr 009 у здания салона',
           w: 1536,
           h: 864,
@@ -331,7 +331,7 @@ export const zeekr009VersiiGrandGlory: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-009-versii-grand-glory-2-v2.webp',
+          src: '/img/blog/zeekr-009-versii-grand-glory-2-v3.webp',
           alt: 'Zeekr 009 в зале с открытой сдвижной дверью',
           w: 1536,
           h: 864,

@@ -339,7 +339,7 @@ export const voyahTaishanGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-1-v2.webp',
+          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-1-v3.webp',
           alt: 'Voyah Taishan у кирпичного здания зимой',
           w: 1536,
           h: 864,
@@ -384,7 +384,7 @@ export const voyahTaishanGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-2-v2.webp',
+          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-2-v3.webp',
           alt: 'Мастер с ноутбуком проверяет Voyah Taishan в сервисе',
           w: 1536,
           h: 864,

@@ -97,7 +97,7 @@ export const audiQ9IzKitaya: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/audi-q9-iz-kitaya-1-v2.webp',
+          src: '/img/blog/audi-q9-iz-kitaya-1-v3.webp',
           alt: 'Audi Q9 у кирпичного здания зимой',
           w: 1536,
           h: 864,
@@ -172,7 +172,7 @@ export const audiQ9IzKitaya: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/audi-q9-iz-kitaya-2-v2.webp',
+          src: '/img/blog/audi-q9-iz-kitaya-2-v3.webp',
           alt: 'Менеджер рассказывает покупателю про Audi Q9 в зале',
           w: 1536,
           h: 864,

@@ -138,7 +138,7 @@ export const weyV9xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1-v2.webp',
+          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1-v3.webp',
           alt: 'Wey V9X в зале под круглыми светильниками',
           w: 1536,
           h: 864,
@@ -217,7 +217,7 @@ export const weyV9xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/wey-v9x-gibrid-ili-elektro-2-v2.webp',
+          src: '/img/blog/wey-v9x-gibrid-ili-elektro-2-v3.webp',
           alt: 'Семья с сумками у Wey V9X возле здания салона',
           w: 1536,
           h: 864,

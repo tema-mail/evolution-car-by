@@ -100,7 +100,7 @@ export const tank4002027Versii: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/tank-400-2027-versii-1-v2.webp',
+          src: '/img/blog/tank-400-2027-versii-1-v3.webp',
           alt: 'Tank 400 у кирпичного здания зимой',
           w: 1536,
           h: 864,
@@ -227,7 +227,7 @@ export const tank4002027Versii: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/tank-400-2027-versii-2-v2.webp',
+          src: '/img/blog/tank-400-2027-versii-2-v3.webp',
           alt: 'Мастер проверяет Tank 400 в сервисе',
           w: 1536,
           h: 864,
