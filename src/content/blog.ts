@@ -179,9 +179,33 @@ import { rastamozhkaAvtoIzEvropy } from './blog/rastamozhka-avto-iz-evropy';
 import { rastamozhkaAvtoIzSsha } from './blog/rastamozhka-avto-iz-ssha';
 import { prohodnoyVozrastAvto } from './blog/prohodnoy-vozrast-avto';
 import { rastamozhkaAvto2027 } from './blog/rastamozhka-avto-2027';
+import { avtosalonGuanchzhou2026 } from './blog/avtosalon-guanchzhou-2026';
+import { novyeKitayskieAvtomobili2027 } from './blog/novye-kitayskie-avtomobili-2027';
+import { voyahTaishanGibridIliElektro } from './blog/voyah-taishan-gibrid-ili-elektro';
+import { zeekr8xGibridIliElektro } from './blog/zeekr-8x-gibrid-ili-elektro';
+import { zeekr009VersiiGrandGlory } from './blog/zeekr-009-versii-grand-glory';
+import { lynkCo900Ili900l } from './blog/lynk-co-900-ili-900l';
+import { geelyGalaxyM8IliM7 } from './blog/geely-galaxy-m8-ili-m7';
+import { deepalL072027 } from './blog/deepal-l07-2027';
+import { tank4002027Versii } from './blog/tank-400-2027-versii';
+import { weyV9xGibridIliElektro } from './blog/wey-v9x-gibrid-ili-elektro';
+import { audiQ9IzKitaya } from './blog/audi-q9-iz-kitaya';
+import { avatrT09 } from './blog/avatr-t09';
 
 /** Порядок в хабе: сверху свежие */
 export const articles: BlogArticle[] = [
+  avtosalonGuanchzhou2026,
+  novyeKitayskieAvtomobili2027,
+  voyahTaishanGibridIliElektro,
+  zeekr8xGibridIliElektro,
+  zeekr009VersiiGrandGlory,
+  lynkCo900Ili900l,
+  geelyGalaxyM8IliM7,
+  deepalL072027,
+  tank4002027Versii,
+  weyV9xGibridIliElektro,
+  audiQ9IzKitaya,
+  avatrT09,
   zeekr001BatmanEditionObzor,
   lgotnayaRastamozhkaUkaz140,
   rastamozhkaAvtoIzEvropy,
