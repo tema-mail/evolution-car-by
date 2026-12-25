@@ -138,11 +138,11 @@ export const weyV9xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1.webp',
-          alt: 'Большой кроссовер заряжается на быстрой зарядной станции у торгового центра зимним вечером',
+          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1-v2.webp',
+          alt: 'Wey V9X в зале под круглыми светильниками',
           w: 1536,
           h: 864,
-          caption: 'Для электромобиля на 100 кВт·ч главное – где вы будете заряжаться зимой.',
+          caption: 'Wey V9X: гибрид или новый электро.',
         },
         {
           t: 'cta',

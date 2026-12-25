@@ -339,11 +339,11 @@ export const voyahTaishanGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-1.webp',
-          alt: 'Автовоз с большими кроссоверами стоит на заснеженной площадке под Минском',
+          src: '/img/blog/voyah-taishan-gibrid-ili-elektro-1-v2.webp',
+          alt: 'Voyah Taishan у кирпичного здания зимой',
           w: 1536,
           h: 864,
-          caption: 'Большой кроссовер из Китая едет в Минск автовозом или по железной дороге.',
+          caption: 'Voyah Taishan – шестиместный кроссовер длиной 5,23 м: гибрид или электро.',
         },
         {
           t: 'p',

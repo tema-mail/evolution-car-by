@@ -259,11 +259,11 @@ export const zeekr8xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1.webp',
-          alt: 'Новый кроссовер под защитной плёнкой выгружают с автовоза на площадке под Минском',
+          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1-v2.webp',
+          alt: 'Zeekr 8X в зале, пара осматривает машину',
           w: 1536,
           h: 864,
-          caption: 'Машина под заказ приезжает в Минск новой, с защитной плёнкой на кузове.',
+          caption: 'Zeekr 8X: гибрид или электро на 912 л.с.',
         },
         {
           t: 'p',
@@ -338,11 +338,11 @@ export const zeekr8xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-2.webp',
-          alt: 'Большой кроссовер стоит у быстрой зарядной станции на заправке у трассы зимой',
+          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-2-v2.webp',
+          alt: 'Мастер осматривает Zeekr 8X в сервисной зоне',
           w: 1536,
           h: 864,
-          caption: 'В дальней дороге гибриду хватает бака, электромобилю нужна быстрая станция.',
+          caption: 'Новую машину осматривают до выдачи – колёса, кузов, электрику.',
         },
         {
           t: 'p',

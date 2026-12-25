@@ -286,11 +286,11 @@ export const zeekr009VersiiGrandGlory: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-009-versii-grand-glory-1.webp',
-          alt: 'Менеджер передаёт ключи от большого минивэна семье у офиса в Минске зимним днём',
+          src: '/img/blog/zeekr-009-versii-grand-glory-1-v2.webp',
+          alt: 'Семья получает Zeekr 009 у здания салона',
           w: 1536,
           h: 864,
-          caption: 'Приёмка: машину смотрят вместе с покупателем, прежде чем подписать документы.',
+          caption: 'Zeekr 009 берут семьи и те, кто много ездит с пассажирами.',
         },
         {
           t: 'p',
@@ -331,11 +331,11 @@ export const zeekr009VersiiGrandGlory: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-009-versii-grand-glory-2.webp',
-          alt: 'Большой минивэн заряжается на стоянке у жилого дома в Минске зимним вечером',
+          src: '/img/blog/zeekr-009-versii-grand-glory-2-v2.webp',
+          alt: 'Zeekr 009 в зале с открытой сдвижной дверью',
           w: 1536,
           h: 864,
-          caption: 'С батареей больше 100 кВт·ч минивэну хватает зарядки раз в несколько дней.',
+          caption: 'Сдвижная дверь и второй ряд – главное, ради чего выбирают 009.',
         },
         {
           t: 'p',
