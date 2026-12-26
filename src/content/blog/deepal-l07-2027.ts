@@ -300,7 +300,7 @@ export const deepalL072027: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/deepal-l07-2027-2-v3.webp',
+          src: '/img/blog/deepal-l07-2027-2-v4.webp',
           alt: 'Менеджер передаёт ключ-карту покупательнице у Deepal L07',
           w: 1536,
           h: 864,

@@ -331,7 +331,7 @@ export const zeekr009VersiiGrandGlory: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-009-versii-grand-glory-2-v3.webp',
+          src: '/img/blog/zeekr-009-versii-grand-glory-2-v4.webp',
           alt: 'Zeekr 009 в зале с открытой сдвижной дверью',
           w: 1536,
           h: 864,

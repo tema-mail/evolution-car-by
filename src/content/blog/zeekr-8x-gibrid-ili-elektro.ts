@@ -259,7 +259,7 @@ export const zeekr8xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1-v3.webp',
+          src: '/img/blog/zeekr-8x-gibrid-ili-elektro-1-v4.webp',
           alt: 'Zeekr 8X в зале, пара осматривает машину',
           w: 1536,
           h: 864,

@@ -338,7 +338,7 @@ export const geelyGalaxyM8IliM7: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/geely-galaxy-m8-ili-m7-2-v3.webp',
+          src: '/img/blog/geely-galaxy-m8-ili-m7-2-v4.webp',
           alt: 'Покупатель рассматривает Geely Galaxy M7 в зале',
           w: 1536,
           h: 864,

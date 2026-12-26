@@ -237,7 +237,7 @@ export const lynkCo900Ili900l: BlogArticle = {
       blocks: [
         {
           t: 'img',
-          src: '/img/blog/lynk-co-900-ili-900l-1-v3.webp',
+          src: '/img/blog/lynk-co-900-ili-900l-1-v4.webp',
           alt: 'Менеджер рассказывает семье о Lynk & Co 900 в зале',
           w: 1536,
           h: 864,

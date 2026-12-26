@@ -138,7 +138,7 @@ export const weyV9xGibridIliElektro: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1-v3.webp',
+          src: '/img/blog/wey-v9x-gibrid-ili-elektro-1-v4.webp',
           alt: 'Wey V9X в зале под круглыми светильниками',
           w: 1536,
           h: 864,

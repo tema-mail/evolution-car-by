@@ -65,7 +65,7 @@ export const novyeKitayskieAvtomobili2027: BlogArticle = {
         },
         {
           t: 'img',
-          src: '/img/blog/novye-kitayskie-avtomobili-2027-1-v3.webp',
+          src: '/img/blog/novye-kitayskie-avtomobili-2027-1-v4.webp',
           alt: 'Покупатель оформляет документы на стойке, за ним Geely Galaxy M7',
           w: 1536,
           h: 864,
