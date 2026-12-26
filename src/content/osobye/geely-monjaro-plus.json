@@ -1,0 +1,217 @@
+{
+ "slug": "geely-monjaro-plus",
+ "url": "/catalog/geely/monjaro-plus/",
+ "title": "Geely Monjaro Plus 2027 – купить в Минске, цена и комплектации | Evolution Car",
+ "description": "Geely Monjaro Plus 2027 (Xingyue L PLUS i-HEV) под заказ из Китая в Минск: гибрид 2.0T без розетки, 5,47 л/100 км, пневмоподвеска. Комплектации, цены, расчёт под ключ.",
+ "ogImage": "/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-og.jpg",
+ "preload": [
+  "/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-speredi-2048.webp",
+  "/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-speredi-1200.webp"
+ ],
+ "jsonLd": [
+  {
+   "@type": "Car",
+   "@id": "https://evolutioncar.by/catalog/geely/monjaro-plus/#car",
+   "name": "Geely Monjaro Plus 2027",
+   "alternateName": [
+    "Geely Xingyue L PLUS",
+    "Geely Xingyue L PLUS i-HEV",
+    "Джили Монжаро Плюс",
+    "Geely Monjaro L Plus"
+   ],
+   "brand": {
+    "@type": "Brand",
+    "name": "Geely"
+   },
+   "manufacturer": {
+    "@type": "Organization",
+    "name": "Geely Auto"
+   },
+   "model": "Monjaro Plus",
+   "vehicleModelDate": "2027",
+   "bodyType": "Кроссовер",
+   "itemCondition": "https://schema.org/NewCondition",
+   "fuelType": "Гибрид (бензин, без зарядки от сети)",
+   "driveWheelConfiguration": "https://schema.org/FrontWheelDriveConfiguration",
+   "vehicleSeatingCapacity": 5,
+   "numberOfDoors": 5,
+   "color": [
+    "Чёрный",
+    "Белый",
+    "Серый",
+    "Зелёный",
+    "Серебристый",
+    "Красный с серебристым верхом"
+   ],
+   "vehicleEngine": [
+    {
+     "@type": "EngineSpecification",
+     "engineType": "Бензиновый 2.0T",
+     "enginePower": {
+      "@type": "QuantitativeValue",
+      "value": 160,
+      "unitCode": "KWT"
+     },
+     "engineDisplacement": {
+      "@type": "QuantitativeValue",
+      "value": 1999,
+      "unitCode": "CMQ"
+     }
+    },
+    {
+     "@type": "EngineSpecification",
+     "engineType": "Электромотор",
+     "enginePower": {
+      "@type": "QuantitativeValue",
+      "value": 230,
+      "unitCode": "KWT"
+     }
+    }
+   ],
+   "fuelConsumption": {
+    "@type": "QuantitativeValue",
+    "value": 5.47,
+    "unitText": "л/100 км, WLTC"
+   },
+   "speed": {
+    "@type": "QuantitativeValue",
+    "value": 190,
+    "unitCode": "KMH"
+   },
+   "cargoVolume": {
+    "@type": "QuantitativeValue",
+    "value": 740,
+    "unitCode": "LTR"
+   },
+   "depth": {
+    "@type": "QuantitativeValue",
+    "value": 4955,
+    "unitCode": "MMT"
+   },
+   "width": {
+    "@type": "QuantitativeValue",
+    "value": 1960,
+    "unitCode": "MMT"
+   },
+   "height": {
+    "@type": "QuantitativeValue",
+    "value": 1769,
+    "unitCode": "MMT"
+   },
+   "wheelbase": {
+    "@type": "QuantitativeValue",
+    "value": 2900,
+    "unitCode": "MMT"
+   },
+   "image": [
+    "https://evolutioncar.by/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-speredi-2048.webp",
+    "https://evolutioncar.by/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-szadi-2048.webp",
+    "https://evolutioncar.by/kartochki/geely-monjaro-plus/img/geely-monjaro-plus-salon-2400.webp"
+   ],
+   "description": "Пятиместный гибридный кроссовер Geely длиной 4955 мм, в Китае – Xingyue L PLUS i-HEV: мотор 2.0T, электромотор 230 кВт, экран 30 дюймов, пневмоподвеска и подруливающие задние колёса в старших версиях.",
+   "offers": {
+    "@type": "Offer",
+    "url": "https://evolutioncar.by/catalog/geely/monjaro-plus/",
+    "availability": "https://schema.org/PreOrder",
+    "seller": {
+     "@type": "AutoDealer",
+     "name": "Evolution Car",
+     "url": "https://evolutioncar.by/"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Сколько стоит Geely Monjaro Plus?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В Китае Geely Monjaro Plus (Xingyue L PLUS) стоит 157 700–199 700 юаней – это официальные цены пяти версий со старта продаж 6 декабря 2026 года. До 31 декабря 2026 года для первых покупателей действует скидка 10 000 юаней. Цену под ключ в Минске Evolution Car считает в день запроса."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько стоит Geely Monjaro Plus в Беларуси?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Цена Geely Monjaro Plus в Беларуси складывается из цены машины в Китае, доставки до Минска, таможенных платежей и оформления. Для нового гибрида с мотором 1999 см³ единый таможенный платёж – 48 % от стоимости, но не меньше 5,5 € за 1 см³, то есть от 10 994,50 €. Ещё утилизационный сбор 624,92 BYN и таможенный сбор 120 BYN – ставки на декабрь 2026 года. Льгота по указу № 140 уменьшает платёж наполовину."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где купить Geely Monjaro Plus в Минске?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Купить Geely Monjaro Plus в Минске можно под заказ в автосалоне Evolution Car: проспект Машерова, 15/4, ежедневно с 09:00 до 18:00. Машину привозим из Китая под конкретного покупателя, с выбранной версией и цветом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Monjaro Plus и Xingyue L PLUS – это одна машина?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. В Китае модель официально называется Geely Xingyue L PLUS, а Monjaro Plus – её имя для остальных рынков: обычный Xingyue L за пределами Китая продаётся как Monjaro. Комплектации Luxury plus и Flagship plus у обычного Monjaro – другое, это версии прежнего кузова."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли у Geely Monjaro Plus полный привод?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. Все пять версий i-HEV переднеприводные: колёса крутит электромотор мощностью 230 кВт на передней оси. Если нужен полный привод, смотрите Geely Xingyue L 2026 с мотором 2.0T на 272 л.с."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли заряжать Geely Monjaro Plus от розетки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет. i-HEV – самозаряжающийся гибрид. Батарея на 1,83 кВт·ч пополняется от бензинового мотора и при торможении, розетки для зарядки у машины нет. Нужно только заправляться бензином."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой расход топлива у Geely Monjaro Plus?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Заявленный расход – 5,47 л на 100 км по циклу WLTC. На презентации Geely называла 4,62 л на 100 км: это результат её собственного заезда по городу и трассе. Зимой и на трассе с высокой скоростью расход будет больше."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем Geely Monjaro Plus отличается от обычного Monjaro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Monjaro Plus крупнее: 4955 мм в длину и 2900 мм между осями против 4770 и 2845 мм. Подвеска спереди двухрычажная, в старших версиях – пневматическая, задние колёса подруливают. Вместо двух экранов – один на 30 дюймов. Под капотом гибрид 2.0T с электромотором на 313 л.с."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда Geely Monjaro Plus можно получить в Минске?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Продажи в Китае идут с 6 декабря 2026 года. От подтверждения заказа до выдачи в Минске проходит 4–7 недель, срок прописываем в договоре."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой утильсбор на Geely Monjaro Plus в России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В России утильсбор зависит от объёма двигателя, мощности и возраста машины. У Geely Monjaro Plus бензиновый мотор 1999 см³ на 218 л.с. и электромотор на 313 л.с. Ставки меняются вместе с редакцией постановления, поэтому сумму на день ввоза Evolution Car считает по документам машины при заявке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Где обслуживать Geely Monjaro Plus в Минске?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В собственном сервисе Evolution Car на проспекте Машерова, 15/4: он работает с китайскими гибридами и электромобилями от 2022 года."
+     }
+    }
+   ]
+  }
+ ]
+}

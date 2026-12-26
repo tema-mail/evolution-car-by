@@ -5128,6 +5128,68 @@
     ]
   },
   {
+    "slug": "geely-monjaro-plus",
+    "brand": "Geely",
+    "title": "Geely Monjaro Plus",
+    "country": "china",
+    "countries": [
+      "china"
+    ],
+    "categories": [
+      "Автомобили из Китая"
+    ],
+    "availability": "on-order",
+    "powertrain": "hybrid",
+    "year": "2027",
+    "priceUsd": null,
+    "priceByn": null,
+    "photo": "/img/cars/geely-monjaro-plus.webp",
+    "description": "Xingyue L PLUS i-HEV · гибрид 2.0T без розетки · 5,47 л/100 км · 4955 мм",
+    "note": "",
+    "specs": [
+      {
+        "label": "Год выпуска",
+        "value": "2027"
+      },
+      {
+        "label": "Состояние",
+        "value": "Новый"
+      },
+      {
+        "label": "Кузов",
+        "value": "Кроссовер, 5 дверей"
+      },
+      {
+        "label": "Мест",
+        "value": "5"
+      },
+      {
+        "label": "Тип топлива",
+        "value": "Гибрид"
+      },
+      {
+        "label": "Объём двигателя",
+        "value": "2,0 л"
+      },
+      {
+        "label": "Мощность",
+        "value": "218 л.с. + электромотор 313 л.с."
+      },
+      {
+        "label": "Коробка передач",
+        "value": "Гибридная 3DHT"
+      },
+      {
+        "label": "Привод",
+        "value": "Передний"
+      },
+      {
+        "label": "Расход",
+        "value": "5,47 л/100 км, WLTC"
+      }
+    ]
+  },
+  {
     "slug": "deepal-s05",
     "brand": "Deepal",
     "title": "Deepal S05",

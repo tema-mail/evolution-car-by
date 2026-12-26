@@ -1,0 +1,131 @@
+---
+/**
+ * Geely Monjaro Plus 2027 (в Китае – Xingyue L PLUS i-HEV) – карточка со своим оформлением, набор OSOBYE,
+ * устройство как у ZEEKR 001 Batman Edition (Артём 26.12.2026: «карточку такую, как на Зикр делали», сразу в бой).
+ * Разметка – src/content/osobye/geely-monjaro-plus.html, мета и schema.org – .json рядом,
+ * стили (всё под .mjr, классы с приставкой m-) и фото – public/kartochki/geely-monjaro-plus/.
+ */
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Header from '../../../../components/v1/Header.astro';
+import Footer from '../../../../components/v1/Footer.astro';
+import Breadcrumbs from '../../../../components/v1/Breadcrumbs.astro';
+import { cars, carPath, brandPath } from '../../../../content/cars';
+import { breadcrumbsLd, carKeywords } from '../../../../lib/seo';
+import '../../../../styles/theme-v1.css';
+import html from '../../../../content/osobye/geely-monjaro-plus.html?raw';
+import data from '../../../../content/osobye/geely-monjaro-plus.json';
+import cssText from '../../../../../public/kartochki/geely-monjaro-plus/mjr.css?raw';
+import { createHash } from 'node:crypto';
+
+// версия стилей по содержимому: хостинг держит css сутки, без неё после правки видна старая вёрстка
+const CSS_V = createHash('md5').update(cssText).digest('hex').slice(0, 8);
+
+const car = cars.find((c) => c.slug === data.slug);
+if (!car) throw new Error(`Нет машины ${data.slug} в cars.json`);
+const crumbs = [
+  { name: 'Главная', href: '/' },
+  { name: 'Каталог автомобилей', href: '/catalog/' },
+  { name: car.brand, href: brandPath(car.brand) },
+  { name: car.title, href: carPath(car) },
+];
+const jsonLd = [breadcrumbsLd(crumbs), { '@context': 'https://schema.org', '@graph': data.jsonLd }];
+const keywords = [carKeywords(car), 'Geely Xingyue L PLUS', 'Джили Монжаро Плюс', 'Monjaro Plus цена', 'Geely Monjaro 2027'].join(', ');
+---
+
+<BaseLayout
+  theme="v1"
+  title={data.title}
+  description={data.description}
+  canonical={new URL(data.url, Astro.site).href}
+  ogImage={data.ogImage}
+  ogImageAlt="Geely Monjaro Plus 2027 в двухцветном кузове на горной дороге"
+  ogImageSize={[1200, 630]}
+  keywords={keywords}
+  jsonLd={jsonLd}
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={data.preload[0]} media="(min-width:761px)" />
+    <link rel="preload" as="image" href={data.preload[1]} media="(max-width:760px)" />
+    <link rel="stylesheet" href={`/kartochki/geely-monjaro-plus/mjr.css?v=${CSS_V}`} />
+  </Fragment>
+  <Header />
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="mjr" data-brand={car.brand} set:html={html} />
+  <Footer />
+</BaseLayout>
+
+<script>
+  import { submitLead, goToThanks } from '../../../../lib/submit';
+  import { detectCountry, parsePhoneInput, fullPhone, nationalFilled } from '../../../../lib/phone';
+
+  const root = document.querySelector('.mjr') as HTMLElement;
+  const $ = <T extends Element>(sel: string) => root.querySelector(sel) as T;
+
+  // появление блоков при прокрутке
+  const io = new IntersectionObserver((list) => list.forEach((x) => {
+    if (x.isIntersecting) { x.target.classList.add('m-in'); io.unobserve(x.target); }
+  }), { threshold: 0.12 });
+  root.querySelectorAll('.m-rv').forEach((el) => io.observe(el));
+
+  // фото крупно – попапом с крестиком
+  const lb = $<HTMLElement>('#lb');
+  const lbImg = lb.querySelector('img') as HTMLImageElement;
+  root.querySelectorAll<HTMLElement>('[data-full]').forEach((f) => {
+    f.addEventListener('click', () => {
+      lbImg.src = f.dataset.full || '';
+      lbImg.alt = f.querySelector('img')?.alt || '';
+      lb.classList.add('m-on');
+    });
+  });
+  lb.addEventListener('click', (e) => { if ((e.target as HTMLElement).tagName !== 'IMG') lb.classList.remove('m-on'); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('m-on'); });
+
+  // заявка – в приёмник сайта, как у всех карточек
+  const form = $<HTMLFormElement>('#mjr-form');
+  const name = $<HTMLInputElement>('#n');
+  const phone = $<HTMLInputElement>('#p');
+  const code = $<HTMLSelectElement>('#pc');
+  const agree = $<HTMLInputElement>('#ag');
+  const btn = $<HTMLButtonElement>('#sb');
+  const err = $<HTMLElement>('#er');
+  const ok = $<HTMLElement>('#ok');
+  let iso = detectCountry();
+  code.value = iso;
+  code.addEventListener('change', () => { iso = code.value; phone.value = parsePhoneInput(phone.value.replace(/^\+\d*\s?/, ''), iso).national; });
+  phone.addEventListener('input', () => {
+    const r = parsePhoneInput(phone.value, iso);
+    iso = r.iso; code.value = iso; phone.value = r.national;
+  });
+  agree.addEventListener('change', () => { btn.disabled = !agree.checked; });
+  const fail = (t: string) => { err.textContent = t; err.style.display = 'block'; };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.style.display = 'none';
+    if (!name.value.trim()) return fail('Напишите, как к вам обращаться');
+    if (!nationalFilled(phone.value, iso)) return fail('Укажите номер телефона полностью');
+    if (!agree.checked) return fail('Отметьте согласие на обработку данных');
+    const trim = ($<HTMLSelectElement>('#c')).value;
+    const goal = ($<HTMLSelectElement>('#g')).value;
+    btn.disabled = true;
+    btn.textContent = 'Отправляем…';
+    const sent = await submitLead({
+      name: name.value.trim(),
+      phone: fullPhone(phone.value, iso),
+      source: `Карточка Geely Monjaro Plus: ${goal.toLowerCase()} – версия ${trim}`,
+      consent: true,
+      car: 'Geely Monjaro Plus',
+      brand: root.dataset.brand || 'Geely',
+      company: ($<HTMLInputElement>('#hp')).value,
+    });
+    if (sent) {
+      try { sessionStorage.setItem('ec-lead-sent', '1'); } catch { /* приватный режим */ }
+      ok.style.display = 'block';
+      goToThanks();
+    } else {
+      btn.disabled = false;
+      btn.textContent = 'Получить расчёт';
+      fail('Не удалось отправить. Позвоните: +375 (29) 135-88-88 или напишите в Telegram.');
+    }
+  });
+</script>

@@ -35,6 +35,7 @@ export const geelyMonjaroReview: BlogArticle = {
     'в двух комплектациях. Китайский Xingyue L 2026 года после рестайлинга получил мотор ' +
     'на 272 л.с. и новый салон, наш ориентир под ключ за такую машину – 33 000 $.',
   published: '2026-11-11',
+  updated: '2026-12-26',
 
   sections: [
     {
@@ -134,9 +135,9 @@ export const geelyMonjaroReview: BlogArticle = {
           text:
             'Под «Monjaro Plus» ищут две разные вещи. Первая – названия комплектаций у дилера ' +
             'в Беларуси: Luxury plus и Flagship plus. Вторая – новая модель Xingyue L PLUS, ' +
-            'которую Geely показала 5 сентября 2026 года. Она крупнее: 4 955 мм в длину, ' +
-            'колёсная база 2 900 мм, бензиновая версия на 213 кВт и гибрид. ' +
-            'Цены на момент написания официально не объявлены.',
+            'которая продаётся в Китае с 6 декабря 2026 года за 157 700–199 700 юаней. Она крупнее: ' +
+            '4 955 мм в длину, колёсная база 2 900 мм, гибрид 2.0T без зарядки от сети и передний ' +
+            'привод. Что в ней нового – в <a href="/blog/geely-monjaro-plus-obzor/">обзоре Monjaro Plus</a>.',
         },
       ],
     },
@@ -543,8 +544,8 @@ export const geelyMonjaroReview: BlogArticle = {
       q: 'Что такое Geely Monjaro Plus?',
       a:
         'Так ищут либо комплектации Luxury plus и Flagship plus у дилера, либо новую модель ' +
-        'Xingyue L PLUS, показанную 5 сентября 2026 года: длина 4 955 мм, база 2 900 мм. ' +
-        'Цены на неё официально не объявлены.',
+        'Xingyue L PLUS: гибрид длиной 4 955 мм с базой 2 900 мм. Она продаётся в Китае с 6 декабря ' +
+        '2026 года и стоит там 157 700–199 700 юаней.',
     },
     {
       q: 'Сколько стоит Джили Монжаро из Китая под ключ?',
@@ -561,6 +562,8 @@ export const geelyMonjaroReview: BlogArticle = {
   ],
 
   links: [
+    { label: 'Geely Monjaro Plus 2027 в каталоге', href: '/catalog/geely/monjaro-plus/', note: 'гибрид 4955 мм, расчёт под ключ' },
+    { label: 'Обзор Geely Monjaro Plus', href: '/blog/geely-monjaro-plus-obzor/', note: 'размеры, привод, плюсы и минусы' },
     { label: 'Какое масло заливать в Geely', href: '/blog/maslo-geely/', note: 'допуски, объём, интервалы' },
     { label: 'Belgee X50 и Geely Coolray: в чём разница', href: '/blog/belgee-x50-i-geely-coolray/' },
     { label: 'Geely Monjaro в каталоге', href: '/catalog/geely/monjaro/', note: '2023–2024, ориентир от 26 000 $' },

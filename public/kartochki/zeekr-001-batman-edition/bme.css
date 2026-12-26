@@ -252,7 +252,7 @@
 .bme th,.bme td{padding:12px 12px}
 .bme th{width:38%}
 .bme .b-hero{min-height:0}
-.bme .b-tab{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0a0a0a;border-top:3px solid #ffd400}
+.bme .b-tab{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0a0a0a;border-top:3px solid #ffd400}
 .bme .b-tab a{height:48px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;text-decoration:none;border:2px solid #f3eee2;color:#f3eee2;text-transform:uppercase}
 .bme .b-tab a.b-y{background:#ffd400;color:#0a0a0a;border-color:#ffd400}}
 .bme .b-tel2{display:grid;grid-template-columns:92px 1fr;gap:8px}
