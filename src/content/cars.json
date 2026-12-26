@@ -2100,7 +2100,7 @@
     "year": "2023",
     "priceUsd": 82000,
     "priceByn": 246000,
-    "photo": "/img/cars/bmw-7.jpg",
+    "photo": "/img/cars/bmw-7-2.webp",
     "description": "2023 · 2WD · пробег 21 420 км · Автомат · 2.0 л бенз",
     "note": "",
     "specs": [
@@ -2829,7 +2829,7 @@
     "year": "2026",
     "priceUsd": 49000,
     "priceByn": 147000,
-    "photo": "/img/cars/zeekr-7x.jpg",
+    "photo": "/img/cars/zeekr-7x-2.webp",
     "description": "2026 · Ultra · Электро · Полный · запас хода до 715 км",
     "note": "",
     "specs": [
@@ -2883,7 +2883,7 @@
     "year": "2024–2025",
     "priceUsd": 25000,
     "priceByn": 75000,
-    "photo": "/img/cars/zeekr-x.jpg",
+    "photo": "/img/cars/zeekr-x-2.webp",
     "description": "2024–2025 · You / AWD · Электро · Полный · запас хода 500–560 км",
     "note": "",
     "specs": [
@@ -3217,7 +3217,7 @@
     "year": "2026",
     "priceUsd": 34300,
     "priceByn": 102900,
-    "photo": "/img/cars/voyah-free.jpg",
+    "photo": "/img/cars/voyah-free-2.webp",
     "description": "2026 · Plus · EREV · Полный · запас хода до 259 км EV / 1400+ км суммарно",
     "note": "",
     "specs": [
@@ -3325,7 +3325,7 @@
     "year": "2024–2025",
     "priceUsd": 48500,
     "priceByn": 145500,
-    "photo": "/img/cars/voyah-passion.jpg",
+    "photo": "/img/cars/voyah-passion-2.webp",
     "description": "2024–2025 · PHEV / AWD · EREV · Полный · запас хода 262 км EV / до 1 260 км суммарно",
     "note": "",
     "specs": [
@@ -3488,7 +3488,7 @@
     "year": "2025",
     "priceUsd": 18600,
     "priceByn": 56985,
-    "photo": "/img/cars/byd-qin-plus-ev.jpg",
+    "photo": "/img/cars/byd-qin-plus-ev-2.webp",
     "description": "2025 · Leading · Электро · Передний · запас хода 510 км",
     "note": "Поколение: I Модификация: 57,6 kWh (136 л.с.) Кузов: Седан Количество мест: 5 Статус: Под заказ",
     "specs": [
@@ -3991,7 +3991,7 @@
     "year": "2026",
     "priceUsd": 25000,
     "priceByn": 75000,
-    "photo": "/img/cars/geely-boyue-l.jpg",
+    "photo": "/img/cars/geely-boyue-l-2.webp",
     "description": "2026 · flagship · Бензин · Передний",
     "note": "",
     "specs": [
@@ -4207,7 +4207,7 @@
     "year": "2025",
     "priceUsd": 55000,
     "priceByn": 165000,
-    "photo": "/img/cars/lynk-co-900-lynk-co-09.jpg",
+    "photo": "/img/cars/lynk-co-900-lynk-co-09-2.webp",
     "description": "2025 · Ultra 2.0T AWD · PHEV · Полный · запас хода 190–280 км EV / до 1 100 км суммарно",
     "note": "",
     "specs": [
@@ -4261,7 +4261,7 @@
     "year": "2025",
     "priceUsd": 35000,
     "priceByn": 105000,
-    "photo": "/img/cars/denza-n7.jpg",
+    "photo": "/img/cars/denza-n7-2.webp",
     "description": "2025 · EV 630 Flagship · Электро · Полный · запас хода до 630 км",
     "note": "",
     "specs": [
@@ -5364,7 +5364,7 @@
     "year": "2026",
     "priceUsd": 77000,
     "priceByn": 231000,
-    "photo": "/img/cars/denza-n9.jpg",
+    "photo": "/img/cars/denza-n9-2.webp",
     "description": "2026 · Flagship · PHEV · Полный · запас хода до 202 км EV / 1300+ км суммарно",
     "note": "",
     "specs": [
@@ -5418,7 +5418,7 @@
     "year": "2025/2026",
     "priceUsd": 16600,
     "priceByn": 52600,
-    "photo": "/img/cars/hongqi-e-qm5.jpg",
+    "photo": "/img/cars/hongqi-e-qm5-2.webp",
     "description": "2025/ 2026 · 500km · Электро · Передний · запас хода 500 км",
     "note": "",
     "specs": [
@@ -5526,7 +5526,7 @@
     "year": "2025/2026",
     "priceUsd": 22500,
     "priceByn": 71300,
-    "photo": "/img/cars/changan-qiyuan-q05.jpg",
+    "photo": "/img/cars/changan-qiyuan-q05-2.webp",
     "description": "2025/ 2026 · 506 Ultra + Laser Intelligent Edition · Электро · Передний · запас хода до 506 км",
     "note": "",
     "specs": [
@@ -5580,7 +5580,7 @@
     "year": "2026",
     "priceUsd": 30500,
     "priceByn": 91500,
-    "photo": "/img/cars/byd-sea-lion-06.jpg",
+    "photo": "/img/cars/byd-sea-lion-06-2.webp",
     "description": "2026 · 605 flagship · Электро · Задний · запас хода до 605 км",
     "note": "",
     "specs": [
@@ -5634,7 +5634,7 @@
     "year": "2026",
     "priceUsd": 21500,
     "priceByn": 64500,
-    "photo": "/img/cars/geely-boyue.jpg",
+    "photo": "/img/cars/geely-boyue-2.webp",
     "description": "2026 · flagship · Бензин · Передний / Полный",
     "note": "",
     "specs": [
@@ -5688,7 +5688,7 @@
     "year": "2026",
     "priceUsd": 16800,
     "priceByn": 50400,
-    "photo": "/img/cars/hongqi-eqm5.jpg",
+    "photo": "/img/cars/hongqi-eqm5-2.webp",
     "description": "2026 · 500 km / Travel Edition · Электро · Передний · запас хода до 560 км",
     "note": "",
     "specs": [
@@ -6197,7 +6197,7 @@
     "year": "2023-2025",
     "priceUsd": 23890,
     "priceByn": 75750,
-    "photo": "/img/cars/changan-uni-v.jpg",
+    "photo": "/img/cars/changan-uni-v-2.webp",
     "description": "Спортивный седан · бензин · разгон 6,37 с · максимальная скорость 205 км/ч",
     "note": "Цена и характеристики перенесены со страницы модели на evolutioncar.by и требуют подтверждения клиентом.",
     "specs": [
@@ -6671,7 +6671,7 @@
     "year": "2023-2024",
     "priceUsd": 27000,
     "priceByn": 85600,
-    "photo": "/img/cars/jetour-dashing-phev.jpg",
+    "photo": "/img/cars/jetour-dashing-phev-2.webp",
     "description": "Гибридный кроссовер · бензиновый двигатель 1,5 л 156 л.с. · батарея 19,27 кВт·ч",
     "note": "Цена и характеристики перенесены со страницы модели на evolutioncar.by и требуют подтверждения клиентом.",
     "specs": [
@@ -6879,7 +6879,7 @@
     "year": "2024",
     "priceUsd": 17500,
     "priceByn": 55500,
-    "photo": "/img/cars/byd-yuan-up.jpg",
+    "photo": "/img/cars/byd-yuan-up-2.webp",
     "description": "Компактный электрокроссовер · 70 кВт (95 л.с.) · батарея 32 кВт·ч",
     "note": "Ориентир под ключ рассчитан по цене модели в Китае и ценам сопоставимых автомобилей каталога (в Китае от 96 800 ¥; в каталоге между BYD Yuan Plus (16 000 $) и Qin Plus EV (18 600 $)). Требует подтверждения клиентом.",
     "specs": [
